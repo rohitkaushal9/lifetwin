@@ -1,0 +1,34 @@
+# Figma file and design decisions
+
+File: **Demo Life** — https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp
+Team: "Demo" (Starter plan → max 3 pages, Figma MCP call limit hit once; upgrade to Professional recommended). Login is the Antier-email Figma account.
+
+## Pages
+| Page | Id | Contents |
+|---|---|---|
+| 01 UX: flows and structure | 0:1 | 1 App map (6:19), 2 Navigation (4:2), 3 Home structure (7:2), 4 User flows (4:134), 5 Brief and video coverage (8:2) |
+| 02 UI: visual direction and design system | 2:4 | Logo board (6:2, mark component 6:10, lockup 6:17), Direction A board (11:322, screen 11:5), Direction B board (12:327, screen 12:5), Direction C screens: Home 16:5, Scan result 17:5, Cook mode 18:5, Meal detail 20:57, concept column 18:67 |
+| 03 Screens, states and Play Store | 2:5 | empty |
+
+Screenshots of every board: `design/screenshots/`. Photos (Figma AI generated, full size): `design/photos/`.
+
+Image hashes in the file: dal 3b6d7458c9621a74e7530d89ebb12e58c73b5ba4, poha d5e7d62d6744b662b15e3eafd916bd85f3515b41, chicken 074577203c557e1250fb2c8a076505f58a9dda20, granola bf54308ee108da6a5ed974e21078b9b8c68e0088, rice 7e8463d2d43e9528abd1e5e6e694298761f0278a.
+
+## Rules we follow
+- Follow BOTH the brief and the recording; skip nothing; every decision has a "why" with its source.
+- No client name in Figma (sample family: Alex (you), Jordan, Maya 8 with tree-nut allergy, Ray with lab report 12 Nov).
+- No pill chips, no 3D clip-art, no sparkles, no gradients/glass, no eyebrows everywhere, no em dashes.
+- Fonts: SF Pro in the app; Figma uses Inter (SF Pro does not render for the client on Windows). Headlines in B/C: Newsreader.
+
+## Structure decisions (page 01)
+Tabs: Home, Plan, Scan (raised centre), Progress, Shop. Ask LifeTwin in the header. Whose-view switcher always in the header. Family / health / settings from the avatar. Joyful Bites from Plan and a Home row. Home order: header, week strip, next meal, today's plan + suggested, shopping + this week, score only after 3 days, family, cravings. 68 screens in the app map.
+
+## Directions (page 02)
+- **A Refined green**: white, #2F7A27 (logo sprout), system font. Safe.
+- **B Warm, food-first**: #FAF6EF, herb #2E5A3A, tomato #B5472F, Newsreader headlines.
+- **C The Family Table (recommended, signature)**: paper #F6F1E8, surface #FFFDF8, herb #234A33, tomato #B8452C, saffron #9A5B00; seats A #234A33, J #8A5A2B, M #3E6A8A, R #7A4E6E.
+  Signature moves: Tonight card with the family seated (each person's adjustment), lab-report thread ("From his lab report, 12 Nov"), plate that fills instead of a score, week of plates, "Who can eat this?" scan verdicts (allergy first), cook mode with per-person step notes, hands-free, timers.
+  Home was restructured (user feedback 30 Nov: full-bleed hero did not read as Home) → greeting + week + Tonight card; full-bleed moved to Meal detail.
+
+## Next (from R&D, not yet applied)
+1 Floating Liquid Glass tab bar (iOS 26). 2 Plate/meal states with icons + labels (Differentiate Without Color). 3 Large-text Home variant. 4 Privacy lines on lab upload. 5 "Screen stays on" in cook mode. 6 Seasonal dish (cabbage dumplings) + imperfect home-cooking photo style. 7 Research board.

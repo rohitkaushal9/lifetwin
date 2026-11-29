@@ -16,3 +16,9 @@ Redesign of the LifeTwin mobile app, a family nutrition and health companion: pe
 | `audit/` | Review of the current build |
 | `design/` | Flows, visual direction and design system notes |
 | `handoff/` | Developer handoff notes and exports |
+| `meeting/` | Client, business model, pricing, call notes |
+| `proposal/` | Pricing PDF sent to the client + scripts |
+| `research/` | Trend R&D and reference notes |
+| `PROGRESS.md` | What is done and what is next |
+
+Figma: https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp (file "Demo Life"). Design only, no code.
