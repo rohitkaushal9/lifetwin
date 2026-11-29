@@ -32,3 +32,14 @@ Tabs: Home, Plan, Scan (raised centre), Progress, Shop. Ask LifeTwin in the head
 
 ## Next (from R&D, not yet applied)
 1 Floating Liquid Glass tab bar (iOS 26). 2 Plate/meal states with icons + labels (Differentiate Without Color). 3 Large-text Home variant. 4 Privacy lines on lab upload. 5 "Screen stays on" in cook mode. 6 Seasonal dish (cabbage dumplings) + imperfect home-cooking photo style. 7 Research board.
+
+## Direction C2: original LifeTwin system (30 Nov 2026), Home = node 24:5 on page 02
+Why: C's look matched the 2026 AI default (cream + serif + forest green). C2 keeps C's concept and builds the look from LifeTwin's own world.
+- Colour = people: Alex #1F7A45 (also brand), Jordan #2B4FB8, Maya #8E3A8C, Ray #B8731A. UI chrome neutral: bg #F4F4F0, surface #FFFFFF, table #E6E3DA, ink #121412, ink2 #5C605A, line #DCDCD4. Primary buttons ink black.
+- Type: Familjen Grotesk (UI, headlines) + IBM Plex Mono (dates, quantities, lab values, like a lab report). No serif.
+- The table (top view): tonight's dish as an overhead photo on a round table, the family seated around it with their colour and a status badge.
+- Status by shape, not colour: filled + check = fits, half-filled = adjusted, slash = not for them (Differentiate Without Color).
+- Plates everywhere: week of plates (4 meal segments each), today's plate (eaten solid, next dashed, planned light).
+- Lab report block set in mono with the values in use; "Not a diagnosis".
+- Floating Liquid Glass tab bar (iOS 26).
+Headline is the job ("Dinner for four at 7:00"); greeting kept small in mono (brief 6.2 still satisfied).

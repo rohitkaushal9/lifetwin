@@ -9,7 +9,8 @@
 | 28 Nov | Logo redrawn from recording (`design/logo/`) | Done; original logo requested |
 | 28 Nov | Step 2 visual directions A and B | Done |
 | 28–30 Nov | Direction C "The Family Table": Home, Meal detail, Scan result, Cook mode + concept | Done (recommended) |
-| 30 Nov | R&D on trends (`research/`) | Done; 7 changes to apply |
+| 30 Nov | R&D on trends (`research/`) | Done |
+| 30 Nov | Direction C2: original visual system, Home (node 24:5) | Done; apply to Scan, Cook, Meal detail next |
 
 ## Next
 1. Collect Pinterest / Dribbble reference screenshots with Claude in Chrome → `research/references/` (private).
