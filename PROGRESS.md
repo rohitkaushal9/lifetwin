@@ -12,10 +12,10 @@
 | 30 Nov | R&D on trends (`research/`) | Done |
 | 30 Nov | Direction C2: original visual system, Home (node 24:5) | Done; apply to Scan, Cook, Meal detail next |
 
-## Next
-1. Collect Pinterest / Dribbble reference screenshots with Claude in Chrome → `research/references/` (private).
-2. Apply the 7 R&D changes to Direction C.
-3. Client picks A / B / C; then Step 3 design system, Step 4 screens module by module.
+## Next (resume here)
+1. Apply the C2 system (node 24:5) to Scan result, Cook mode and Meal detail; lighten the dashed "next" plate segment.
+2. Review Pinterest / Dribbble references Rohit will supply (save privately in `research/references/`).
+3. Present A / B / C2 to the client; after the pick: Step 3 design system, Step 4 screens module by module.
 
 ## Open items
 - Upgrade the Figma "Demo" team to Professional (3-page cap, MCP call limit).
