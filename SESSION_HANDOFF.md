@@ -1,0 +1,73 @@
+# LifeTwin: session handoff
+
+Read this first in a new session. Last updated: 30 Nov 2026.
+
+## How to start the next session
+Paste this into Claude Code:
+
+> Continue the LifeTwin UX/UI project. Read `C:\Users\ADMIN\lifetwin\SESSION_HANDOFF.md`, `PROGRESS.md` and `design\figma.md` first, then start with the "Next steps" in the handoff.
+
+## The project in one paragraph
+LifeTwin is a US family nutrition and health app: one weekly meal plan that respects every person in a household (goals, allergies, conditions, and their confirmed lab report results), plus shopping, scanning (product, fridge, restaurant menu), cravings help (Joyful Bites), Ask LifeTwin, and progress. The client sent a product brief and a screen recording of the current app and hired Rohit to upgrade both UX and UI. Design only, no code.
+
+## Where everything is
+| What | Where |
+|---|---|
+| Private repo (project memory) | https://github.com/rohitkaushal9/lifetwin, local `C:\Users\ADMIN\lifetwin` |
+| Figma file "Demo Life" | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp (team "Demo", Starter plan, Antier-email Figma login) |
+| Client brief | `brief/LifeTwin.docx`, text in `brief/LifeTwin-brief-text.md` |
+| Current app recording | `brief/current-app-recording.mp4`, frames in `audit/frames/` |
+| Audit of the current app | `audit/audit.md` |
+| Client, business model, pricing, call notes | `meeting/business-pricing-and-client.md` |
+| Meeting notes doc (Claude Docs) | https://claude.ai/artifact/HQ2sY45NMbre9UCAeDVESf |
+| Pricing PDF sent to client | `proposal/LifeTwin_UX_UI_Proposal.pdf` (scripts in `proposal/scripts/`) |
+| Figma page / node map and design decisions | `design/figma.md` |
+| Screenshots of every board and screen | `design/screenshots/` |
+| Food photos (full size) | `design/photos/` |
+| Logo redrawn from the recording | `design/logo/lifetwin-mark.svg` |
+| Trend research with sources | `research/rnd-2026-11.md` |
+| Progress log | `PROGRESS.md` |
+
+## Deal
+$2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. states and Play Store graphics, 2 to 3 weeks. $500 advance, $1,500 at handoff, USD. Client said they are moving forward. Still to agree in writing: 2 review rounds, extras priced separately.
+
+## Rules (do not break)
+1. **No AI slop.** Rohit was hired for creativity and problem solving. Avoid the 2026 AI-default look: cream + serif (Newsreader / Fraunces) + forest green + terracotta, stacked rounded cards, bento tiles, sparkles, gradients, glass cards, 3D clip-art, pill chips, uppercase eyebrows everywhere, em dashes. Every visual decision must come from LifeTwin's own world (family seats, plates, the table, the lab report).
+2. **Follow both the brief and the recording. Skip nothing. Every decision has a "why" with its source** (brief section or video issue).
+3. **No client name in Figma.** Use the sample household: Alex (you), Jordan, Maya (8, tree-nut allergy), Ray (lab report 12 Nov). The client's name may appear only in the private repo.
+4. **Save everything to the repo and push without asking** after each step.
+5. Safety rules from the brief: never diagnose, allergy check first everywhere, no calorie numbers for children, a skipped allergy is "not answered" (never "none"), confirm lab values before saving, cite sources with an evidence grade, designed fallback states.
+6. Fonts: the app uses SF Pro; Figma shows Inter or the chosen UI font (SF Pro does not render on Windows).
+7. Figma Starter plan limits: max 3 pages; the Figma MCP call limit was hit once. Keep calls efficient. Recommend upgrading the Demo team to Professional.
+8. Pinterest / Dribbble block automation; Rohit will provide references. Keep references private in `research/references/`, never in the client Figma file.
+
+## Status
+| Step | Status |
+|---|---|
+| Audit of brief + recording | Done (`audit/audit.md`) |
+| Step 1 UX on Figma page 01: app map (68 screens), navigation, Home structure, 7 user flows, brief + video coverage table | Done, waiting for client approval |
+| Logo redrawn from video | Done; original logo requested from client |
+| Step 2 visual directions on page 02: A (refined green), B (warm food-first) | Done (safe options) |
+| Direction C "The Family Table": Home, Meal detail, Scan result "Who can eat this?", Cook mode, concept column | Done, but its look is close to the AI default |
+| **Direction C2: original visual system, Home (node 24:5)** | Done, this is the recommended direction |
+
+### Direction C2 system (recommended)
+- Colour = people: Alex #1F7A45 (also brand), Jordan #2B4FB8, Maya #8E3A8C, Ray #B8731A. Neutral chrome: bg #F4F4F0, surface #FFFFFF, table #E6E3DA, ink #121412, ink2 #5C605A, line #DCDCD4. Primary buttons ink black.
+- Type: Familjen Grotesk (UI and headlines) + IBM Plex Mono (dates, quantities, lab values). No serif.
+- The table seen from above: tonight's dish as an overhead photo on a round table, family seated around it with colour + status badge.
+- Status by shape: filled + check = fits, half-filled = adjusted, slash = not for them.
+- Plates as the progress language (week of plates, today's plate; no score until real data).
+- Lab report block in mono with the values in use and "Not a diagnosis".
+- Floating Liquid Glass tab bar (iOS 26).
+
+## Next steps (start here)
+1. Apply the C2 system to **Scan result** (family around the table, verdicts by shape, allergy first), **Cook mode** and **Meal detail**. Lighten the dashed "next" plate segment.
+2. Review the Pinterest / Dribbble references Rohit sends; confirm C2 looks like nothing else.
+3. Apply the remaining R&D items: large-text Home variant, privacy lines on lab upload, "Screen stays on" in cook mode, a seasonal dish (cabbage dumplings) in the ideas rail.
+4. Prepare A / B / C2 for the client to pick; after the pick: Step 3 design system, Step 4 screens module by module (onboarding, Home, Plan, Shop, Scan, Ask and insights, Family and health, Safety, Settings), Step 5 states, Step 6 Play Store graphics + handoff.
+
+## Waiting on the client
+- Original logo file (SVG / AI / large PNG).
+- TestFlight access or screenshots of screens not in the recording (Family, Settings, Ask LifeTwin, Cook mode, Notifications).
+- Approval of page 01 (UX structure).
+- Keep the green brand colour or not.
