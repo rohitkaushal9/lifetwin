@@ -12,6 +12,8 @@
 | 30 Nov | R&D on trends (`research/`) | Done |
 | 30 Nov | Direction C2: original visual system, Home (node 24:5) | Done; apply to Scan, Cook, Meal detail next |
 
+| 2 Dec | Contractor agreement signed by Rohit and sent on WhatsApp (contract itself kept out of the repo: confidential) | Waiting for countersigned copy, $500 advance, original logo |
+
 ## Next (resume here)
 1. Apply the C2 system (node 24:5) to Scan result, Cook mode and Meal detail; lighten the dashed "next" plate segment.
 2. Review Pinterest / Dribbble references Rohit will supply (save privately in `research/references/`).
