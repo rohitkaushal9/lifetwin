@@ -154,3 +154,5 @@ Replaces the first onboarding screens and the samples. Comparison with the refer
 - Photos: home-cooked food only (Rohit, 4 Dec), see design/photos/CREDITS.md. Welcome dinner is now "Beef and pepper stew" (blue pot photo); casserole photo peeks behind.
 Nodes: section A 77:628 (Welcome 77:458, 77:512, 77:562), section B 79:960 (B1 79:458 ... B9 79:902). Components updated: Button pill radius 28 h56, Choice card soft, Text field radius 20 h60, Top bar Step=1..9 with plate progress, new Tile set 76:145.
 Screenshots: 70-onboarding-A-entry.png, 71-onboarding-B-questions.png.
+
+Fix (4 Dec): Welcome 2 update line shortened to one line: "Less saturated fat at dinner" (Rohit spotted the 2-line wrap).
