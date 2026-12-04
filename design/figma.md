@@ -209,3 +209,10 @@ N6 v2 (5 Dec): Rohit said N6 looked basic. Rebuilt as a scrolling screen (390x11
 Progress (5 Dec): Rohit disliked the centred ring + "1 of 5" and then a full-width segmented bar. Chosen: a progress ring around the Back button (52 px ring, 3 px, teal arc grows 1/5 per question over a grey track; Back moved to x 24 so the ring edge sits on the 20 px margin). No visible step text; screen readers get "Question N of 5" on the Back button.
 N6 v3 (5 Dec): Rohit: no scrolling, all data on one 390x844 screen; and the logo's second dot merged with its background. Logo badge now teal with white ü and mint second dot (as on the splash). Removed the subtitle (privacy line is on every question) and the "The rest of your day" title (row labels already say it). Hero photo 132 px, rows 74 px, targets in one strip ("90 g protein, 38 g fiber, 5 veg servings" under "Daily targets, set for your age, body and activity."), Save my plan at y 754 like Continue. Sticky bar removed.
 N6 audit fixes (5 Dec): snack reason changed to "Better sleep: light, no added sugar" (Alex never picked More protein); added "Every meal checked for your shellfish allergy" with a green check under the heading (brief §7: allergy check first); 11 px mono labels on N6 and N2 units raised to 13 px (brief §10.13); hero photo 120 px to keep one screen.
+### N6 variations (5 Dec), section 101:14 on page 03
+Rohit asked for 3-4 more directions for Your plan is ready. Same data in all (heading, shellfish allergy check, 4 meals with reasons, targets with "set for your age, body and activity", black Save my plan, Edit answers), all one 390x844 screen.
+- V1 Photo first (101:15): dinner photo across the top under the status bar, white sheet (radius 28) with heading and the 4 meals in time order.
+- V2 Gallery (101:73): 2x2 photo tiles, names and reasons broken into even two-line pairs.
+- V3 Bold teal (101:129): teal header like Welcome variation B, dinner card overlapping it, rest of day card below.
+- V4 Day timeline (101:186): round photos joined by a mint line, dinner ringed in teal ("Dinner, tonight"), targets as 3 large number tiles.
+Screenshot 78.
