@@ -283,3 +283,4 @@ Rohit: "this screen need to improve check the reference again"; he allowed remov
 - Rohit questioned highlighting "4 of 4"; agreed, it reads like a score. The big number was replaced with the four family avatars (56 px, each with a check, names under). Nutrients stay as plain text.
 - Round 3 (Rohit marked the headline/bowl/notch area): bowl moved below the headline (no text over food), camera notch removed, phone lowered for air under the headline.
 - J2: removed the round send-arrow button next to the answer bubble (Rohit asked why it was there; it was a copied reference device with no function).
+- N5 Any food allergies (89:485): "No food allergies" moved out of the allergen grid, below a hairline, as an outlined tile (no fill, no shadow), so it reads as the opposite answer, not a tenth allergen. Selecting it clears the allergens and vice versa.
