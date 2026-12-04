@@ -263,3 +263,12 @@ Rohit shared 4 references (an AI meal tracking app, a recipe app store set, Gree
 - Not taken: serif type, pill macro tags, glass. Buttons stay black.
 - QA: every screen checked; moved the content blocks down so headlines and the bowl breathe under the logo row.
 - Screenshot: 86-entry-J-cocotte-reference.png.
+
+### J v2: rebuilt after "check the reference again" (5 Dec 2026)
+
+Rohit said J was a good start but needed more, then asked me to check the reference again. The first J copied Cocotte's colours and cards but not its structure. v2 follows the structure:
+- 1 (teal): huge left headline over the plate; a phone mockup showing the app (Tonight, chicken curry with rice, a row per person with a check); a big centred number card overlapping the phone, "TONIGHT'S DINNER / 4 of 4 fit", with a plain-text targets row (Protein 32 g, Fiber 9 g, Sodium 640 mg; targets from brief section 13) in place of Cocotte's macro pills.
+- 2 (cream): a conversation like Cocotte's cook panel, mapped to Ask: question bubble "Ray's LDL came back at 128. What changes?", a report row (Lab report, Ray, Confirmed today, LDL 128) like the voice-note player, small round buttons (Ray, send), LifeTwin answer "Dinners this week use less saturated fat.", centred headline at the bottom.
+- 3 (cream): scan viewfinder corners around the dish (the brief's "scan"), stacked result cards: "Apple and walnut salad / Not for Maya: walnuts" with a 3/4 fit ring (Cocotte's "92 suitable"), and "Swap for Maya / Same salad with seeds" behind.
+- Kept off: serif on cream (banned AI look), pill tags, glass. Buttons black.
+- Screenshot: 87-entry-J-v2-cocotte-structure.png (86 is the first J).
