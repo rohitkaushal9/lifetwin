@@ -87,3 +87,5 @@ Each logo shown in 5 brand colourways (tile, small tile, mark on white). Colour 
 - Saffron excluded as brand colour: white on it 3.8:1 fails AA; stays Ray's accent.
 To fix in refinement: pale tint second person is faint on white; use a mid tone for on-white marks.
 Screenshot: design/screenshots/54-logo-colourways.png
+
+Update (4 Dec): Rohit removed 06 Parent and sprout and 02 The table. Remaining 6: 04 Side by side, N8 Smiling ü, N6 Twin loop, N10 Twin pulse, N12 Circle of two, N11 Reflection.
