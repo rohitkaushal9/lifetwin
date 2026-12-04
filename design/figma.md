@@ -119,3 +119,5 @@ Export: design/logo/LifeTwin_Colour_Options.png (copy in Downloads).
 Update (4 Dec): logo boards 57:5 and 61:5 moved to their own page "04 Logo and colours" (62:5). Page 02 now holds only UI directions and screens.
 
 Update (4 Dec): colour board 61:5 now has 6 options: added 05 Sunshine gold #A16207 / #FDE68A (cheerful morning kitchen, energy, vitamin D) and 06 Charcoal and lime #1F2421 / #C5F06B (calm, premium, food photos stand out, lime for freshness).
+
+Update (4 Dec): Rohit leans to 02 Basil green #1F7A45 (tint #A8D5B5) as the working theme while the client decides. C2 screens are ink-led; green is used there only as Alex's person colour, so if basil green is confirmed, Alex needs a new person colour before the brand green goes on buttons, tabs and the icon.
