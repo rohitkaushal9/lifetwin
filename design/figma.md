@@ -195,3 +195,10 @@ Cobalt was a mix-up; the client's pick is Ocean teal. brand/primary #0F766E (whi
 - Inside the app / Tonight 88:546: "Tonight", "Greek chicken", "7:00 pm, serves 4", card "Fits everyone today" (one bar per person, person colour dot before each name), note "Less salt for Ray, extra protein for Maya.", button "Start cooking".
 - Decision (Rohit, 5 Dec): primary buttons stay BLACK (ink/primary) with the teal theme; he likes the bold Welcome with black buttons. Bold section renamed "variation B: bold brand colour".
 Screenshot 69-opening-and-first-look.png.
+
+### B3. Questions with plan dock (5 Dec), section 89:236 on page 03 (y 3500)
+Rohit: B2 solves the UX but looks congested. Cause: the 138 px plan card at the top competed with the question; 18 px headings; 10 px gaps.
+Fix: same 5 steps and brief wording, but the live plan moves to a bottom "Plan dock" (white sheet, top radius 28) with a round plate photo (80 px, white rim) rising above its edge, "TONIGHT FOR ALEX", the dish and the latest change; the black button sits in the dock. Top of screen = one big question (Title 1, 28 px), subtitle 15 px, 12 px gaps, 72 px tiles.
+Screens: N1 About you 89:237, N2 Your body 89:289, N3 What matters most 89:365, N4 Any way you like to eat 89:442, N5 Any food allergies 89:485.
+Tile component fix: check mark is now vertically centred on the right (absolute, constraints right + centre), padding right 34 on both states so labels wrap the same.
+QA rule (Rohit, 5 Dec): screenshot every screen one by one before reporting; check margins, padding, overlaps, blank space, one-word second lines.
