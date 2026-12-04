@@ -75,3 +75,15 @@ Every card carries a colour reason. Screenshot: design/screenshots/52-logo-picks
 Rohit: of the new ideas only N6 Twin loop; no food/fruit/veg. What he loves in 04: health (H) + two people + LifeTwin in one simple shape. Research: "two people forming a plus" already exists (Dribbble, Vitality Healthcare); Twin Health (digital twin competitor) uses colourful heart shapes; health logos are moving away from crosses toward human figures, circles (wholeness), upward movement. So: no plus of people, no hearts, no food.
 Your picks: 04, N6, 01, 02, 06. New: N8 Smiling ü (cobalt; the two i's of LifeTwin join into a smile) · N9 W for Twin (saffron; two people arms up; reads more as "YY") · N10 Twin pulse (ink + green; heartbeat peaks are a tall and a small person) · N11 Reflection (teal; person + mirror image; weak, reads like a divide sign) · N12 Circle of two (green; arms make one circle) · N13 Half data (ink + cobalt dots; half solid you, half data twin; dots vanish at 32 px).
 Screenshot: design/screenshots/53-logo-round4-people-health-twin.png
+
+### Colourways (4 Dec 2026), board 46:5 replaces 45:5
+Kept: 04 Side by side, N8 Smiling ü, N6 Twin loop, N10 Twin pulse, N12 Circle of two, N11 Reflection, 02 The table, 06 Parent and sprout (Rohit said "04, zero and 6": both 06 and N6 kept until he confirms). Erased: 01, N9, N13.
+Each logo shown in 5 brand colourways (tile, small tile, mark on white). Colour tests: (1) white text passes WCAG AA 4.5:1 so it can be the app's button colour, (2) distinct in the App Store (nutrition apps are green/orange; Twin Health multicolour hearts), (3) fits "colour = people" (brand colour that equals a person colour forces that person to change colour).
+- Cobalt #2B4FB8 (tint #BFD0FF) 7.2:1: trust/calm, distinct; trade-off Jordan needs a new colour.
+- Green #1F7A45 (#A8D5B5) 5.3:1: continuity with current app; trade-off most common in category, Alex's colour.
+- Teal #0F6E6E (#8FCFC6) 6.0:1: between health green and trust blue, rare, no person conflict; trade-off cooler.
+- Plum #8E3A8C (#E7C3E6) 6.7:1: most ownable; trade-off Maya's colour, can read as beauty.
+- Ink #121412 (#C9CCC4) 18.9:1: lets people colours/photos lead; trade-off weak on home screen.
+- Saffron excluded as brand colour: white on it 3.8:1 fails AA; stays Ray's accent.
+To fix in refinement: pale tint second person is faint on white; use a mid tone for on-white marks.
+Screenshot: design/screenshots/54-logo-colourways.png
