@@ -156,3 +156,5 @@ Nodes: section A 77:628 (Welcome 77:458, 77:512, 77:562), section B 79:960 (B1 7
 Screenshots: 70-onboarding-A-entry.png, 71-onboarding-B-questions.png.
 
 Fix (4 Dec): Welcome 2 update line shortened to one line: "Less saturated fat at dinner" (Rohit spotted the 2-line wrap).
+
+Variation (4 Dec): Rohit found Welcome too light. Copy made as section "Onboarding / A. Entry (variation B: bold green)" 81:341 (screens 81:342, 81:383, 81:420), above the original A section: solid brand-green hero, white logo/status bar/Sign in, white page, white badge with green tick, deeper card shadows. Screenshot 73-onboarding-A-entry-variation-bold.png. Original light version kept for comparison.
