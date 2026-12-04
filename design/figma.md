@@ -158,3 +158,22 @@ Screenshots: 70-onboarding-A-entry.png, 71-onboarding-B-questions.png.
 Fix (4 Dec): Welcome 2 update line shortened to one line: "Less saturated fat at dinner" (Rohit spotted the 2-line wrap).
 
 Variation (4 Dec): Rohit found Welcome too light. Copy made as section "Onboarding / A. Entry (variation B: bold green)" 81:341 (screens 81:342, 81:383, 81:420), above the original A section: solid brand-green hero, white logo/status bar/Sign in, white page, white badge with green tick, deeper card shadows. Screenshot 73-onboarding-A-entry-variation-bold.png. Original light version kept for comparison.
+
+### B2. Questions with live plan (4 Dec, recommended): Rohit asked "why hire us if the 9 questions look like the client's app?"
+Section "Onboarding / B2. Questions with live plan (recommended)" 82:828 on page 03. The same 9 brief questions in the brief's wording, grouped into 5 screens, with a "Live plan card" at the top that changes after every answer (solves brief gap 3: value before sign-up).
+- L1 About you 82:380: name, birthday (3 fields), sex at birth (segmented), "Your background" optional row opening sheet L1b 82:447 (says it never decides food).
+- L2 Your body 82:487: ft/lb or cm/kg, steppers, activity card + slider.
+- L3 What matters most 82:569: 8 goal tiles, any number, green only on the name.
+- L4 Any way you like to eat 82:652: 8 tiles.
+- L5 Any food allergies 82:712: 9 allergens + "No food allergies"; skip = "not answered", never "no allergies"; button "See my plan".
+- L6 Your plan is ready 82:776: wide-smile ü, real first day (breakfast, lunch, dinner, snack, each with photo + reason), targets protein/fiber/veg (no calories), "Save my plan", "Edit my answers". Covers checklist C2 and the C3 entry.
+Every step has Skip and a 5-slice plate progress. Answers stay on the phone until saved. Section B (79:960, one question per screen) is kept as the safe fallback.
+Screenshot 74-onboarding-B2-live-plan.png.
+
+### UX writing pass (4 Dec): no AI-sounding lines
+Applied across sections 77:628, 81:341, 82:828, 79:960:
+- "One lab report in, a better plan out" -> "Meals that follow your lab results"
+- "Upload a report, confirm the values, and the meals adjust." -> "Upload a report and confirm the numbers. Meals change to match."
+- "Allergies checked before every bite" -> "Allergies come first"; subtitle "Every meal, scan and answer checks everyone's allergies before anything else."
+- "respect" -> "fit"; "Shellfish removed from 214 recipes" -> "No shellfish in any meal, scan or answer"; "Alex, the one who plans the meals" -> "You plan the meals for your home".
+Photos: new home-cooked Freepik photos (porridge, chickpea salad, yogurt with berries) in design/photos, credits in CREDITS.md.
