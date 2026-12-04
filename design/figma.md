@@ -55,4 +55,12 @@ Client asked Rohit for a new logo. Logo design is NOT in the signed agreement: q
 Marks hand-drawn as vectors (no Figma AI, nothing to disclose under 9.4). Each card: app icon at 112/56/32 + horizontal lockup in Familjen Grotesk Bold.
 Keywords used (from the brief): family at one table; twin / pair; the loop (Plan, Shop, Cook, Track, Learn, Adjust); calm, warm, not a diet; grounded in your results. Avoid: heart + leaf, apple, scale, tape, DNA, sparkles, gradients.
 01 Two leaves (green) · 02 The table (ink + 4 seat colours, ties to C2) · 03 One loop (tomato; six plates, reads a little like a life ring) · 04 Side by side (cobalt; also reads as "Hi") · 05 Two spoons (plum) · 06 Parent and sprout (saffron) · 07 Overlap (teal; check Mastercard-like resemblance) · 08 Lab to leaf (charcoal + lime) · 09 Family bowl (cranberry) · 10 Home plate (navy + coral; most generic).
-Screenshot: design/screenshots/50-logo-directions-10.png
+Screenshot (round 1, removed): was 50-logo-directions-10.png
+
+### Round 2 (4 Dec 2026), board 41:5 replaces 38:5
+Rohit likes 01, 02, 04, 06; favourite 04. Dropped 03, 05, 07, 08, 09, 10.
+- 04 Side by side: 04a original (reads "Hi"), 04b Twins (equal people, arm curves like a smile), 04c Family of three (person colours, light tile; also reads "Hi"), 04d Leaf people (04 + 01).
+- 01 Two leaves: 01a original, 01b Open arms (head above leaves), 01c On the plate.
+- 02 The table: 02a original, 02b Brand green (white table, green plate), 02c Light with big seats.
+- 06 Parent and sprout: 06a original, 06b Green, 06c From the seed (ink tile).
+Screenshot: design/screenshots/51-logo-directions-round2.png
