@@ -1,6 +1,6 @@
 # LifeTwin: session handoff
 
-Read this first in a new session. Last updated: 30 Nov 2026.
+Read this first in a new session. Last updated: 4 Dec 2026.
 
 ## How to start the next session
 Paste this into Claude Code:
@@ -27,6 +27,13 @@ LifeTwin is a US family nutrition and health app: one weekly meal plan that resp
 | Logo redrawn from the recording | `design/logo/lifetwin-mark.svg` |
 | Trend research with sources | `research/rnd-2026-11.md` |
 | Progress log | `PROGRESS.md` |
+
+## Latest (2–4 Dec 2026)
+- Client sent the Contractor Agreement (effective 1 Dec 2026, delivery by **22 Dec 2026**). Rohit signed it on 2 Dec and sent it on WhatsApp; an email copy to mandadapu.gowtham17@gmail.com from kaushalrohit482@gmail.com is still recommended. Waiting for the countersigned copy and the original logo. The $500 advance is parked for now (Rohit's call).
+- The signed PDF is in Downloads only (`Lifetwin_Contractor_Agreement_signed_Rohit_Kaushal.pdf`). The contract is confidential: never put it in the repo.
+- Contract points that affect the work: design files must live in a **Company-owned Figma workspace** (6.7); disclose AI tools and AI-generated assets (9.4, 6.6); no client confidential info in unapproved AI tools or personal cloud storage without written approval (8.4); WCAG 2.1 AA + Apple HIG + Material Design (2.2); free minor changes and post-launch support are included (2.4, 2.5); Schedule D is signed only at project end.
+- Logo design is NOT in scope; the app icon = adapt the existing logo into store sizes. A new logo is a new requirement, priced separately in writing.
+- Figma connector was disconnected on 4 Dec. Reconnect in claude.ai Settings → Connectors → Figma, ideally with the account invited to the client's workspace, then move "Demo Life" there.
 
 ## Deal
 $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. states and Play Store graphics, 2 to 3 weeks. $500 advance, $1,500 at handoff, USD. Client said they are moving forward. Still to agree in writing: 2 review rounds, extras priced separately.
@@ -61,6 +68,7 @@ $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. st
 - Floating Liquid Glass tab bar (iOS 26).
 
 ## Next steps (start here)
+0. Reconnect Figma and confirm the account; move the file to the client-owned workspace if one is ready.
 1. Apply the C2 system to **Scan result** (family around the table, verdicts by shape, allergy first), **Cook mode** and **Meal detail**. Lighten the dashed "next" plate segment.
 2. Review the Pinterest / Dribbble references Rohit sends; confirm C2 looks like nothing else.
 3. Apply the remaining R&D items: large-text Home variant, privacy lines on lab upload, "Screen stays on" in cook mode, a seasonal dish (cabbage dumplings) in the ideas rail.
