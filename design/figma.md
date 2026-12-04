@@ -272,3 +272,10 @@ Rohit said J was a good start but needed more, then asked me to check the refere
 - 3 (cream): scan viewfinder corners around the dish (the brief's "scan"), stacked result cards: "Apple and walnut salad / Not for Maya: walnuts" with a 3/4 fit ring (Cocotte's "92 suitable"), and "Swap for Maya / Same salad with seeds" behind.
 - Kept off: serif on cream (banned AI look), pill tags, glass. Buttons black.
 - Screenshot: 87-entry-J-v2-cocotte-structure.png (86 is the first J).
+
+### J1 refined: Cocotte panel 1 structure (5 Dec)
+Rohit: "this screen need to improve check the reference again"; he allowed removing the body text on screen 1.
+- Headline 52/52 Familjen Grotesk Bold, its last line overlaps the cut-out bowl (290 px, bleeds right).
+- Light phone mockup (white, pale 5 px frame, rotated 4°) sits behind the bowl, showing Tonight with a real photo of the same dinner (different photo: home-butter-chicken-bowl-table.jpg) and the per-person rows.
+- Wide number card (342 x 150) across the phone: TONIGHT'S DINNER / 4 of 4 (76 px) fit / Protein, Fiber, Sodium in plain text (no macro pills). Ray's row peeks out under the card.
+- Body text removed on this screen only. Screenshot 88.
