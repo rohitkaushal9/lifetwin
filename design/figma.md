@@ -49,3 +49,10 @@ Headline is the job ("Dinner for four at 7:00"); greeting kept small in mono (br
 - **Cook mode (34:5)**: ink background for the kitchen, large Familjen step text, mono quantities, 7-step progress, Ray's upcoming step note in his colour with the lab-report reason, mono timer, voice "next/back" and "Screen stays on while you cook" (R&D item 5, done).
 - **Meal detail (35:5)**: full-bleed overhead photo on top, plain sheet below (no gradient over the photo); "Made for everyone at the table" reuses Home's seat rows, status key and Start cooking / Swap.
 - Home: dashed "next" segments (today plate 24:197, day 15 plate 24:128) lightened to ink at 35%.
+
+## Logo directions (4 Dec 2026), board 38:5 on page 02 (above everything, y -1027)
+Client asked Rohit for a new logo. Logo design is NOT in the signed agreement: quote it separately in writing before delivering (suggested $150-250 for 10 directions, 1 refined final, app icon sizes).
+Marks hand-drawn as vectors (no Figma AI, nothing to disclose under 9.4). Each card: app icon at 112/56/32 + horizontal lockup in Familjen Grotesk Bold.
+Keywords used (from the brief): family at one table; twin / pair; the loop (Plan, Shop, Cook, Track, Learn, Adjust); calm, warm, not a diet; grounded in your results. Avoid: heart + leaf, apple, scale, tape, DNA, sparkles, gradients.
+01 Two leaves (green) · 02 The table (ink + 4 seat colours, ties to C2) · 03 One loop (tomato; six plates, reads a little like a life ring) · 04 Side by side (cobalt; also reads as "Hi") · 05 Two spoons (plum) · 06 Parent and sprout (saffron) · 07 Overlap (teal; check Mastercard-like resemblance) · 08 Lab to leaf (charcoal + lime) · 09 Family bowl (cranberry) · 10 Home plate (navy + coral; most generic).
+Screenshot: design/screenshots/50-logo-directions-10.png
