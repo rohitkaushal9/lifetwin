@@ -35,7 +35,7 @@ LifeTwin is a US family nutrition and health app: one weekly meal plan that resp
 - Logo design is NOT in scope; the app icon = adapt the existing logo into store sizes. A new logo is a new requirement, priced separately in writing.
 - Figma reconnected on 4 Dec (same Antier-email account, Demo team). No client-owned workspace visible yet; move "Demo Life" there once the client invites this account (contract 6.7).
 
-- 4 Dec: client now asks Rohit for a new logo. Client presentation artboard on page 02 (48:5, export design/logo/LifeTwin_Logo_Concepts.png): 6 logos, each with its own reasoned colour. Next: client picks one, then refine + app icon set + apply its colour across the app (reassign any clashing person colour). Notes in design/figma.md. Quote it separately in writing first (out of contract scope). Next: client picks 1-2, then refine + app icon set.
+- 4 Dec: client now asks Rohit for a new logo. Client presentation artboard on page 02 (49:5, export design/logo/LifeTwin_Logo_Options.png; logos shown in phone context): 6 logos, each with its own reasoned colour. Next: client picks one, then refine + app icon set + apply its colour across the app (reassign any clashing person colour). Notes in design/figma.md. Quote it separately in writing first (out of contract scope). Next: client picks 1-2, then refine + app icon set.
 
 ## Deal
 $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. states and Play Store graphics, 2 to 3 weeks. $500 advance, $1,500 at handoff, USD. Client said they are moving forward. Still to agree in writing: 2 review rounds, extras priced separately.
