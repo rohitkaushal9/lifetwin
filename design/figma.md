@@ -186,3 +186,6 @@ Review fixes (4 Dec, Rohit: "some mistakes"): L1 "Prefer not to say" touched the
 - person/jordan #2B4FB8 -> Rose #BE185D (white 6.0:1) so no person shares the brand colour.
 - 181 hard-coded greens bound to the brand variables, so a future colour change is one variable edit.
 - Style guide labels updated. Screenshots 60, 70, 71, 73, 74 refreshed. Logo boards on page 04 left as the record of options.
+
+## Colour theme correction: Ocean teal (4 Dec, final client choice)
+Cobalt was a mix-up; the client's pick is Ocean teal. brand/primary #0F766E (white 5.5:1), brand/primary-tint #99E6DA, brand/primary-soft #E3F2EF. person/alex Aqua #0E7490 -> Rose #BE185D (aqua sat too close to teal), person/jordan back to Cobalt #2B4FB8. status/fits green #1F7A45 unchanged (always with tick shape + "Fits" word, since it is near teal in hue). Style guide labels and screenshots 60, 70, 71, 73, 74 refreshed.
