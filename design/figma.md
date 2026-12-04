@@ -282,3 +282,4 @@ Rohit: "this screen need to improve check the reference again"; he allowed remov
 - Round 2 ("check again and match the reference"): proportions matched to the reference panel. Headline 58/56; bowl 246 px overlapping "your table"; phone 222 x 360 with a camera notch, sans time and a large dish photo (194 x 134); the phone now ends behind the card. Card 300 x 182, warm off-white (bg colour), letterspaced caps label.
 - Rohit questioned highlighting "4 of 4"; agreed, it reads like a score. The big number was replaced with the four family avatars (56 px, each with a check, names under). Nutrients stay as plain text.
 - Round 3 (Rohit marked the headline/bowl/notch area): bowl moved below the headline (no text over food), camera notch removed, phone lowered for air under the headline.
+- J2: removed the round send-arrow button next to the answer bubble (Rohit asked why it was there; it was a copied reference device with no function).
