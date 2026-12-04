@@ -47,7 +47,7 @@ $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. st
 3. **No client name in Figma.** Use the sample household: Alex (you), Jordan, Maya (8, tree-nut allergy), Ray (lab report 12 Nov). The client's name may appear only in the private repo.
 4. **Save everything to the repo and push without asking** after each step.
 5. Safety rules from the brief: never diagnose, allergy check first everywhere, no calorie numbers for children, a skipped allergy is "not answered" (never "none"), confirm lab values before saving, cite sources with an evidence grade, designed fallback states.
-6. Fonts: the app uses SF Pro; Figma shows Inter or the chosen UI font (SF Pro does not render on Windows).
+6. Fonts: free Google Fonts only: Familjen Grotesk + IBM Plex Mono (OFL), bundled in the app.
 7. Figma Starter plan limits: max 3 pages; the Figma MCP call limit was hit once. Keep calls efficient. Recommend upgrading the Demo team to Professional.
 8. Pinterest / Dribbble block automation; Rohit will provide references. Keep references private in `research/references/`, never in the client Figma file.
 

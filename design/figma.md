@@ -130,3 +130,5 @@ Order agreed with Rohit: style guide first, then components, then screens.
 - Text styles: Display 34, Title 1 28, Title 2 22, Title 3 18, Body 16, Body strong 16, Callout 15, Subhead 14, Footnote 13, Caption 12, Button 16 (Familjen Grotesk); Mono / Data 13, Mono / Small 11 (IBM Plex Mono). Build uses SF Pro / Roboto with the same scale.
 - Status shapes: Fits (filled + check), Adjusted (half), Not for them (slash), Not answered (dashed ring).
 - Screenshot: design/screenshots/60-style-guide.png. Next: components on the same page.
+
+Decision (4 Dec): fonts are free Google Fonts only. Familjen Grotesk (words) + IBM Plex Mono (numbers), both Open Font License, bundled in the app (replaces the earlier SF Pro / Roboto note). Fallback if the client asks for more accessibility: Atkinson Hyperlegible Next for body text.
