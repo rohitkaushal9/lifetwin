@@ -245,3 +245,11 @@ Rohit shared 4 references (an AI meal tracking app, a recipe app store set, Gree
 - Not taken from the references: serif type, glass cards, pill tags.
 - QA: every screen checked one by one; fixed the "results." orphan and the gap above the buttons.
 - Screenshot: 84-entry-H-reference-cutout-plate.png.
+
+## Entry variation I, from the GreenBite reference (5 Dec 2026)
+
+- Section 124:274 on page 03. White screen, a flat brand-soft circle at the top right, a big top-down bowl cut-out (326 px) at the top with a soft shadow, then the logo row (badge + LifeTwin), a left-aligned Display 34 headline whose second line is brand teal, the body, centred page dots, black Get started and See how it works. Sign in stays top right.
+- Taken from the reference: the hero bowl, the logo under the food, the two-tone headline, the calm white page. Not taken: green buttons (ours stay black), the "Already have an account?" line (not our copy), leaf decorations.
+- Dishes: chickpea salad (one plan for everyone), chickpea vegetable soup (legumes for heart health, lab results), yogurt with muesli and nuts (allergies; Maya has a tree-nut allergy). Same isolated-on-white photo series as H; none repeat H.
+- QA: every screen checked; fixed the salad looking small inside a wide rim (tighter crop) and the gap above the dots.
+- Screenshot: 85-entry-I-greenbite-reference.png.
