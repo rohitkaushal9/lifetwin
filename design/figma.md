@@ -284,3 +284,11 @@ Rohit: "this screen need to improve check the reference again"; he allowed remov
 - Round 3 (Rohit marked the headline/bowl/notch area): bowl moved below the headline (no text over food), camera notch removed, phone lowered for air under the headline.
 - J2: removed the round send-arrow button next to the answer bubble (Rohit asked why it was there; it was a copied reference device with no function).
 - N5 Any food allergies (89:485): "No food allergies" moved out of the allergen grid, below a hairline, as an outlined tile (no fill, no shadow), so it reads as the opposite answer, not a tenth allergen. Selecting it clears the allergens and vice versa.
+
+### Questions with icons (variation, 5 Dec)
+Rohit asked for an icon variation of the original question screens. New section "Onboarding / B3. Questions with icons (variation)" to the right of B3; originals untouched.
+- N4 Any way you like to eat / icons (139:275): icon badge on top, label below (tiles are 84 tall, so long labels like Mediterranean stay on one line).
+- N5 Any food allergies / icons (139:388): icon badge left of the label.
+- Badge matches the goal tiles: soft brand circle, 1.6-2 px teal line icon; white circle on selected tiles. Selected state = border + tint (no extra check).
+- Halal and Kosher share one "certified" icon on purpose (no religious symbols).
+- Note: the original N5 has "No food allergies" back inside the grid (the separation was undone in Figma), so the copy follows that.
