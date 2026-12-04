@@ -293,3 +293,5 @@ Rohit asked for an icon variation of the original question screens. New section 
 - Halal and Kosher share one "certified" icon on purpose (no religious symbols).
 - Note: the original N5 has "No food allergies" back inside the grid (the separation was undone in Figma), so the copy follows that.
 - N5 Any food allergies / photos (140:298): third version, real food cut-outs (46 px) instead of line icons; "No food allergies" keeps the check icon (no food to show). Selected tile keeps the cut-out on the tint (true transparency, not white boxes).
+- Photo version polish: tiles 64 tall, photo slot 64 x 52; every food scaled by its visible area (optical sizing) so wide, flat foods (bread, sesame, almonds) no longer look smaller than tall ones (milk, shrimp). Source slots: design/photos/allergens/slot-*.png.
+- "No food allergies" shortened to "No allergies" on both variations (Rohit asked for one line). Brief wording is "No food allergies"; flag to client if they want the long form.
