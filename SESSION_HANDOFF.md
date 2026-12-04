@@ -1,6 +1,6 @@
 # LifeTwin: session handoff
 
-Read this first in a new session. Last updated: 4 Dec 2026.
+Read this first in a new session. Last updated: 4 Dec 2026 (evening).
 
 ## How to start the next session
 Paste this into Claude Code:
@@ -33,7 +33,7 @@ LifeTwin is a US family nutrition and health app: one weekly meal plan that resp
 - The signed PDF is in Downloads only (`Lifetwin_Contractor_Agreement_signed_Rohit_Kaushal.pdf`). The contract is confidential: never put it in the repo.
 - Contract points that affect the work: design files must live in a **Company-owned Figma workspace** (6.7); disclose AI tools and AI-generated assets (9.4, 6.6); no client confidential info in unapproved AI tools or personal cloud storage without written approval (8.4); WCAG 2.1 AA + Apple HIG + Material Design (2.2); free minor changes and post-launch support are included (2.4, 2.5); Schedule D is signed only at project end.
 - Logo design is NOT in scope; the app icon = adapt the existing logo into store sizes. A new logo is a new requirement, priced separately in writing.
-- Figma connector was disconnected on 4 Dec. Reconnect in claude.ai Settings → Connectors → Figma, ideally with the account invited to the client's workspace, then move "Demo Life" there.
+- Figma reconnected on 4 Dec (same Antier-email account, Demo team). No client-owned workspace visible yet; move "Demo Life" there once the client invites this account (contract 6.7).
 
 ## Deal
 $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. states and Play Store graphics, 2 to 3 weeks. $500 advance, $1,500 at handoff, USD. Client said they are moving forward. Still to agree in writing: 2 review rounds, extras priced separately.
@@ -57,6 +57,7 @@ $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. st
 | Step 2 visual directions on page 02: A (refined green), B (warm food-first) | Done (safe options) |
 | Direction C "The Family Table": Home, Meal detail, Scan result "Who can eat this?", Cook mode, concept column | Done, but its look is close to the AI default |
 | **Direction C2: original visual system, Home (node 24:5)** | Done, this is the recommended direction |
+| C2 Scan result 33:5, Cook mode 34:5, Meal detail 35:5; dashed next-plate segments lightened | Done 4 Dec (screenshots 40-43) |
 
 ### Direction C2 system (recommended)
 - Colour = people: Alex #1F7A45 (also brand), Jordan #2B4FB8, Maya #8E3A8C, Ray #B8731A. Neutral chrome: bg #F4F4F0, surface #FFFFFF, table #E6E3DA, ink #121412, ink2 #5C605A, line #DCDCD4. Primary buttons ink black.
@@ -68,10 +69,10 @@ $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. st
 - Floating Liquid Glass tab bar (iOS 26).
 
 ## Next steps (start here)
-0. Reconnect Figma and confirm the account; move the file to the client-owned workspace if one is ready.
-1. Apply the C2 system to **Scan result** (family around the table, verdicts by shape, allergy first), **Cook mode** and **Meal detail**. Lighten the dashed "next" plate segment.
+0. Move the file to the client-owned Figma workspace once the client invites this account (Figma reconnected 4 Dec).
+1. Done 4 Dec: C2 on Scan result, Cook mode, Meal detail.
 2. Review the Pinterest / Dribbble references Rohit sends; confirm C2 looks like nothing else.
-3. Apply the remaining R&D items: large-text Home variant, privacy lines on lab upload, "Screen stays on" in cook mode, a seasonal dish (cabbage dumplings) in the ideas rail.
+3. Apply the remaining R&D items: large-text Home variant, privacy lines on lab upload, a seasonal dish (cabbage dumplings) in the ideas rail.
 4. Prepare A / B / C2 for the client to pick; after the pick: Step 3 design system, Step 4 screens module by module (onboarding, Home, Plan, Shop, Scan, Ask and insights, Family and health, Safety, Settings), Step 5 states, Step 6 Play Store graphics + handoff.
 
 ## Waiting on the client

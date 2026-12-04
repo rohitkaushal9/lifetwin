@@ -13,9 +13,10 @@
 | 30 Nov | Direction C2: original visual system, Home (node 24:5) | Done; apply to Scan, Cook, Meal detail next |
 
 | 2 Dec | Contractor agreement signed by Rohit and sent on WhatsApp (contract itself kept out of the repo: confidential) | Waiting for countersigned copy, $500 advance, original logo |
+| 4 Dec | Figma reconnected (Antier-email account, same Demo team; no client workspace yet). C2 applied to Scan result 33:5, Cook mode 34:5, Meal detail 35:5; dashed next-plate segments lightened | Done |
 
 ## Next (resume here)
-1. Apply the C2 system (node 24:5) to Scan result, Cook mode and Meal detail; lighten the dashed "next" plate segment.
+1. Done 4 Dec: C2 on Scan, Cook, Meal detail.
 2. Review Pinterest / Dribbble references Rohit will supply (save privately in `research/references/`).
 3. Present A / B / C2 to the client; after the pick: Step 3 design system, Step 4 screens module by module.
 

@@ -7,7 +7,7 @@ Team: "Demo" (Starter plan → max 3 pages, Figma MCP call limit hit once; upgra
 | Page | Id | Contents |
 |---|---|---|
 | 01 UX: flows and structure | 0:1 | 1 App map (6:19), 2 Navigation (4:2), 3 Home structure (7:2), 4 User flows (4:134), 5 Brief and video coverage (8:2) |
-| 02 UI: visual direction and design system | 2:4 | Logo board (6:2, mark component 6:10, lockup 6:17), Direction A board (11:322, screen 11:5), Direction B board (12:327, screen 12:5), Direction C screens: Home 16:5, Scan result 17:5, Cook mode 18:5, Meal detail 20:57, concept column 18:67 |
+| 02 UI: visual direction and design system | 2:4 | Logo board (6:2, mark component 6:10, lockup 6:17), Direction A board (11:322, screen 11:5), Direction B board (12:327, screen 12:5), Direction C screens: Home 16:5, Scan result 17:5, Cook mode 18:5, Meal detail 20:57, concept column 18:67; Direction C2: Home 24:5, Scan result 33:5, Cook mode 34:5, Meal detail 35:5 |
 | 03 Screens, states and Play Store | 2:5 | empty |
 
 Screenshots of every board: `design/screenshots/`. Photos (Figma AI generated, full size): `design/photos/`.
@@ -43,3 +43,9 @@ Why: C's look matched the 2026 AI default (cream + serif + forest green). C2 kee
 - Lab report block set in mono with the values in use; "Not a diagnosis".
 - Floating Liquid Glass tab bar (iOS 26).
 Headline is the job ("Dinner for four at 7:00"); greeting kept small in mono (brief 6.2 still satisfied).
+
+### C2 applied to Scan, Cook, Meal detail (4 Dec 2026)
+- **Scan result (33:5)**: the scanned item sits on the same round family table as Home; each seat shows its verdict by shape (Maya slash, Ray half, Alex/Jordan check). Verdict rows ordered allergy first, each with the person's colour bar and a mono reason ("Tree-nut allergy, from her profile", Ray's sodium target from the 12 Nov lab report). Key reads "fits / sometimes / not for them". Better nut-free option fits all 4. Source line with evidence grade + "Not a diagnosis". Why: brief scan + safety rules (allergy first, cite source, never diagnose); video issue of a single-person verdict.
+- **Cook mode (34:5)**: ink background for the kitchen, large Familjen step text, mono quantities, 7-step progress, Ray's upcoming step note in his colour with the lab-report reason, mono timer, voice "next/back" and "Screen stays on while you cook" (R&D item 5, done).
+- **Meal detail (35:5)**: full-bleed overhead photo on top, plain sheet below (no gradient over the photo); "Made for everyone at the table" reuses Home's seat rows, status key and Start cooking / Swap.
+- Home: dashed "next" segments (today plate 24:197, day 15 plate 24:128) lightened to ink at 35%.
