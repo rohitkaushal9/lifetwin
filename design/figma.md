@@ -64,3 +64,4 @@ Rohit likes 01, 02, 04, 06; favourite 04. Dropped 03, 05, 07, 08, 09, 10.
 - 02 The table: 02a original, 02b Brand green (white table, green plate), 02c Light with big seats.
 - 06 Parent and sprout: 06a original, 06b Green, 06c From the seed (ink tile).
 Screenshot: design/screenshots/51-logo-directions-round2.png
+Colour reasons are on each card (mono "Colour:" block). Logic: every logo colour is a colour the app already uses. Green #1F7A45 = current logo continuity + Alex ("you"), white passes AA 5.3:1. Cobalt #2B4FB8 = Jordan; trust and calm, differs from green/orange nutrition apps, white 7.2:1. Saffron #B8731A = Ray; warm cooking tone without terracotta. Ink #121412 = primary buttons / cook mode. #F4F4F0 = app background (needs border on white home screens). #E6E3DA = table colour. Lighter tint of the same hue = the twin / second person.
