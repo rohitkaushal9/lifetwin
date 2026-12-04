@@ -142,3 +142,15 @@ Each category is a Figma section. Screens are 390 x 844, built from components o
 Still to build: A3 demo mode + banner, C value before sign-up, D account, E invite, F setup.
 
 ### Onboarding restyle (4 Dec): Rohit disliked the first onboarding look and shared a reference (soft onboarding app with round buttons, layered cards). Samples for approval in section 75:493 on page 03: NEW A1 Welcome 75:355 (green-soft hero with rounded bottom, three layered cards: lab, allergy, tonight with photo; round badges; centred heading; pill buttons) and NEW B2 Goals 75:417 (round back button, centred heading, 2-column rounded goal tiles with line icons, selected = solid green). Kept: our fonts, flat colours (no gradient, no serif). Pill buttons now approved by Rohit (overrides the old no-pill rule for buttons only; tags still no pills). Screenshot 72-onboarding-new-style-samples.png.
+
+### Onboarding v2 (4 Dec 2026, night): restyled after Rohit's reference + "award-winning" request
+Replaces the first onboarding screens and the samples. Comparison with the reference (it had calmer focus, less text on cards and a character; ours had real meaning, contrast and no AI look) led to these rules:
+- One centred card stack per Welcome slide (front card = the message, two cards peek behind), very little text on cards.
+- The Smiling ü is our character (mascot in a green-soft circle on B1; will smile wider on "Your plan is ready").
+- One black pill button + quiet text link; Sign in moved to the top right.
+- Selected state is light: green-soft fill, 2 px green border, green tick (no heavy solid green blocks).
+- Plate progress: the top bar shows a 9-slice plate that fills per question + "3 of 9" (ties to the plates progress language).
+- Inputs per question: name with "Your seat at the table" preview, goal tiles with line icons, birthday fields + age note, choice cards, height/weight steppers with units switch, activity slider with a big selected-level card, 2-column tiles for background, eating style and allergies ("No food allergies" full width).
+- Photos: home-cooked food only (Rohit, 4 Dec), see design/photos/CREDITS.md. Welcome dinner is now "Beef and pepper stew" (blue pot photo); casserole photo peeks behind.
+Nodes: section A 77:628 (Welcome 77:458, 77:512, 77:562), section B 79:960 (B1 79:458 ... B9 79:902). Components updated: Button pill radius 28 h56, Choice card soft, Text field radius 20 h60, Top bar Step=1..9 with plate progress, new Tile set 76:145.
+Screenshots: 70-onboarding-A-entry.png, 71-onboarding-B-questions.png.
