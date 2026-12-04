@@ -89,3 +89,8 @@ To fix in refinement: pale tint second person is faint on white; use a mid tone 
 Screenshot: design/screenshots/54-logo-colourways.png
 
 Update (4 Dec): Rohit removed 06 Parent and sprout and 02 The table. Remaining 6: 04 Side by side, N8 Smiling ü, N6 Twin loop, N10 Twin pulse, N12 Circle of two, N11 Reflection.
+
+### Client presentation (4 Dec 2026), artboard 48:5 "LifeTwin logo concepts" replaces 46:5
+Rohit: each logo its own colour (not one synced colour), presented one by one like a website, all on one artboard, to send to the client. 1440 wide: cover (headline "Six ways to draw one idea.", intro, six icons) then one section per logo (hero tile, Why this shape, Why <colour>, palette main/mid/tint, WCAG ratio, app icons 120/76/48/32, logo on white, logo on colour), then "All six together" on ink.
+01 Side by side = Cobalt #2B4FB8 (7.2:1) · 02 Smiling ü = Tomato red #C2412D (5.1:1) · 03 Twin loop = Plum #8E3A8C (6.7:1) · 04 Twin pulse = Green #1F7A45 (5.3:1) · 05 Circle of two = Teal #0F6E6E (6.0:1) · 06 Reflection = Ink #121412 (18.9:1). On-white logos use the mid tone for the second person (fixes faint tint).
+Export: design/logo/LifeTwin_Logo_Concepts.png (copy in Downloads).
