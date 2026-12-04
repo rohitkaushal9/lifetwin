@@ -101,3 +101,8 @@ Update (4 Dec): "Side by side" renamed "Hand in hand" (line kept). Twin loop rec
 Update (4 Dec): Rohit disliked amber; Reflection now Leaf green #4D7C0F (tint #D9F99D; freshness and vitality; white 5.0:1; yellower than Twin pulse green).
 Update (4 Dec): no green for Circle of two or Reflection (Rohit). Circle of two = Rose #BE185D (tint #FBCFE2; heart health and care; white 6.0:1). Reflection = Violet #6B3FA0 (tint #DCCBF5; calm, sleep, rested mind; white 7.4:1). Current set: Hand in hand cobalt, Smiling ü tomato red, Twin loop aqua, Twin pulse green, Circle of two rose, Reflection violet.
 Update (4 Dec): Rohit disliked rose. Circle of two now Sunshine gold #A16207 (tint #FDE68A; warmth, energy, vitamin D; white 4.9:1). Internal side board 56:5 shows 3 options (gold, carrot orange #C2410C, deep navy #1E3A8A) for him to pick; not for the client.
+
+### Client presentation v3 (4 Dec 2026), artboard 57:5 replaces 49:5
+More attractive layout: each logo gets a light band in its own colour; three phones per logo, staggered and with shadows (home screen with a LifeTwin widget and the dock icon, opening screen with "Healthy eating, made personal.", lock screen with a notification).
+Rohit picked deep navy for Circle of two: #1E3A8A, tint #BFDBFE, "Deep navy, for steady care and trust." (white text contrast is about 10:1). Note: it sits close to cobalt (Hand in hand); fine while they are separate options.
+Export: design/logo/LifeTwin_Logo_Options.png (1280 x 4442), copied to Downloads.
