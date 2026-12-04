@@ -106,3 +106,12 @@ Update (4 Dec): Rohit disliked rose. Circle of two now Sunshine gold #A16207 (ti
 More attractive layout: each logo gets a light band in its own colour; three phones per logo, staggered and with shadows (home screen with a LifeTwin widget and the dock icon, opening screen with "Healthy eating, made personal.", lock screen with a notification).
 Rohit picked deep navy for Circle of two: #1E3A8A, tint #BFDBFE, "Deep navy, for steady care and trust." (white text contrast is about 10:1). Note: it sits close to cobalt (Hand in hand); fine while they are separate options.
 Export: design/logo/LifeTwin_Logo_Options.png (1280 x 4442), copied to Downloads.
+
+### Logo chosen + colour options (4 Dec 2026), artboard 61:5
+Client poll: Logo 2 "Smiling ü" won (5 votes; Logo 6 got 1). Client said colours can be decided later.
+Colour board 61:5 "LifeTwin colour options (Smiling ü)", to the right of 57:5. Four colours, each with a business reason and three phones (home screen, opening, inside the app with a Start cooking button):
+01 Tomato red #C2412D / #FFD2C7 (appetite, family table, stands out from green health apps)
+02 Basil green #1F7A45 / #A8D5B5 (fresh food) - same as person colour Alex; reassign Alex if chosen
+03 Ocean teal #0F766E / #99E6DA (clinic trust: lab results, goals)
+04 Cobalt blue #2B4FB8 / #BFD0FF (trust, privacy of family health data) - same as person colour Jordan; reassign if chosen
+Export: design/logo/LifeTwin_Colour_Options.png (copy in Downloads).

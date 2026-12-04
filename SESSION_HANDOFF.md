@@ -82,3 +82,5 @@ $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. st
 - TestFlight access or screenshots of screens not in the recording (Family, Settings, Ask LifeTwin, Cook mode, Notifications).
 - Approval of page 01 (UX structure).
 - Keep the green brand colour or not.
+
+- 4 Dec (later): client chose Logo 2 Smiling ü. Colour options board 61:5 (Tomato red, Basil green, Ocean teal, Cobalt blue), export design/logo/LifeTwin_Colour_Options.png. Client will pick colour later. Next: refine Smiling ü + app icon set.
