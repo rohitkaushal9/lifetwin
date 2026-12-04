@@ -39,3 +39,14 @@ Note (5 Dec 2026): Freepik CDN previews at 800 px and wider carry a faint tiled 
 | isolated-lentil-salad-bowl.jpg | Freepik "Lentil salad with peppers, onion and carrot in a bowl isolated on white background" (26044519), preview 740 px (cut-out in Entry J2) | Freepik free licence: attribution required |
 | isolated-apple-walnut-salad.jpg | Freepik "Autumn salad with apples and walnuts isolated on white background" (49625984), preview 740 px (cut-out in Entry J3) | Freepik free licence: attribution required |
 | home-butter-chicken-bowl-table.jpg | Freepik "Indian butter chicken in black bowl on wooden table" (23010669), preview 740 px (inside the phone mockup on Entry J1; same dish as the cut-out, different photo) | Freepik free licence: attribution required |
+
+Allergen cut-outs (design/photos/allergens/, 240 px PNG, background removed by us from 740 px previews), all Freepik free licence, attribution required:
+| allergen-peanuts.png | "Jumbo salted peanuts" (1197022) |
+| allergen-tree-nuts.png | "Almonds over white" (1204918) |
+| allergen-shellfish.png | "Shrimp" (7482383) |
+| allergen-fish.png | "Piece of fresh salmon" (976319) |
+| allergen-dairy.png | "Close-up of glass of milk" (912299) |
+| allergen-gluten.png | "Loaf of bread on white background" (976201) |
+| allergen-eggs.png | "Three fresh organic raw eggs isolated on white surface" (13342009) |
+| allergen-soy.png | "Soybeans isolated on white background" (21067248) |
+| allergen-sesame.png | "white sesame" (1205750) |
