@@ -72,6 +72,8 @@ $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. st
 - Floating Liquid Glass tab bar (iOS 26).
 
 ## Next steps (start here)
+Working order agreed 4 Dec: (1) brand from the new Smiling ü logo, (2) client sign-off on C2 + page 01, (3) screens module by module, building the design system side by side: every new part becomes a Figma component the first time a screen needs it (no separate design-system phase), (4) states, (5) Play Store + handoff.
+
 0. Move the file to the client-owned Figma workspace once the client invites this account (Figma reconnected 4 Dec).
 1. Done 4 Dec: C2 on Scan result, Cook mode, Meal detail.
 2. Review the Pinterest / Dribbble references Rohit sends; confirm C2 looks like nothing else.
