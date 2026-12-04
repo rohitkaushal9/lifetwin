@@ -62,12 +62,12 @@ Allergen slot-*.png files re-exported at 3x (192 x 156) on 5 Dec 2026 from the s
 | eat-halal.png | "Fresh kebab" (7121124), chicken skewers cropped from the plate |
 | eat-kosher.png | "White braided bread on stone table." (14074236), challah |
 
-Goal cut-outs for N3 What matters most (design/photos/goals/, 192 x 156 PNG at 3x from 740 px previews), all Freepik free licence, attribution required. Tea, eggs and water had their background removed with Magnific's background remover (AI-assisted edit, no generated content); the rest by our own script:
+Goal cut-outs for N3 What matters most (design/photos/goals/, 192 x 156 PNG at 3x from 740 px previews), all Freepik free licence, attribution required. Eggs and water had their background removed with Magnific's background remover (AI-assisted edit, no generated content); the rest by our own script:
 | goal-energy.png | "Bunch of fresh bananas isolated on a white background" (14808596) |
 | goal-weight.png | "Elevated view of healthy salad in bowl on white background" (4076452) |
 | goal-heart.png | "Nuts" (1205783), walnuts |
 | goal-blood-sugar.png | "Lentils" (1204882) |
 | goal-gut.png | "Greek yogurt in wooden bowl isolated on white background" (35584779) |
-| goal-sleep.png | "Close-up tea with chamomile flower isolated on white." (20093635) |
+| goal-sleep.png | "Closeup tea with chamomile flower isolated on white" (20672884), cut out by us as a circle so the whole saucer shows |
 | goal-protein.png | "Three Classic Deviled Eggs Appetizer on White Background" (422713087) |
 | goal-drinks.png | "Front view of water in a glass with lime and lemon on a white surface" (9635410) |
