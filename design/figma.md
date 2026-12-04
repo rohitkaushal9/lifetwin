@@ -253,3 +253,13 @@ Rohit shared 4 references (an AI meal tracking app, a recipe app store set, Gree
 - Dishes: chickpea salad (one plan for everyone), chickpea vegetable soup (legumes for heart health, lab results), yogurt with muesli and nuts (allergies; Maya has a tree-nut allergy). Same isolated-on-white photo series as H; none repeat H.
 - QA: every screen checked; fixed the salad looking small inside a wide rim (tighter crop) and the gap above the dots.
 - Screenshot: 85-entry-I-greenbite-reference.png.
+
+## Entry variation J, from the Cocotte reference (5 Dec 2026)
+
+- Section 125:313 on page 03. Built like app store panels: big Bold 40 headlines, cut-out dishes (two bleed off the right edge) and floating white app cards with soft shadows; panel 1 bold teal, panels 2 and 3 warm cream (surface/background).
+- 1: left headline on teal, chicken curry and rice bowl, big card "Tonight's dinner / 4 of 4 fit" with the four avatars and check badges (the reference's "509 kcal" card, in our terms).
+- 2: lentil salad bleeding top right, cards "Ray's LDL 128 mg/dL, Above range" and "Tonight for Ray / Less saturated fat at dinner", centred headline below.
+- 3: centred headline on top, apple and walnut salad on a dark plate, cards "Apple and walnut salad / Not for Maya: walnuts" and "Swap for Maya / Same salad with seeds" (swaps are a brief feature).
+- Not taken: serif type, pill macro tags, glass. Buttons stay black.
+- QA: every screen checked; moved the content blocks down so headlines and the bowl breathe under the logo row.
+- Screenshot: 86-entry-J-cocotte-reference.png.
