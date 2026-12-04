@@ -216,3 +216,4 @@ Rohit asked for 3-4 more directions for Your plan is ready. Same data in all (he
 - V3 Bold teal (101:129): teal header like Welcome variation B, dinner card overlapping it, rest of day card below.
 - V4 Day timeline (101:186): round photos joined by a mint line, dinner ringed in teal ("Dinner, tonight"), targets as 3 large number tiles.
 Screenshot 78.
+N6 v4 (5 Dec): Rohit asked why dinner was highlighted as a hero card. Now all four meals are equal rows in one "Your day" card in time order (Breakfast, Lunch, Dinner, Snack): 64 px photos, 96 px rows, label, name, reason. Targets below as 3 number tiles (90 g Protein, 38 g Fiber, 5 Veg servings) under "Daily targets, set for your age, body and activity."
