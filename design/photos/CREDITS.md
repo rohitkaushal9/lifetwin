@@ -22,3 +22,5 @@ Before launch: either credit Freepik in the app's About screen, or license via F
 | home-vegetables-olive-oil-pan.jpg | Freepik "Fresh vegetables cooking in a pan" (15773379), preview 626 px | Freepik free licence: attribution required |
 | home-roast-chicken-family-table.jpg | Freepik "Family passing a roast chicken dish at lunch" (26652220), preview 626 px | Freepik free licence: attribution required |
 | home-yogurt-raspberries-table.jpg | Freepik "Yogurt with raspberry on a wooden table" (3365548), preview 626 px | Freepik free licence: attribution required |
+| home-family-table-top-view.jpg | Freepik "Top view islamic family eating together" (31124006), preview 626 px | Freepik free licence: attribution required |
+| home-granola-bar-in-hand.jpg | Freepik "Grandma holding a homemade energy bar" (13298979), preview 626 px | Freepik free licence: attribution required |

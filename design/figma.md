@@ -218,3 +218,10 @@ Rohit asked for 3-4 more directions for Your plan is ready. Same data in all (he
 Screenshot 78.
 N6 v4 (5 Dec): Rohit asked why dinner was highlighted as a hero card. Now all four meals are equal rows in one "Your day" card in time order (Breakfast, Lunch, Dinner, Snack): 64 px photos, 96 px rows, label, name, reason. Targets below as 3 number tiles (90 g Protein, 38 g Fiber, 5 Veg servings) under "Daily targets, set for your age, body and activity."
 N6 (5 Dec): target tiles now white (surface/card) with the same soft shadow as the day card.
+### Entry variations C, D, E (5 Dec), page 03 below B3
+Rohit asked for 3 more Entry (Welcome) directions, totally different from A and B. Same copy and the same three stories in each (one plan for the table, lab results, allergies first); black Get started, See how it works, Sign in.
+- C Kitchen table (section 111:235): inset home photo (366x396, radius 32) with the logo badge and a white Sign in button on it; one real app moment card overlaps the photo edge (stew fits all 4; Ray's LDL 128 above range; who can eat the granola bar). Left-aligned headline.
+- D Numbers that matter (111:380): no photos, white Swiss layout under a hairline; data is the hero (four 112 px family circles, a 104 px "128 mg/dL" on a range bar, a large "Who can eat this?" list); 40 px three-line headline.
+- E Round table (111:533): full teal; a round top-down photo is the table, the four family members sit around it as seats; badges change per slide (all fit; only Ray active with his lab card; Maya no, Ray sometimes, Alex and Jordan fit).
+Photos: stew pot, red lentil soup, granola bar in hand, family table from above (last two are 626 px previews; download full size before handoff). Screenshots 79, 80, 81.
+Note: a first build landed on page 02 at y = -1e9 (empty page, "below everything" math) and was deleted; always resolve page 03 from a known node before placing sections.
