@@ -1,6 +1,6 @@
 # Onboarding: full coverage checklist
 
-Status 4 Dec: A1, A2, B1-B11 designed twice (section B one per screen, section B2 live plan, recommended). C2 "Your plan is ready" and the C3 entry ("Edit my answers") are in B2 L6. Next: A3, C1, C3 review list, C4, D, E, F.
+Status 5 Dec (audit vs brief): DONE in Figma page 03 section B3: all 9 questions (N1 name+birthday+sex+background, N1b background sheet, N2 height/weight+activity, N3 goals, N4 eating style, N5 allergies), skip on each, on-device line, progress ring on Back; C2 Your plan is ready (N6, one screen, allergy check line, every reason matches an answer, targets explained). A1 Welcome (A and A-B). MISSING: A3 demo mode, C1 building your plan (loading), C3 Edit my answers review list, C4 plan could not be made, D1-D6 account, E1-E3 invite, F1-F10 setup. Open: "Inside the app" screen (88:546) and section "B. The 9 questions" are no longer in the file; Mono/Small (11 px) is still used on Welcome cards (below the 13 px rule); "Based on..." source line under N6 reasons (brief §7) to confirm.
 
 Sources: brief (B §), current-app video and audit (V), page 01 user flow 1 "First run" (P1).
 Every line must map to a designed screen or state before onboarding is called done.
