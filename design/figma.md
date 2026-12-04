@@ -117,3 +117,5 @@ Colour board 61:5 "LifeTwin colour options (Smiling ü)", to the right of 57:5. 
 Export: design/logo/LifeTwin_Colour_Options.png (copy in Downloads).
 
 Update (4 Dec): logo boards 57:5 and 61:5 moved to their own page "04 Logo and colours" (62:5). Page 02 now holds only UI directions and screens.
+
+Update (4 Dec): colour board 61:5 now has 6 options: added 05 Sunshine gold #A16207 / #FDE68A (cheerful morning kitchen, energy, vitamin D) and 06 Charcoal and lime #1F2421 / #C5F06B (calm, premium, food photos stand out, lime for freshness).
