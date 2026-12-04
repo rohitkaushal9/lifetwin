@@ -1,5 +1,7 @@
 # Onboarding: full coverage checklist
 
+Status 4 Dec: A1, A2, B1-B11 designed (Figma page 03, sections A and B). Next: A3, C, D, E, F.
+
 Sources: brief (B §), current-app video and audit (V), page 01 user flow 1 "First run" (P1).
 Every line must map to a designed screen or state before onboarding is called done.
 

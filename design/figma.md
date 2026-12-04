@@ -132,3 +132,11 @@ Order agreed with Rohit: style guide first, then components, then screens.
 - Screenshot: design/screenshots/60-style-guide.png. Next: components on the same page.
 
 Decision (4 Dec): fonts are free Google Fonts only. Familjen Grotesk (words) + IBM Plex Mono (numbers), both Open Font License, bundled in the app (replaces the earlier SF Pro / Roboto note). Fallback if the client asks for more accessibility: Atkinson Hyperlegible Next for body text.
+
+## Onboarding screens (4 Dec 2026), page 03 "Screens, states and Play Store" (2:5)
+Each category is a Figma section. Screens are 390 x 844, built from components on page 05.
+- Section "Onboarding / A. Entry" (74:435): A1 Welcome 1 One plan for the table (72:2, real dish photo on the family table, seats with status shapes), Welcome 2 Lab report (72:59, Ray LDL above range, so dinners use less saturated fat), Welcome 3 Allergy check (72:110, Maya tree-nut verdict first). Buttons: Get started, See how it works (demo), Sign in. No fake live data.
+- Section "Onboarding / B. The 9 questions" (74:436): B1 Name, B2 Goals (multi, any number, green only on the name), B3 Birthday (3 fields, no wheel), B4 Sex at birth, B5 Height and weight (ft/in/lb, stored metric, switch to cm/kg), B6 Activity (with plain descriptions), B7 Background (says it never decides food), B8 Eating style (multi), B9 Allergies (2-column grid + full-width "No food allergies"; skip = not answered). Every question has Skip; progress bar per step.
+- Components added on page 05 (board "Components / Onboarding base"): Status bar 71:4, Button set 71:25 (Primary, Secondary, Text, Disabled), Top bar / Onboarding set 74:493 (Step=1..9, Show skip), Choice card set 71:53 (Single/Multi x On/Off), Text field set 71:72 (Empty, Focus, Filled, Error). Caption text style raised to 13.
+- Screenshots: design/screenshots/70-onboarding-B-questions.png, 71-onboarding-A-entry.png.
+Still to build: A3 demo mode + banner, C value before sign-up, D account, E invite, F setup.
