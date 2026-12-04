@@ -65,3 +65,8 @@ Rohit likes 01, 02, 04, 06; favourite 04. Dropped 03, 05, 07, 08, 09, 10.
 - 06 Parent and sprout: 06a original, 06b Green, 06c From the seed (ink tile).
 Screenshot: design/screenshots/51-logo-directions-round2.png
 Colour reasons are on each card (mono "Colour:" block). Logic: every logo colour is a colour the app already uses. Green #1F7A45 = current logo continuity + Alex ("you"), white passes AA 5.3:1. Cobalt #2B4FB8 = Jordan; trust and calm, differs from green/orange nutrition apps, white 7.2:1. Saffron #B8731A = Ray; warm cooking tone without terracotta. Ink #121412 = primary buttons / cook mode. #F4F4F0 = app background (needs border on white home screens). #E6E3DA = table colour. Lighter tint of the same hue = the twin / second person.
+
+### Round 3 (4 Dec 2026), board 43:5 replaces 41:5
+Rohit: keep the picks, no variations of old logos; wants new, more thoughtful ideas. Board = "Your picks" (04 Side by side, 01 Two leaves, 02 The table, 06 Parent and sprout, originals) + "New ideas":
+N1 Peas in a pod (pea green; idiom = alike = twin, pod = family) · N2 Mirror plate (cobalt; solid half you, outline half your data twin) · N3 Shared bite (saffron; cookie with big + small bite, Joyful Bites) · N4 Report to leaf (ink + green; lab report dog-ear is a leaf; reads like a generic file icon when small) · N5 Avocado halves (natural colours; one meal, each person; avoids nuts) · N6 Twin loop (plum; two people on one infinity loop, habits not diet) · N7 Two chairs (ink on white; adult chair + high chair; too busy at small sizes).
+Every card carries a colour reason. Screenshot: design/screenshots/52-logo-picks-and-new-ideas.png
