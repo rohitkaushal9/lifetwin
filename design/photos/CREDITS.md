@@ -12,3 +12,9 @@ Before launch: either credit Freepik in the app's About screen, or license via F
 | home-porridge.jpg | Freepik "Tasty porridge with fruit on wooden table" (15971726) | Freepik free licence: attribution required |
 | home-chickpea-salad.jpg | Freepik "High angle salad with chickpeas..." (10413214) | Freepik free licence: attribution required |
 | home-yogurt-berries.jpg | Freepik "Yogurt with mixed berries" (1274527) | Freepik free licence: attribution required |
+| home-red-lentil-soup.jpg | Freepik "Red lentil soup with herbs in the white bowl on the checked tablecloth" (6075820) | Freepik free licence: attribution required (not used yet) |
+| home-chicken-stir-fry.jpg | Freepik "Chicken stir fry and vegetables on wooden table" (26044503) | Freepik free licence: attribution required (not used yet) |
+| home-lemon-salmon-pan.jpg | Freepik "Grilled salmon with lemons in a black pot" (8857730) | Freepik free licence: attribution required |
+| home-lemon-chicken-potatoes-top.jpg | Freepik "Top view of delicious dinner with chickens potatoes greens in saucepan" (22293200) | Freepik free licence: attribution required |
+| home-lemon-chicken-potatoes-side.jpg | Freepik "Vertical view of delicious dinner with chickens potatoes greens in saucepan" (22293348) | Freepik free licence: attribution required |
+| home-quinoa-veg-bowl.jpg | Freepik "Quinoa with vegetables cooked for lunch or dinner and served in bowl" (9374710), preview size 626 px (download limit reached; fine for thumbnails, re-download full size later) | Freepik free licence: attribution required |
