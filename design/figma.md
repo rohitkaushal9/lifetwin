@@ -189,3 +189,9 @@ Review fixes (4 Dec, Rohit: "some mistakes"): L1 "Prefer not to say" touched the
 
 ## Colour theme correction: Ocean teal (4 Dec, final client choice)
 Cobalt was a mix-up; the client's pick is Ocean teal. brand/primary #0F766E (white 5.5:1), brand/primary-tint #99E6DA, brand/primary-soft #E3F2EF. person/alex Aqua #0E7490 -> Rose #BE185D (aqua sat too close to teal), person/jordan back to Cobalt #2B4FB8. status/fits green #1F7A45 unchanged (always with tick shape + "Fits" word, since it is near teal in hue). Style guide labels and screenshots 60, 70, 71, 73, 74 refreshed.
+
+### A0. Opening and first look (5 Dec), section 88:525 on page 03, next to section A
+- A0 Opening the app 88:526: full teal, white Smiling ü with mint second dot, "LifeTwin", "Healthy eating, made personal." (copy from the colour board).
+- Inside the app / Tonight 88:546: "Tonight", "Greek chicken", "7:00 pm, serves 4", card "Fits everyone today" (one bar per person, person colour dot before each name), note "Less salt for Ray, extra protein for Maya.", button "Start cooking".
+- Decision (Rohit, 5 Dec): primary buttons stay BLACK (ink/primary) with the teal theme; he likes the bold Welcome with black buttons. Bold section renamed "variation B: bold brand colour".
+Screenshot 69-opening-and-first-look.png.
