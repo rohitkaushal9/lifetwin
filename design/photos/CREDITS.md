@@ -59,3 +59,5 @@ Eating-style cut-outs (design/photos/eating/, 192 x 156 PNG at 3x, background re
 | eat-mediterranean.png | "Green olives with leaves isolated on white background" (21708591) |
 | eat-low-carb.png | "Plate of grilled steak meat with vegetables on white background" (27509562) |
 Allergen slot-*.png files re-exported at 3x (192 x 156) on 5 Dec 2026 from the same sources as above.
+| eat-halal.png | "Fresh kebab" (7121124), chicken skewers cropped from the plate |
+| eat-kosher.png | "White braided bread on stone table." (14074236), challah |
