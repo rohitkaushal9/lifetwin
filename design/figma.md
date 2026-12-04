@@ -235,3 +235,13 @@ Rohit rejected C, D and E (he later deleted them) and asked for 2 directions "ac
 - QA: every screen checked one by one. Fixed: photo crop overflow, orphans ("dinner", "almonds"), a check icon touching its text, the "4" hidden behind the bowl (numbers now one size, 228, and the bowls are smaller and lower).
 - Photos: 740 px CDN previews (wider ones carry a watermark). Fine on screen at 1x; get licensed full-size files before final use.
 - Screenshots: 82-entry-F-bento-grid.png, 83-entry-G-cutout-dish-giant-type.png.
+
+## Entry variation H, from Rohit's references (5 Dec 2026)
+
+Rohit shared 4 references (an AI meal tracking app, a recipe app store set, GreenBite healthy meals) and asked for food images like theirs: the dish cut out from its background, bright and fresh, no table.
+- Section 123:235 on page 03. Soft brand tint background (primary-soft), a big top-down plate cut-out (372 px) that bleeds off the right edge with a soft teal shadow, one solid white moment card overlapping the plate, left-aligned Display 34 headline with one word in brand teal (everyone / lab results / Allergies), black Get started.
+- Slides: grilled chicken salad + "Tonight 7:00 PM, Fits all 4"; grilled cod with vegetables + "Ray's LDL 128 mg/dL, Above range"; pumpkin salad with walnuts + "Not for Maya, Contains walnuts" (tree nut, matches Maya's allergy).
+- Photos: one "isolated on white" series from a single photographer so the set looks consistent; plates cut out with an exact circle at native size (no upscaling).
+- Not taken from the references: serif type, glass cards, pill tags.
+- QA: every screen checked one by one; fixed the "results." orphan and the gap above the buttons.
+- Screenshot: 84-entry-H-reference-cutout-plate.png.

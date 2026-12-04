@@ -29,3 +29,6 @@ Before launch: either credit Freepik in the app's About screen, or license via F
 | home-granola-yogurt-bowl-top.jpg | Freepik "Healthy breakfast - granola, strawberries, cherry, nuts and yogurt in a bowl" (7380173), preview 740 px (cut-out in Entry G3: cutouts/granola-yogurt-bowl.png) | Freepik free licence: attribution required |
 
 Note (5 Dec 2026): Freepik CDN previews at 800 px and wider carry a faint tiled "Magnific" watermark; 740 px and below are clean. Never use `?w=` above 740. Full-size files must come from stock_download (licensed).
+| isolated-grilled-chicken-salad.jpg | Freepik "Grilled chicken with salad isolated on white background" (412809669), preview 740 px (cut-out in Entry H1) | Freepik free licence: attribution required |
+| isolated-grilled-cod-vegetables.jpg | Freepik "Grilled cod with vegetables in plate isolated on white background" (22192593), preview 740 px (cut-out in Entry H2) | Freepik free licence: attribution required |
+| isolated-pumpkin-walnut-salad.jpg | Freepik "Pumpkin salad with arugula walnuts and feta cheese isolated on white background" (378750000), preview 740 px (cut-out in Entry H3) | Freepik free licence: attribution required |
