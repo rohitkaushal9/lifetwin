@@ -35,7 +35,7 @@ LifeTwin is a US family nutrition and health app: one weekly meal plan that resp
 - Logo design is NOT in scope; the app icon = adapt the existing logo into store sizes. A new logo is a new requirement, priced separately in writing.
 - Figma reconnected on 4 Dec (same Antier-email account, Demo team). No client-owned workspace visible yet; move "Demo Life" there once the client invites this account (contract 6.7).
 
-- 4 Dec: client now asks Rohit for a new logo. Client presentation artboard on page 02 (57:5, export design/logo/LifeTwin_Logo_Options.png; logos shown in phone context): 6 logos, each with its own reasoned colour. Next: client picks one, then refine + app icon set + apply its colour across the app (reassign any clashing person colour). Notes in design/figma.md. Quote it separately in writing first (out of contract scope). Next: client picks 1-2, then refine + app icon set.
+- 4 Dec: client now asks Rohit for a new logo. Client presentation artboard 57:5 (now on page 04 Logo and colours, export design/logo/LifeTwin_Logo_Options.png; logos shown in phone context): 6 logos, each with its own reasoned colour. Next: client picks one, then refine + app icon set + apply its colour across the app (reassign any clashing person colour). Notes in design/figma.md. Quote it separately in writing first (out of contract scope). Next: client picks 1-2, then refine + app icon set.
 
 ## Deal
 $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. states and Play Store graphics, 2 to 3 weeks. $500 advance, $1,500 at handoff, USD. Client said they are moving forward. Still to agree in writing: 2 review rounds, extras priced separately.
@@ -83,4 +83,4 @@ $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. st
 - Approval of page 01 (UX structure).
 - Keep the green brand colour or not.
 
-- 4 Dec (later): client chose Logo 2 Smiling ü. Colour options board 61:5 (page 04 Logo and colours) (Tomato red, Basil green, Ocean teal, Cobalt blue), export design/logo/LifeTwin_Colour_Options.png. Client will pick colour later; Rohit leans to Basil green (Alex person colour must change if confirmed). Next: refine Smiling ü + app icon set.
+- 4 Dec (later): client chose Logo 2 Smiling ü. Colour options board 61:5 (page 04 Logo and colours) (Tomato red, Basil green, Ocean teal, Cobalt blue, Sunshine gold, Charcoal and lime), export design/logo/LifeTwin_Colour_Options.png. Client will pick colour later; Rohit leans to Basil green (Alex person colour must change if confirmed). Next: refine Smiling ü + app icon set.
