@@ -50,3 +50,12 @@ Allergen cut-outs (design/photos/allergens/, 240 px PNG, background removed by u
 | allergen-eggs.png | "Three fresh organic raw eggs isolated on white surface" (13342009) |
 | allergen-soy.png | "Soybeans isolated on white background" (21067248) |
 | allergen-sesame.png | "white sesame" (1205750) |
+
+Eating-style cut-outs (design/photos/eating/, 192 x 156 PNG at 3x, background removed by us from 740 px previews), all Freepik free licence, attribution required:
+| eat-no-preference.png | "Plate of grilled chicken with vegetables isolated on white" (27509559) |
+| eat-vegetarian.png | "Fresh organic tomatoes and pepper over white background" (15213955) |
+| eat-pescatarian.png | "Fresh bass with white background" (975237) |
+| eat-vegan.png | "Close-up of fresh avocado isolated on white backdrop" (3334390) |
+| eat-mediterranean.png | "Green olives with leaves isolated on white background" (21708591) |
+| eat-low-carb.png | "Plate of grilled steak meat with vegetables on white background" (27509562) |
+Allergen slot-*.png files re-exported at 3x (192 x 156) on 5 Dec 2026 from the same sources as above.
