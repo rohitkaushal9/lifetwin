@@ -18,3 +18,7 @@ Before launch: either credit Freepik in the app's About screen, or license via F
 | home-lemon-chicken-potatoes-top.jpg | Freepik "Top view of delicious dinner with chickens potatoes greens in saucepan" (22293200) | Freepik free licence: attribution required |
 | home-lemon-chicken-potatoes-side.jpg | Freepik "Vertical view of delicious dinner with chickens potatoes greens in saucepan" (22293348) | Freepik free licence: attribution required |
 | home-quinoa-veg-bowl.jpg | Freepik "Quinoa with vegetables cooked for lunch or dinner and served in bowl" (9374710), preview size 626 px (download limit reached; fine for thumbnails, re-download full size later) | Freepik free licence: attribution required |
+| home-oatmeal-orange-table.jpg | Freepik "Person having oatmeal on a jute placemat" (4930119), preview 626 px | Freepik free licence: attribution required |
+| home-vegetables-olive-oil-pan.jpg | Freepik "Fresh vegetables cooking in a pan" (15773379), preview 626 px | Freepik free licence: attribution required |
+| home-roast-chicken-family-table.jpg | Freepik "Family passing a roast chicken dish at lunch" (26652220), preview 626 px | Freepik free licence: attribution required |
+| home-yogurt-raspberries-table.jpg | Freepik "Yogurt with raspberry on a wooden table" (3365548), preview 626 px | Freepik free licence: attribution required |
