@@ -121,3 +121,12 @@ Update (4 Dec): logo boards 57:5 and 61:5 moved to their own page "04 Logo and c
 Update (4 Dec): colour board 61:5 now has 6 options: added 05 Sunshine gold #A16207 / #FDE68A (cheerful morning kitchen, energy, vitamin D) and 06 Charcoal and lime #1F2421 / #C5F06B (calm, premium, food photos stand out, lime for freshness).
 
 Update (4 Dec): Rohit leans to 02 Basil green #1F7A45 (tint #A8D5B5) as the working theme while the client decides. C2 screens are ink-led; green is used there only as Alex's person colour, so if basil green is confirmed, Alex needs a new person colour before the brand green goes on buttons, tabs and the icon.
+
+## Style guide (4 Dec 2026, night), page "05 Style guide and components" (66:5), board 67:5
+Order agreed with Rohit: style guide first, then components, then screens.
+- Old screens removed from page 02 at Rohit's request (old logo, A, B, C, C2). They survive only as screenshots 10-43 in design/screenshots/ and in Figma version history. Page 02 is empty, ready for the new screens.
+- Variables, collection "LifeTwin colour" (mode Light): brand/green #1F7A45, brand/green-tint #A8D5B5, brand/green-soft #E6F2EA; ink/primary #121412, ink/secondary #5C605A, ink/tertiary #8A8E87; surface/background #F4F4F0, surface/card #FFFFFF, surface/table #E6E3DA; line/default #DCDCD4; person/alex #0E7490 (changed from green so it does not clash with the brand), person/jordan #2B4FB8, person/maya #8E3A8C, person/ray #B8731A; status/fits #1F7A45, status/caution #B54708 (+soft #FEF3E6), status/allergy #B42318 (+soft #FDECEA).
+- Collection "LifeTwin size": space 4-40, radius small 8, control 14, card 20, sheet 28. Buttons use radius 14, not full pills.
+- Text styles: Display 34, Title 1 28, Title 2 22, Title 3 18, Body 16, Body strong 16, Callout 15, Subhead 14, Footnote 13, Caption 12, Button 16 (Familjen Grotesk); Mono / Data 13, Mono / Small 11 (IBM Plex Mono). Build uses SF Pro / Roboto with the same scale.
+- Status shapes: Fits (filled + check), Adjusted (half), Not for them (slash), Not answered (dashed ring).
+- Screenshot: design/screenshots/60-style-guide.png. Next: components on the same page.
