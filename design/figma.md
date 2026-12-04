@@ -179,3 +179,10 @@ Applied across sections 77:628, 81:341, 82:828, 79:960:
 Photos: new home-cooked Freepik photos (porridge, chickpea salad, yogurt with berries) in design/photos, credits in CREDITS.md.
 
 Review fixes (4 Dec, Rohit: "some mistakes"): L1 "Prefer not to say" touched the segment edge (widths now 92/92/158); L1b sheet now shows the dimmed L1 behind it and says "Pick any that fit" (background is multi-select); L2 units switch overlapped the height card (content moved down 16); L3 two-line goal tiles centred, strip now "Slow-carb breakfasts for more energy" (matches the selected goal); L5 subtitle shortened, no orphan word; L6 lunch/dinner swapped so tonight's dinner matches the live card (Chickpea salad with olive oil), "low salt" -> "less salt" everywhere, fiber 30 -> 38 g (men under 51), subtitle on two clean lines; Tile component selected label no longer shifts 2 px.
+
+## Colour theme: Cobalt blue (4 Dec, client decision)
+- brand/primary #2B4FB8 (white text 7.2:1), brand/primary-tint #BFD0FF (second logo dot, soft fills on dark), brand/primary-soft #E9EEFB (selected backgrounds, plan-change strip).
+- status/fits stays green #1F7A45: "Fits all 4", "In range", fits ticks. Meal reasons on L6 now use brand blue (they are reasons, not fit status).
+- person/jordan #2B4FB8 -> Rose #BE185D (white 6.0:1) so no person shares the brand colour.
+- 181 hard-coded greens bound to the brand variables, so a future colour change is one variable edit.
+- Style guide labels updated. Screenshots 60, 70, 71, 73, 74 refreshed. Logo boards on page 04 left as the record of options.

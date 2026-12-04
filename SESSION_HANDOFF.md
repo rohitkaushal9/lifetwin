@@ -89,3 +89,4 @@ Working order agreed 4 Dec: (1) brand from the new Smiling ü logo, (2) client s
 - Keep the green brand colour or not.
 
 - 4 Dec (later): client chose Logo 2 Smiling ü. Colour options board 61:5 (page 04 Logo and colours) (Tomato red, Basil green, Ocean teal, Cobalt blue, Sunshine gold, Charcoal and lime), export design/logo/LifeTwin_Colour_Options.png. Client will pick colour later; Rohit leans to Basil green (Alex person colour must change if confirmed). Next: refine Smiling ü + app icon set.
+- 4 Dec (late): CLIENT CHOSE COBALT BLUE. Brand colour is now Cobalt #2B4FB8 (tint #BFD0FF, soft #E9EEFB); variables renamed brand/primary, brand/primary-tint, brand/primary-soft. Green #1F7A45 stays only as status "Fits" / "In range". Jordan's person colour moved from cobalt to Rose #BE185D. Alex stays Aqua #0E7490. All screens and components on pages 03 and 05 are bound to the variables (no hard-coded brand colour left).
