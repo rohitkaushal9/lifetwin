@@ -225,3 +225,13 @@ Rohit asked for 3 more Entry (Welcome) directions, totally different from A and 
 - E Round table (111:533): full teal; a round top-down photo is the table, the four family members sit around it as seats; badges change per slide (all fit; only Ray active with his lab card; Maya no, Ray sometimes, Alex and Jordan fit).
 Photos: stew pot, red lentil soup, granola bar in hand, family table from above (last two are 626 px previews; download full size before handoff). Screenshots 79, 80, 81.
 Note: a first build landed on page 02 at y = -1e9 (empty page, "below everything" math) and was deleted; always resolve page 03 from a known node before placing sections.
+
+## Entry variations F and G (5 Dec 2026)
+
+Rohit rejected C, D and E (he later deleted them) and asked for 2 directions "according to latest trends". Both live on page 03 below B3, same copy, buttons and Sign in as the approved Welcome.
+
+- F Bento grid (section 116:235): light surface, rounded tiles. Each slide tells its story in 4 tiles. 1: family table photo, teal "Fits all 4" tile with the 4 avatars, Maya "More protein", Ray "Heart health" (goals from brief section 2). 2: Ray's LDL 128 mg/dL with a range bar, skillet photo, "Less saturated fat at dinner", "Numbers confirmed". 3: granola bar photo, "Almonds / Not for Maya" allergy tile, "Who can eat this?" with a status for each person.
+- G Cut-out dish and giant type (section 120:274): full teal, giant tint numbers behind a circular top-down dish with a soft shadow, plus one white app moment card. 1: "4" + beef and potato stew, Fits all 4. 2: "128" + lentil soup, Ray above range, less saturated fat at dinner. 3: "1st" + granola yogurt bowl, avatars with status badges, Not for Maya: almonds. Black Get started, white See how it works.
+- QA: every screen checked one by one. Fixed: photo crop overflow, orphans ("dinner", "almonds"), a check icon touching its text, the "4" hidden behind the bowl (numbers now one size, 228, and the bowls are smaller and lower).
+- Photos: 740 px CDN previews (wider ones carry a watermark). Fine on screen at 1x; get licensed full-size files before final use.
+- Screenshots: 82-entry-F-bento-grid.png, 83-entry-G-cutout-dish-giant-type.png.

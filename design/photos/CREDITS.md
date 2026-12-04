@@ -12,7 +12,7 @@ Before launch: either credit Freepik in the app's About screen, or license via F
 | home-porridge.jpg | Freepik "Tasty porridge with fruit on wooden table" (15971726) | Freepik free licence: attribution required |
 | home-chickpea-salad.jpg | Freepik "High angle salad with chickpeas..." (10413214) | Freepik free licence: attribution required |
 | home-yogurt-berries.jpg | Freepik "Yogurt with mixed berries" (1274527) | Freepik free licence: attribution required |
-| home-red-lentil-soup.jpg | Freepik "Red lentil soup with herbs in the white bowl on the checked tablecloth" (6075820) | Freepik free licence: attribution required (not used yet) |
+| home-red-lentil-soup.jpg | Freepik "Red lentil soup with herbs in the white bowl on the checked tablecloth" (6075820) | Freepik free licence: attribution required (cut-out in Entry G2: cutouts/lentil-soup-bowl.png) |
 | home-chicken-stir-fry.jpg | Freepik "Chicken stir fry and vegetables on wooden table" (26044503) | Freepik free licence: attribution required (not used yet) |
 | home-lemon-salmon-pan.jpg | Freepik "Grilled salmon with lemons in a black pot" (8857730) | Freepik free licence: attribution required |
 | home-lemon-chicken-potatoes-top.jpg | Freepik "Top view of delicious dinner with chickens potatoes greens in saucepan" (22293200) | Freepik free licence: attribution required |
@@ -22,5 +22,10 @@ Before launch: either credit Freepik in the app's About screen, or license via F
 | home-vegetables-olive-oil-pan.jpg | Freepik "Fresh vegetables cooking in a pan" (15773379), preview 626 px | Freepik free licence: attribution required |
 | home-roast-chicken-family-table.jpg | Freepik "Family passing a roast chicken dish at lunch" (26652220), preview 626 px | Freepik free licence: attribution required |
 | home-yogurt-raspberries-table.jpg | Freepik "Yogurt with raspberry on a wooden table" (3365548), preview 626 px | Freepik free licence: attribution required |
-| home-family-table-top-view.jpg | Freepik "Top view islamic family eating together" (31124006), preview 626 px | Freepik free licence: attribution required |
+| home-family-table-top-view.jpg | Freepik "Top view islamic family eating together" (31124006), preview 740 px | Freepik free licence: attribution required |
 | home-granola-bar-in-hand.jpg | Freepik "Grandma holding a homemade energy bar" (13298979), preview 626 px | Freepik free licence: attribution required |
+| home-beef-potato-stew-top.jpg | Freepik "Top view delicious meat soup with greens and potatoes on dark desk" (13456236), preview 740 px (cut-out in Entry G1: cutouts/stew-bowl.png) | Freepik free licence: attribution required |
+| home-meat-veg-skillet-top.jpg | Freepik "Top view cooked vegetable meal with meat and greens on wooden brown desk" (12047369), preview 740 px | Freepik free licence: attribution required |
+| home-granola-yogurt-bowl-top.jpg | Freepik "Healthy breakfast - granola, strawberries, cherry, nuts and yogurt in a bowl" (7380173), preview 740 px (cut-out in Entry G3: cutouts/granola-yogurt-bowl.png) | Freepik free licence: attribution required |
+
+Note (5 Dec 2026): Freepik CDN previews at 800 px and wider carry a faint tiled "Magnific" watermark; 740 px and below are clean. Never use `?w=` above 740. Full-size files must come from stock_download (licensed).
