@@ -279,3 +279,5 @@ Rohit: "this screen need to improve check the reference again"; he allowed remov
 - Light phone mockup (white, pale 5 px frame, rotated 4°) sits behind the bowl, showing Tonight with a real photo of the same dinner (different photo: home-butter-chicken-bowl-table.jpg) and the per-person rows.
 - Wide number card (342 x 150) across the phone: TONIGHT'S DINNER / 4 of 4 (76 px) fit / Protein, Fiber, Sodium in plain text (no macro pills). Ray's row peeks out under the card.
 - Body text removed on this screen only. Screenshot 88.
+- Round 2 ("check again and match the reference"): proportions matched to the reference panel. Headline 58/56; bowl 246 px overlapping "your table"; phone 222 x 360 with a camera notch, sans time and a large dish photo (194 x 134); the phone now ends behind the card. Card 300 x 182, warm off-white (bg colour), letterspaced caps label.
+- Rohit questioned highlighting "4 of 4"; agreed, it reads like a score. The big number was replaced with the four family avatars (56 px, each with a check, names under). Nutrients stay as plain text.
