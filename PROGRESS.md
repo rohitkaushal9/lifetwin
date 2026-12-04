@@ -14,6 +14,7 @@
 
 | 2 Dec | Contractor agreement signed by Rohit and sent on WhatsApp (contract itself kept out of the repo: confidential) | Waiting for countersigned copy, $500 advance, original logo |
 | 4 Dec | Figma reconnected (Antier-email account, same Demo team; no client workspace yet). C2 applied to Scan result 33:5, Cook mode 34:5, Meal detail 35:5; dashed next-plate segments lightened | Done |
+| 4 Dec | Logo: 6 options in phone context; client chose Smiling ü; 6 colour options (working: basil green). Contract countersigned + payment received; old logo dropped | Done |
 
 ## Next (resume here)
 1. Done 4 Dec: C2 on Scan, Cook, Meal detail.

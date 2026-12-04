@@ -29,6 +29,7 @@ LifeTwin is a US family nutrition and health app: one weekly meal plan that resp
 | Progress log | `PROGRESS.md` |
 
 ## Latest (2–4 Dec 2026)
+- 4 Dec (night): Rohit received the countersigned contract and the payment. The old logo is dropped: the app is now designed around the new Smiling ü logo (logo 2). Working colour basil green until the client confirms.
 - Client sent the Contractor Agreement (effective 1 Dec 2026, delivery by **22 Dec 2026**). Rohit signed it on 2 Dec and sent it on WhatsApp; an email copy to mandadapu.gowtham17@gmail.com from kaushalrohit482@gmail.com is still recommended. Waiting for the countersigned copy and the original logo. The $500 advance is parked for now (Rohit's call).
 - The signed PDF is in Downloads only (`Lifetwin_Contractor_Agreement_signed_Rohit_Kaushal.pdf`). The contract is confidential: never put it in the repo.
 - Contract points that affect the work: design files must live in a **Company-owned Figma workspace** (6.7); disclose AI tools and AI-generated assets (9.4, 6.6); no client confidential info in unapproved AI tools or personal cloud storage without written approval (8.4); WCAG 2.1 AA + Apple HIG + Material Design (2.2); free minor changes and post-launch support are included (2.4, 2.5); Schedule D is signed only at project end.
