@@ -115,3 +115,5 @@ Colour board 61:5 "LifeTwin colour options (Smiling ü)", to the right of 57:5. 
 03 Ocean teal #0F766E / #99E6DA (clinic trust: lab results, goals)
 04 Cobalt blue #2B4FB8 / #BFD0FF (trust, privacy of family health data) - same as person colour Jordan; reassign if chosen
 Export: design/logo/LifeTwin_Colour_Options.png (copy in Downloads).
+
+Update (4 Dec): logo boards 57:5 and 61:5 moved to their own page "04 Logo and colours" (62:5). Page 02 now holds only UI directions and screens.
