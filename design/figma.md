@@ -425,3 +425,7 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Section 7b widens by 430; section 8 and the parent section shift right.
   - Screenshot 149.
 - Rohit kept the teal D2. "D2 Sign in / light theme" was deleted and section 7b went back to 1840 wide (D2, typing, reset sheet, email sent).
+- Option B (Minimal) rebuilt at Rohit's request ("i need back") as "D2 Sign in / option B (Minimal)" (208:434), x 510 in 7b.
+  - Same as its final state before deletion: back button (from N1), teal app-icon tile with white mark, "Welcome back" 44, email field, password field with eye and black arrow submit, Forgot password?, "or" hairlines, black Continue with Apple, outlined Continue with Google, Create account, even 38 px gaps.
+  - The typing and reset frames shift right by 430; section 7b, section 8 and the parent section adjust.
+  - Export: exports/sign-in/1b. Screenshot 150.
