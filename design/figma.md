@@ -336,3 +336,11 @@ Rohit asked for an icon variation of the original question screens. New section 
 - Birthday is one popup again (Rohit: "solve DOB in one popup"). Replaces the typed Day/Year idea above. Tapping Month, Day or Year opens "N1 About you / birthday picker" (161:83): one sheet titled with the brief's question, three wheels lined up under the three fields, all three fields outlined in teal while it is open, Done fills all three. Chevrons back on Day and Year (N1, N1b, empty state). Handoff: the Day wheel only offers days that exist for the chosen month and year, so no "no such date" error is possible; the under-18 check runs on Done. Wheels need screen-reader adjustable values. Fields stay empty (Select, DD, YYYY) until Done, so no default date is saved by accident. Screenshots 120-122.
 - Birthday is one field now (Rohit: "three arrows and one popup?"). Month, Day and Year fields merged into one full-width field "March 14, 1989" with one chevron (empty state "Select"); the question above is its label, the separate Month/Day/Year labels are gone. Same on N1, N1b, empty state and the birthday picker (whole field outlined teal while the sheet is open). Content below moved up 28 px. Screenshots 120-123.
 - Developer notes added in Figma as Dev Mode annotations (Rohit: "mention the developer note"): birthday picker sheet (161:83), birthday field on N1 (89:237), weight stepper on typing weight (161:257), height stepper on height picker (161:167). Open Dev Mode to read them. Open items for the client: under-18 message copy, weight and height allowed ranges.
+- Section B3 split into one section per question screen (Rohit: "separate artboards screen by screen"), stacked from y 1178 at x -80, 160 px apart, each screen first then its states/variations to the right:
+  - Onboarding / N1 About you (174:2): N1, N1b background sheet, birthday picker
+  - Onboarding / N2 Your body (174:3): N2, height picker, typing weight
+  - Onboarding / N3 What matters most (174:4): photos, icons
+  - Onboarding / N4 Any way you like to eat (174:5): photos, icons
+  - Onboarding / N5 Any food allergies (174:6): photos, icons
+  - Onboarding / N6 Your plan is ready (174:7)
+  The old B3 section (89:236) was empty afterwards and removed. Screenshots 124, 125.
