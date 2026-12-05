@@ -309,3 +309,8 @@ Rohit asked for an icon variation of the original question screens. New section 
 - A0 Opening the app: 2 variations added in section 88:525 (Rohit asked for 2), same copy and mark, no added text.
   - v2 light (154:286): off-white background, mark inside a teal app-icon tile (96 px, radius 28), "LifeTwin" ink, tagline right under it (17 px, ink secondary). Calm, matches the light question screens that follow. Screenshot 99.
   - v3 bold (154:318): teal, small mark + "LifeTwin" top left, the tagline as a 52 px left-aligned headline at the bottom, the smile mark scaled 6x behind it as a flat 10% white tint (no gradient). Screenshot 100.
+- A1-J Welcome 1 variations (Rohit asked for 3-4): new section "Onboarding / A1-J Welcome 1 variations" (157:2) under the J section. Same copy, family, dish and black Get started; headline line breaks change only.
+  - v1 Light table (157:14): off-white, ink headline 58, dish 320 bleeding right, white family card overlapping it. Screenshot 101.
+  - v2 Dish first (157:120): teal, dish 300 as hero under the logo, family card on its base, headline 36 above the buttons. Screenshot 102.
+  - v3 Seats at the table (158:15): teal, dish in the middle, Alex, Jordan, Maya, Ray placed around it like seats, each with a check; nutrients line under. Screenshot 103.
+  - v4 Split (158:109): warm table panel on top (surface/table, rounded bottom) with the phone and dish, teal lower half with headline and buttons. Phone list without checks (the dish hid three of them). Screenshot 104.
