@@ -392,3 +392,9 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Section 8 and the parent section shift right by 430.
   - Screenshot 144.
 - Sign in option B (Minimal): password input added under email. Both fields white with a 1 px line outline. The black arrow submit button moved into the password field, next to the eye icon. "Forgot password?" added under it, right aligned. Layout moved up (icon at y 160) so Apple, Google and Create account still fit above the home indicator. Dev Mode notes removed from options A and B at Rohit's request. Screenshot 145.
+- Option B (Minimal) worked on, then deleted at Rohit's request:
+  - First, its close X was swapped for the round back button from the email screen, and its groups were re-spaced with even 38 px gaps.
+  - Then Rohit asked for it to be deleted.
+  - Option A (Card stack) is renamed "D2 Sign in" and is the only sign-in screen.
+  - Section 7b shrinks back to 1840 wide; section 8 and the parent section shift left by 430.
+  - Screenshot 146.
