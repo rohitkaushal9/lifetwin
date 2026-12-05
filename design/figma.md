@@ -383,3 +383,11 @@ Rohit asked for an icon variation of the original question screens. New section 
   - V4 Card stack: headline in two lines (64, lh 60); the grilled cod plate peeks in from the right edge behind the form card, the same device as the Plopp reference and the Welcome screen; one translucent card left behind the form.
   - V7 Minimal: email field 64 tall with a 48 px arrow button; "Continue with Apple" is now the filled black button (off-white in dark) and Google stays outlined.
   - Screenshot 143.
+- Rohit trimmed the variations himself: kept "V4 Card stack / light" (without the cod plate) and "V7 Minimal / light", and deleted the rest, including the variations section and the dark versions. He asked to add these two so the client can pick either one. They are now in section "7b Sign in" (183:17), which grows to 2270 wide:
+  - "D2 Sign in / option A (Card stack)" at x 80
+  - "D2 Sign in / option B (Minimal)" at x 510
+  - Both have a Dev Mode annotation: the client chooses one; build only that one; copy is DRAFT.
+  - The old D2 Sign in (190:24) was removed.
+  - Email screen and D3 reset sheets follow at 940 / 1370 / 1800.
+  - Section 8 and the parent section shift right by 430.
+  - Screenshot 144.
