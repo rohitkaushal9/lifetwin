@@ -411,3 +411,9 @@ Rohit asked for an icon variation of the original question screens. New section 
     - Sheet heights are trimmed to their content.
     - "Resend link" is black, bold and underlined, like "Create account" on D2 (was teal).
   - Screenshot 147.
+- "D2 Sign in / typing" (202:24) redone as a focus state after Rohit disliked the scrolled version.
+  - The header stays but shrinks: logo row, "Welcome back" in one line at 34, and the subtitle at 15.
+  - Card at y 210 holds only email (filled), password (focused, ink outline, teal caret), Forgot password? and Sign in.
+  - Apple/Google, "or" and "Don't have an account?" fold away while a field is focused (dev: animate the collapse when a field gains focus, restore on blur).
+  - The card ends at 488, well clear of the keyboard at 553.
+  - Screenshot 148.
