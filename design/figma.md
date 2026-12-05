@@ -450,3 +450,13 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Even gaps of 26.
   - The frames after it shift right by 430.
   - Export 1c. Screenshot 154.
+- Sign in final (Rohit chose option B Minimal, one-row Apple/Google):
+  - "recommended" copy (213:13) deleted.
+  - Then the teal card-stack D2 (167:857) deleted at his request.
+  - Option B (208:434) renamed "D2 Sign in".
+  - The flow after it was rebuilt on B:
+    - "D2 Sign in / typing" (214:35): compact header (Welcome back 34, subtitle 15, back button), grouped field card with a 1.5 ink focus outline, email filled, password dots and teal caret, Forgot password?, black Sign in at 456, system keyboard at 553. Icon tile, social row and footer fold away while typing.
+    - "D3 Reset password (sheet)" (214:91) and "D3 Reset password / email sent (sheet)" (214:160) sit over the new D2. The reset field is a single white row with a mail icon and a 1 px line outline, like the grouped card.
+  - Section 7b is back to 1840 wide.
+  - Exports in exports/sign-in refreshed (1 to 4).
+  - Screenshot 156.
