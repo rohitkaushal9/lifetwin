@@ -441,3 +441,7 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Continue with Apple is now outlined like Google, so Sign in is the only black button (Apple's guidelines allow the outlined style).
   - App icon is 80 px; even gaps are 26 px so the footer still ends at 809.
   - Export 1b updated. Screenshot 152.
+- Option B: Apple and Google side by side in one row (Rohit).
+  - Each button is 170x54, outlined, labelled "Apple" / "Google" as on D2 (the full "Continue with ..." label does not fit at half width).
+  - Even gaps grow to 42.
+  - Export 1b updated. Screenshot 153.
