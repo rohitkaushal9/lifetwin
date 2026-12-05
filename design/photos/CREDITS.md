@@ -30,7 +30,7 @@ Before launch: either credit Freepik in the app's About screen, or license via F
 
 Note (5 Dec 2026): Freepik CDN previews at 800 px and wider carry a faint tiled "Magnific" watermark; 740 px and below are clean. Never use `?w=` above 740. Full-size files must come from stock_download (licensed).
 | isolated-grilled-chicken-salad.jpg | Freepik "Grilled chicken with salad isolated on white background" (412809669), preview 740 px (cut-out in Entry H1) | Freepik free licence: attribution required |
-| isolated-grilled-cod-vegetables.jpg | Freepik "Grilled cod with vegetables in plate isolated on white background" (22192593), preview 740 px (cut-out in Entry H2; hero on D2 Sign in) | Freepik free licence: attribution required |
+| isolated-grilled-cod-vegetables.jpg | Freepik "Grilled cod with vegetables in plate isolated on white background" (22192593), preview 740 px (cut-out in Entry H2; hero on D2 Sign in; peeking plate on Sign in V4 Card stack) | Freepik free licence: attribution required |
 | isolated-pumpkin-walnut-salad.jpg | Freepik "Pumpkin salad with arugula walnuts and feta cheese isolated on white background" (378750000), preview 740 px (cut-out in Entry H3; left dish on D2 Sign in) | Freepik free licence: attribution required |
 | isolated-chickpea-salad-bowl.jpg | Freepik "Healthy chickpea salad with tomato, lettuce and cucumber isolated on white background" (204123445), preview 740 px (cut-out in Entry I1) | Freepik free licence: attribution required |
 | isolated-chickpea-vegetable-soup.jpg | Freepik "Chickpeas soup with vegetables in bowl isolated on white background" (149744475), preview 740 px (cut-out in Entry I2) | Freepik free licence: attribution required |
