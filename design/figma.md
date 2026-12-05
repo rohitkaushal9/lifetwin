@@ -398,3 +398,16 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Option A (Card stack) is renamed "D2 Sign in" and is the only sign-in screen.
   - Section 7b shrinks back to 1840 wide; section 8 and the parent section shift left by 430.
   - Screenshot 146.
+- 7b Sign in brought in line with the Card stack D2:
+  - "D2 Sign in / email" deleted. It repeated the fields that are now on the D2 card.
+  - New "D2 Sign in / typing" (x 510) is a clone of D2 with the keyboard up:
+    - Content scrolled 261 up so the card sits at y 70 under a teal status bar backing.
+    - Email is filled (alex@example.com).
+    - The password field is focused: 1.5 ink outline, dots and a teal caret.
+    - The system keyboard is at y 553.
+  - D3 Reset password sheet and email-sent sheet rebuilt over the new D2 (scrim + sheet):
+    - Sheet is now white with radius 32.
+    - The email field is the D2 filled grey pill with no label.
+    - Sheet heights are trimmed to their content.
+    - "Resend link" is black, bold and underlined, like "Create account" on D2 (was teal).
+  - Screenshot 147.
