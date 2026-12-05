@@ -366,3 +366,8 @@ Rohit asked for an icon variation of the original question screens. New section 
   - D3 Reset password sheet (185:101) over the password step: email prefilled, Send link. Screenshot 140.
   - D3 email sent sheet (185:133): mail badge, "Check your email", "We sent a reset link to alex@example.com.", Open mail app, "Didn't get it? Resend link". Screenshot 141.
   - All sign-in copy is DRAFT for client. Hero photo is a 380 px cut-out from a 740 px preview: licensed download needed for launch.
+- Sign in redone again (Rohit called the hero-card version bad). Problems owned: fake plan card shown to a signed-out user, plate crowding the back button, ten competing parts, a bare form with a loud avatar, nothing in common with the Welcome screen. Now in the J1 Welcome language, section 7b (183:17):
+  - D2 Sign in (188:18): LifeTwin logo top left and close X (sign in is a modal from Welcome), "Welcome / back" in the J1 headline style (58 Bold, -3%), "Sign in to see this week's plan.", grilled cod plate cut-out bleeding off the right edge, no overlay card, three full-width buttons in thumb reach: black "Continue with Apple", white "Continue with Google", white "Continue with email", then "Don't have an account? Create account".
+  - D2 Sign in / email (188:83): "Sign in with email", Email and Password together (password focused, show/hide eye), "Forgot password?", Sign in button above the system keyboard.
+  - D3 Reset password sheet and email-sent sheet rebuilt on the email screen.
+  - Copy DRAFT for client, Apple/Google wording follows Apple's sign-in guidelines. Screenshots 138, 139, 140 (whole section).
