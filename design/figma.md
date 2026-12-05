@@ -435,3 +435,9 @@ Rohit asked for an icon variation of the original question screens. New section 
   - The eye and the black arrow submit sit in the password row.
   - Groups re-spaced with even 40 px gaps.
   - Export 1b updated. Screenshot 151.
+- Option B: the arrow submit button was removed (Rohit).
+  - Eye moved to the row end.
+  - A full-width black "Sign in" (54) sits under Forgot password?.
+  - Continue with Apple is now outlined like Google, so Sign in is the only black button (Apple's guidelines allow the outlined style).
+  - App icon is 80 px; even gaps are 26 px so the footer still ends at 809.
+  - Export 1b updated. Screenshot 152.
