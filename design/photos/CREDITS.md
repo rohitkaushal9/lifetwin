@@ -20,9 +20,9 @@ Before launch: either credit Freepik in the app's About screen, or license via F
 | home-quinoa-veg-bowl.jpg | Freepik "Quinoa with vegetables cooked for lunch or dinner and served in bowl" (9374710), preview size 626 px (download limit reached; fine for thumbnails, re-download full size later) | Freepik free licence: attribution required |
 | home-oatmeal-orange-table.jpg | Freepik "Person having oatmeal on a jute placemat" (4930119), preview 626 px | Freepik free licence: attribution required |
 | home-vegetables-olive-oil-pan.jpg | Freepik "Fresh vegetables cooking in a pan" (15773379), preview 626 px | Freepik free licence: attribution required |
-| home-roast-chicken-family-table.jpg | Freepik "Family passing a roast chicken dish at lunch" (26652220), preview 626 px | Freepik free licence: attribution required. Used on: Sign in variation V6 Photo and sheet |
+| home-roast-chicken-family-table.jpg | Freepik "Family passing a roast chicken dish at lunch" (26652220), preview 626 px | Freepik free licence: attribution required. Not in use (V6 sign-in variation removed) |
 | home-yogurt-raspberries-table.jpg | Freepik "Yogurt with raspberry on a wooden table" (3365548), preview 626 px | Freepik free licence: attribution required |
-| home-family-table-top-view.jpg | Freepik "Top view islamic family eating together" (31124006), preview 740 px | Freepik free licence: attribution required. Used on: Sign in variation V3 Photo top |
+| home-family-table-top-view.jpg | Freepik "Top view islamic family eating together" (31124006), preview 740 px | Freepik free licence: attribution required. Not in use (V3 sign-in variation removed) |
 | home-granola-bar-in-hand.jpg | Freepik "Grandma holding a homemade energy bar" (13298979), preview 626 px | Freepik free licence: attribution required |
 | home-beef-potato-stew-top.jpg | Freepik "Top view delicious meat soup with greens and potatoes on dark desk" (13456236), preview 740 px (cut-out in Entry G1: cutouts/stew-bowl.png) | Freepik free licence: attribution required |
 | home-meat-veg-skillet-top.jpg | Freepik "Top view cooked vegetable meal with meat and greens on wooden brown desk" (12047369), preview 740 px | Freepik free licence: attribution required |
