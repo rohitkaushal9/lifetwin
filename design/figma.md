@@ -424,3 +424,4 @@ Rohit asked for an icon variation of the original question screens. New section 
   - The white card gets a 1 px line outline and a soft neutral shadow.
   - Section 7b widens by 430; section 8 and the parent section shift right.
   - Screenshot 149.
+- Rohit kept the teal D2. "D2 Sign in / light theme" was deleted and section 7b went back to 1840 wide (D2, typing, reset sheet, email sent).
