@@ -354,3 +354,4 @@ Rohit asked for an icon variation of the original question screens. New section 
   - B social first (182:13): Apple and Google as full-width stacked buttons above the email form; fields 52 tall. Screenshot 131.
   - C sheet over plan (182:65): the form as a bottom sheet over the dimmed N6 "Your plan is ready", so the plan stays in view; title 24. Screenshot 132.
   - D teal header (182:166): brand-teal top panel (rounded bottom 28) with light status bar, white back ring, white title and subtitle; form on the light background below. Screenshot 133.
+- Rohit picked the original "D1 Create account" (181:3) as the design to keep. Variations B, C, D stay beside it in section 7 for reference.
