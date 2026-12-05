@@ -429,3 +429,9 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Same as its final state before deletion: back button (from N1), teal app-icon tile with white mark, "Welcome back" 44, email field, password field with eye and black arrow submit, Forgot password?, "or" hairlines, black Continue with Apple, outlined Continue with Google, Create account, even 38 px gaps.
   - The typing and reset frames shift right by 430; section 7b, section 8 and the parent section adjust.
   - Export: exports/sign-in/1b. Screenshot 150.
+- Rohit chose option B (Minimal). Enhanced:
+  - Email and password now sit in one grouped white card ("Fields / Email + Password", 350x128, radius 24, 1 px line outline) with an inset hairline between the rows.
+  - Leading Lucide mail and lock icons in ink3.
+  - The eye and the black arrow submit sit in the password row.
+  - Groups re-spaced with even 40 px gaps.
+  - Export 1b updated. Screenshot 151.
