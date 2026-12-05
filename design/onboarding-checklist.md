@@ -1,5 +1,7 @@
 # Onboarding: full coverage checklist
 
+Re-check 5 Dec (evening): built since: A0 opening (+ light variation), A1-J welcome (+ light), birthday popup, height wheel, weight keypad, developer annotations. Still MISSING, in priority order (first four close dead ends in the current flow): C1 building your plan (after N5 Continue), C3 Edit my answers (N6 "Edit answers"), A3 demo mode ("See how it works"), D1 create account ("Save my plan"); then D2-D6, F1-F10, E1-E3, C4.
+
 Status 5 Dec (audit vs brief): DONE in Figma page 03 section B3: all 9 questions (N1 name+birthday+sex+background, N1b background sheet, N2 height/weight+activity, N3 goals, N4 eating style, N5 allergies), skip on each, on-device line, progress ring on Back; C2 Your plan is ready (N6, one screen, allergy check line, every reason matches an answer, targets explained). A1 Welcome (A and A-B). MISSING: A3 demo mode, C1 building your plan (loading), C3 Edit my answers review list, C4 plan could not be made, D1-D6 account, E1-E3 invite, F1-F10 setup. Open: "Inside the app" screen (88:546) and section "B. The 9 questions" are no longer in the file; Mono/Small (11 px) is still used on Welcome cards (below the 13 px rule); "Based on..." source line under N6 reasons (brief §7) to confirm.
 
 Sources: brief (B §), current-app video and audit (V), page 01 user flow 1 "First run" (P1).
