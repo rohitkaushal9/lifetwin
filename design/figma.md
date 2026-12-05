@@ -319,3 +319,15 @@ Rohit asked for an icon variation of the original question screens. New section 
   - N1 and N1b: Month, Day, Year fields detached from the Text field component and given a chevron-down at the right (18 px, ink tertiary). Tap any of the three opens one bottom sheet with three wheels lined up under the fields; the tapped field gets a 2 px teal outline; middle row sits in a brand-soft band; Done closes and fills all three. Screen "N1 About you / birthday picker" (161:83). Screenshots 106, 107.
   - N2: chevron next to 5' 9" and 165. +/- stay for small changes; tapping the number opens a wheel sheet for big jumps. "N2 Your body / height picker" (161:167, FT and IN wheels) and "/ weight picker" (161:257, one LB wheel; cm or kg when the unit switch is on cm, kg). Screenshots 108-110.
   - New frames sit in section B3 at y 1060, under N1, N1b and N2.
+- Picker UX pass (Rohit agreed to my review, points 1, 3, 5 built; 2, 4, 6 are handoff notes below):
+  - Day and Year are typed fields now (number keypad), no chevron. Month keeps a list: "N1 About you / month picker" (161:83) is a month-only wheel. Same on N1b. Screens 116, and "N1 About you / typing year" (164:55): Year field focused with teal outline and caret, system number keypad with Done. Screenshot 112.
+  - Birthday states, new row in B3 at y 2000:
+    - Empty (164:2): placeholders Select, DD, YYYY in ink tertiary; Continue disabled at 30%. Screenshot 111.
+    - No such date (164:137): February 30; Day outlined in status/allergy, message under the row "February has 28 or 29 days. Check the day." Screenshot 113.
+    - Under 18 (164:192): year 2012; Year outlined, message "You need to be 18 or older to set up the household. Add children after you sign up." Screenshot 114.
+    - Error copy is my draft, not from the brief: client to confirm wording and the adult age rule.
+  - N2: chevrons gone; the number itself is the tap target, shown by an underline (ink line). Weight is typed: "N2 Your body / typing weight" (161:257, was the weight wheel) with the card outlined in teal, caret, underline in teal, number keypad. Height keeps its FT/IN wheel (161:167). +/- stay for small changes. Units moved 4 px down to clear the underline. Screenshots 115, 117, 118.
+- Developer handoff notes for pickers and typed fields:
+  - Accessibility: wheels are hard with screen readers and for people with motor issues. Every wheel needs a typed alternative (Day, Year, Weight are typed already; Month and Height wheels must expose adjustable values to VoiceOver/TalkBack and accept typed input).
+  - Dismissing a sheet: tapping the scrim or swiping the sheet down cancels and keeps the old value; only Done commits.
+  - Focus: the teal outline follows the field or wheel being edited; errors use status/allergy and replace the teal outline until fixed. Validate on blur and on Continue, not on every keystroke.
