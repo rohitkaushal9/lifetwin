@@ -445,3 +445,8 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Each button is 170x54, outlined, labelled "Apple" / "Google" as on D2 (the full "Continue with ..." label does not fit at half width).
   - Even gaps grow to 42.
   - Export 1b updated. Screenshot 153.
+- "D2 Sign in / option B (Minimal) / recommended" (213:13) added at x 940 in 7b, next to Rohit's one-row version (208:434).
+  - Same screen with stacked full-width outlined "Continue with Apple" / "Continue with Google". These labels follow Apple's and Google's sign-in button guidelines; plain "Apple" / "Google" do not.
+  - Even gaps of 26.
+  - The frames after it shift right by 430.
+  - Export 1c. Screenshot 154.
