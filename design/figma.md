@@ -391,3 +391,4 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Email screen and D3 reset sheets follow at 940 / 1370 / 1800.
   - Section 8 and the parent section shift right by 430.
   - Screenshot 144.
+- Sign in option B (Minimal): password input added under email. Both fields white with a 1 px line outline. The black arrow submit button moved into the password field, next to the eye icon. "Forgot password?" added under it, right aligned. Layout moved up (icon at y 160) so Apple, Google and Create account still fit above the home indicator. Dev Mode notes removed from options A and B at Rohit's request. Screenshot 145.
