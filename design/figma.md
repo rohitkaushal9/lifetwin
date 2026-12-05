@@ -345,3 +345,4 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Onboarding / N6 Your plan is ready (174:7)
   The old B3 section (89:236) was empty afterwards and removed. Screenshots 124, 125.
 - Rohit: "not like this", chose "one long row". The six question sections now sit side by side at y 1178 from x -80, 80 px apart, in flow order N1 to N6. Inside each section the main screen is on top and its popups or icon version are stacked below it (940 px apart). Sections are 550 wide.
+- Rohit: one artboard, screens marked by section. All six question sections now sit inside one parent section "Onboarding / B. Questions" (176:2) at x -80, y 1178, 3860 x 3124. Inner sections renamed N1 About you ... N6 Your plan is ready, side by side 80 px apart; main screen on top, popups and icon versions stacked below. Screenshot 126.
