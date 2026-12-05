@@ -417,3 +417,10 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Apple/Google, "or" and "Don't have an account?" fold away while a field is focused (dev: animate the collapse when a field gains focus, restore on blur).
   - The card ends at 488, well clear of the keyboard at 553.
   - Screenshot 148.
+- "D2 Sign in / light theme" (203:46) added at x 1800 in 7b for Rohit to compare with the teal D2.
+  - Cream bg (66:13), dark status bar (from 89:238), original teal LifeTwin mark (from 160:38).
+  - Ink headline and close X, ink2 subtitle.
+  - The card behind is primary-soft (66:9).
+  - The white card gets a 1 px line outline and a soft neutral shadow.
+  - Section 7b widens by 430; section 8 and the parent section shift right.
+  - Screenshot 149.
