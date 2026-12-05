@@ -460,3 +460,11 @@ Rohit asked for an icon variation of the original question screens. New section 
   - Section 7b is back to 1840 wide.
   - Exports in exports/sign-in refreshed (1 to 4).
   - Screenshot 156.
+- QA pass on all onboarding + sign-in screens before client review.
+  - Automatic scan (text outside frames, clipped text, dashes, empty text, repeated photos) found nothing real; the flagged overlaps are sheets, pickers and keyboards.
+  - Fixed: "Skip" on F1 / F2 aligned with every other screen (33 px from the right edge, was 20).
+  - Fixed: "Sign in" link on D1 Create account is now black and underlined like "Create account" on D2 (was teal).
+  - Noted, not changed:
+    - N4 photo version: "No preference" and "Low carb" photos are different files but look alike (grilled meat and vegetables).
+    - D1 Create account still uses the older white labelled fields, while D2 uses the grouped card.
+  - Screenshot 157.
