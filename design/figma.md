@@ -378,3 +378,8 @@ Rohit asked for an icon variation of the original question screens. New section 
   - V4 Card stack enhanced: LifeTwin logo in the header (white mark on teal), headline 54, subtitle at 78% white, the two cards behind made translucent white (28% / 14%) instead of mint, soft teal drop shadow on the form card, card trimmed to its content. Dark: stacked cards in two greys, 1 px card outline, no shadow.
   - V7 Minimal enhanced: app-icon tile 92 px radius 26 with soft shadow, headline 44, email field outlined in ink (1.5 px) as the one focal input, hairline "or" divider.
   - Copy unchanged and still DRAFT. Screenshot 142.
+- Sign in, second polish pass (Rohit: "go with these 3 enhance more"):
+  - V1 Editorial: field labels set as small uppercase (12 Bold, +8% tracking) above a long input rule, form moved down to fill the old gap, arrow added after "Sign in".
+  - V4 Card stack: headline in two lines (64, lh 60); the grilled cod plate peeks in from the right edge behind the form card, the same device as the Plopp reference and the Welcome screen; one translucent card left behind the form.
+  - V7 Minimal: email field 64 tall with a 48 px arrow button; "Continue with Apple" is now the filled black button (off-white in dark) and Google stays outlined.
+  - Screenshot 143.
