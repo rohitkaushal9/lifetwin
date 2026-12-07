@@ -659,3 +659,4 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - This week rings: the stacked 36 px version was rejected ("not looks good"). Rings are now 60 px with a 6 px stroke, the value inside (16 SemiBold: 2/2, 6.2k, 7.2 h; DRAFT units) and the label below.
   - No-device state: "–" inside the empty rings and the labels read "Connect steps" / "Connect sleep" in button orange.
   - The card is 248 tall.
+- 8 Dec: The This week ring row is aligned to the card content edges: ring 1 left at 16, ring 3 right at 334, ring 2 centred between (centres 46/175/304; the no-device state uses 46/170/294 so "Connect sleep" fits).
