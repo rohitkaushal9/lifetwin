@@ -626,3 +626,7 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - Tonight card is 298 tall (was 390). The photo is 150 px, with the eyebrow and dish name in white over a dark bottom gradient. Below it: "Fits all 4" + Start cooking, then the lab line. The check-in is one inline row (18 px ticks, labels beside them, spaced evenly).
   - This week card is 223 tall (was 296), restyled as 3 editorial columns split by hairlines: a mono label (FOOD / ACTIVITY / SLEEP), a 26 Bold number (2/2, 6,200, 7h 10m), the unit (DRAFT "days on plan", "of 8,000 steps", "of 8 h") and a 4 px bar. The tip is a lightbulb icon + 2 lines, with no eyebrow.
 - 8 Dec: The editorial This week columns were rejected ("dont like this"). Compact H1 (322:412) now uses 3 nested rings (100 px, 9 px strokes; Food #CC4E0E, Activity #F26A21, Sleep #F7A26A, tracks at 18%) with a key on the right (colour dot, label, value on the right) and the tip below. Card is 235 tall; frame is 1574.
+- 8 Dec: The nested rings were rejected too. Frame "This week options" (325:423) puts 3 directions side by side:
+  - A: three glass tiles (icon, label, bold value, unit) + a tip card. About 238 tall including the title.
+  - B: a statement card, "THIS WEEK / On plan so far" in 24 Bold, with 3 mini rings + values and the tip. 206 tall.
+  - C: a week-dots card, M–S columns with today highlighted, Food/Activity/Sleep rows (filled = met, ring = today in progress, faint = upcoming), and the tip. 274 tall.
