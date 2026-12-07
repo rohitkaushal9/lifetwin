@@ -661,3 +661,7 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - The card is 248 tall.
 - 8 Dec: The This week ring row is aligned to the card content edges: ring 1 left at 16, ring 3 right at 334, ring 2 centred between (centres 46/175/304; the no-device state uses 46/170/294 so "Connect sleep" fits).
 - 8 Dec: No-lab state: desc shortened to "Plans use goals and allergies until then" (DRAFT), card padded to 248 so the frame is 1553 like the others and the tab bar/Ask line up across all 4 frames.
+- 8 Dec: "H1 Home / Alex (week line)" (341:412) placed next to H1 for comparison; 1329 tall vs 1553.
+  - The This week card was removed.
+  - Under the greeting there is now a 40 px "Week line": check-circle icon, "On plan this week" (15 SemiBold), "Food 2/2 · 6.2k steps · 7.2 h sleep" (13 ink2) and a chevron. Tapping it opens Progress.
+  - The tip moves to the Ask sheet as a suggested question. Missing-data prompts would take the line's place ("Connect a device for steps and sleep ›").
