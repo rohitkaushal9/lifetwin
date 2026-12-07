@@ -578,3 +578,16 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
 - Subsections in B re-spaced left to right.
 - DRAFT copy (not from the brief): email sheet sentence, spend ranges, F3 title/subtitle/descriptions, invite title/subtitle/descriptions, demo subtitle and member lines.
 - F3 icons unified: 36 px badges like the other screens, stroke 2, similar-size glyphs (test tube, heart, pulse, folder), centred; Health Records no longer faded. A3 subtitle break fixed (check-ins kept together).
+
+## 7 Dec: Home module started (orange glass, page 03)
+- New section 292:462 "Orange / Home" below B. Questions. Frame 292:463 "H1 Home / Alex".
+- Brief §6.2 items on the first view, in priority order (§10.1 "one thing now"):
+  - Header: family avatars as the view switcher (Alex ringed = whose view), bell with unread dot, "Good evening, Alex", "Your view · Tuesday, December 8".
+  - Tonight card (the one thing now): photo, TONIGHT 7:00 PM, Beef and pepper stew, "Fits all 4", Start cooking.
+  - Week strip: 7 days, today filled, planned days dotted.
+  - This week status: Food / Activity / Sleep rings with plain values, "Mostly on plan" (no judgmental score, §10.10).
+  - Up next (max 3): snack + "Suggested for you" with Add; continues under the bar (scroll).
+  - Tab bar Home · Plan · [Scan raised] · Progress · Shop; Ask ✦ floating bottom-right above the bar (§5).
+- Not on the first view (go in H6 scrolled): family cards, quick actions, shopping summary, This week plan summary.
+- DRAFT copy: "Mostly on plan", pillar values, "Your view".
+- Mono eyebrows at 13 px (the welcome cards use 11 px; below the 13 px rule).
