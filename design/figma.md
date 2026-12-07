@@ -737,3 +737,9 @@ Frames 270:1983, 270:2039, 283:460 (glass set). Same sheet language as F2: warm 
 ## 8 Dec: urgent alert shortened + dismiss
 - Card 196 → 151 px. Body is one line: "Chest pain or hard to breathe? Call 911." (DRAFT, clinical review). Buttons 40 px.
 - New × dismiss (32 px, top-right). Dev note: dismissing hides the card on Home only; the alert stays in Notifications and Ray's record, and it comes back if a new urgent reading arrives.
+
+## 8 Dec: Home states: no dinner planned, first day, loading
+All in the top row of "Orange / Home".
+- 369:412 "H1 Home / Alex (no dinner planned)": Tonight card without photo: cooking-pot tile, "TONIGHT", "No dinner planned yet", "Pick one that fits all 4, or let LifeTwin choose." (DRAFT), button "Plan tonight"; check-in kept. Card 46 px shorter.
+- 370:428 "H2 Home / Alex (first day)": "Welcome, Alex"; Monday before the account greyed with no dot; all four meals not ticked; family values "Not yet" with empty ring tracks; This week "Day 1 of your week", rings empty with "–", tip "Tick meals as you eat them. Your week fills in from here." (DRAFT). Tonight's dinner shown because onboarding already made the plan.
+- 370:658 "H1 Home / Alex (loading plan)": skeleton pattern for AI loading (brief §10.8): soft-orange photo block with a spinner + "Picking dinners the table will enjoy…", grey skeleton bars for avatars, button and Up next rows. Check-in, family and This week stay live (not AI data).
