@@ -700,3 +700,12 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
 - "Health profile | Edit details" merged into one glass card with two actions (orange icons = the only accent).
 - Rows moved into two glass cards (iOS inset-grouped): Family & sharing (4 people), Health connect (Apple Health) / Notifications (On), Privacy & data, Sources, Account. Ink line icons, no badges, light chevrons, trailing status values (DRAFT).
 - No group labels; spacing does the grouping. Sign out anchored at the bottom, muted.
+
+## 8 Dec: setup + invite redesigned premium (section 8b, 355:1364)
+F1 355:1365, F2 356:423, F3 356:593, E1 356:660. Same language as the approved profile drawer. Background = the original orange gradient + Glow frame (matched to the other screens on request).
+- Shared: 2-step progress bar at top (F1 → F3), 30 Bold titles, glass cards, selected tiles = white + orange border + corner check badge (state not by colour alone), one filled button per screen.
+- F1: people as a "table" row (Alex avatar + dashed Add circle, hint "Partner, kids, anyone you cook for" DRAFT); allergy note "Allergies come first in every plan." DRAFT; white thumb on the spend segmented control.
+- F2: avatar preview that takes the typed initial; NEW Relationship + Birthday fields (checklist F2 required them); role as 3 icon cards; "+ Other" moved to the heading row; button "Add Jordan".
+- F3: lab report as the hero card with a soft Upload button (keeps one filled button on screen); devices in one glass list with outline Connect buttons.
+- E1: Alex in front of Maya and Ray (the table you join); sharing rows with icon tiles and toggles; note now points to Privacy & data (the drawer has no Settings row).
+- Old versions kept in sections 8 / 9 until the user approves, then delete.
