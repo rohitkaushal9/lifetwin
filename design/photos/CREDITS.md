@@ -110,9 +110,9 @@ Free Freepik video licence (attribution needed unless premium). The clips are cu
 | File | Source | Licence |
 |---|---|---|
 | jb-homemade-pizzas.jpg, thumbs/jb-pizza.jpg | Freepik "Small homemade pizzas fresh with basil" (11515214) | Freepik free licence: attribution required |
-| jb-ice-cream-bowl.jpg, thumbs/jb-ice-cream.jpg | Freepik "Milk ice cream in bowl on wood table" (1018523) | Freepik free licence: attribution required |
 | jb-homemade-burger.jpg, thumbs/jb-burger.jpg | Freepik "Homemade burger on plate next to a glass of juice" (12938583) | Freepik free licence: attribution required |
 | jb-chicken-biryani.jpg, thumbs/jb-biryani.jpg | Freepik "Traditional indian dish with rice and chicken" (5622227), preview 626 px | Freepik free licence: attribution required |
 | jb-tacos-plate.jpg, thumbs/jb-tacos.jpg | Freepik "Top view delicious tacos on plate" (11082498), preview 626 px | Freepik free licence: attribution required |
 | jb-yogurt-banana-almond.jpg, thumbs/jb-twist-yogurt-banana.jpg | Freepik "Top view of yogurt with bananas and almond" (8738882), preview 626 px | Freepik free licence: attribution required |
 | thumbs/jb-twist-yogurt-berries.jpg | Crop of home-yogurt-berries.jpg, Freepik "Yogurt with mixed berries" (1274527) (Maya's nut-free twist) | Freepik free licence: attribution required |
+| ai-ice-cream-vanilla-bowl.png, jb-ice-cream-hero.jpg, thumbs/jb-ice-cream.jpg | AI-generated with Magnific (8 Dec 2026), not stock. Replaced the Freepik bowl photo, which looked plain, as a more premium hero (J1 thumb, J3-J5 hero). Swap for a licensed stock photo if the client wants real photos only | Magnific generation, user's account |

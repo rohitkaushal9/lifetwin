@@ -812,3 +812,4 @@ Photos: design/photos/jb-*.jpg and thumbs/jb-*.jpg (credits in CREDITS.md).
 
 Audit fixes (8 Dec): no "Lunch was light" (it is 9:41 AM), adult tip no longer says kids' cup, curly apostrophe, no repeated "Logged" on J5, J2 note removed (repeated the action), dish labels aligned, J1/J1b/J2 bottom glow softened, mood dead end fixed with J1b.
 Audit 2 (8 Dec): J1b merged into J2 (same layout, fewer screens). J3 skeletons now match the J4 card sizes. J5 twist is nut-free (frozen yogurt with berries) because Maya has a tree-nut allergy; the almond photo was a safety mistake. Alex's twist photo cropped to the bowl (kiwis removed). "Where to get it" now says where (grocery store, ice cream shop), one line each.
+Ice cream hero (J3-J5) and J1 thumb replaced 8 Dec with a warmer, premium shot (bowl on oak, peach linen, vanilla pod; AI-generated, see CREDITS). Large Freepik previews (?w=1380) carry a watermark: never use them.
