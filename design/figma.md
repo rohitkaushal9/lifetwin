@@ -509,3 +509,6 @@ Rohit asked for an icon variation of the original question screens. New section 
 - Layout follows the reference: full-screen video, Smiling U wordmark at the top centre, no headline, white "Get started" pill, glass "Sign in", legal links.
 - The poster layer holds a still from the video. The real loops are in design/video/{A,B,C}-get-started-cinematic.mp4: 888×1920 (H.264 Main 4.0 + silent audio, so phones and WhatsApp play it), 16 s, four clips with dips to black, and a row-tint overlay grade (A #E8641E, B #6E56CF, C #2E7D4F at 55%) plus a vignette.
 - DRAFT copy: "Privacy Policy / Terms of Service" (needs the real links) and "Get started".
+
+## 2026-12-07 Opening screens: smaller logo
+- A 227:162, B 227:395, C 227:632. The logo tile is reduced from 96 to 79 px and the glass halo from 176 to 144 px, both kept centred. "LifeTwin" and the tagline move up to keep the same gap.
