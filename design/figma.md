@@ -733,3 +733,7 @@ Frames 270:1983, 270:2039, 283:460 (glass set). Same sheet language as F2: warm 
 - User: keep the previous Home design, but likes the ringed avatars. Deleted 363:412 (proposal).
 - "Your table today" avatars now have 52 px progress rings (3.5 px, accent, round caps, soft track) on all Home frames: H1, no device, no lab, past day (Monday values: 98 / 94 / 100 / 83%), Maya view, Jordan view, urgent alert, drawer background. Fill = value ÷ goal from each frame's own text.
 - Urgent alert body: manual line breaks to avoid the "911 now." orphan.
+
+## 8 Dec: urgent alert shortened + dismiss
+- Card 196 → 151 px. Body is one line: "Chest pain or hard to breathe? Call 911." (DRAFT, clinical review). Buttons 40 px.
+- New × dismiss (32 px, top-right). Dev note: dismissing hides the card on Home only; the alert stays in Notifications and Ray's record, and it comes back if a new urgent reading arrives.
