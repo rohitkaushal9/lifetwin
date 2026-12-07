@@ -591,3 +591,5 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
 - Not on the first view (go in H6 scrolled): family cards, quick actions, shopping summary, This week plan summary.
 - DRAFT copy: "Mostly on plan", pillar values, "Your view".
 - Mono eyebrows at 13 px (the welcome cards use 11 px; below the 13 px rule).
+- 296:412 "H1 Home / Alex (full page)" (1876 tall) beside the first-view frame: Up next with 3 items (snack, suggested + Add, tomorrow breakfast), "Your table today" family cards (one metric each; Maya shows meals, no calories), Quick actions (Scan, Joyful Bites, Devices with not-connected dot, Progress), Shopping list summary, This week's plan summary (5 of 7 days, next 3 dinners). Tab bar pinned at the bottom, Ask above it.
+- Suggestion renamed "Sautéed vegetables" (no wrap). DRAFT: family metrics, "14 items for this week", dinner names.
