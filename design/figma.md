@@ -790,3 +790,4 @@ New section "Orange / Plan and cook" (383:423) below Home. All copy is DRAFT.
 - Missing state built: H11 Home / Alex (offline) (393:654). Tonight card becomes "You're offline", check-ins saved on the phone, last updated time, outline "Try again"; Up next "Add" disabled; the rest shows saved data. Brief §7 graceful degradation, §10.9. Screenshot 270.
 - Tap map: Tonight, Start cooking, Up next and Plan tonight now point to P2 / P7 / P5 (Done).
 - Still open for the client (deliberate deviations, not misses): no quick-action grid (Scan, Progress are in the tab bar, Joyful Bites has its row, Devices lives in the profile drawer with a dot) and no shopping summary on Home (Shop tab). Listed in next-screens-plan.md question 4.
+- H11 offline: kept your side-by-side icon + text layout; button now 20 px under the text, card 208 tall, everything below moved up 62 px (frame 1405).
