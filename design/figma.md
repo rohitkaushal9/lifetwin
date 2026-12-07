@@ -677,3 +677,7 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - Check-in ticks are stroke 2.
   - Chevrons are ink2; the week arrows are ink.
   - Bound paints are re-set with explicit base colours (paints created with a black base rendered black in some frames).
+- 8 Dec, family switcher (§6.2, §10.5):
+  - All Home frames: "Your view" gets a 14 px chevron-down (ink2), so the line reads as the switch label.
+  - H3 "Home / Maya (child view)" (346:464) and H4 "Home / Jordan (switched view)" (346:677) added. Avatar order stays A·J·M·R; the selected person gets the 44 px size + orange ring. The view line turns orange SemiBold ("Maya's view ▾" / "Jordan's view ▾"). Up next shows "SUGGESTED FOR MAYA/JORDAN". This week values: Maya 2/2, 9.1k, 9.5 h; Jordan 2/2, 8.4k, 6.8 h. Tips (DRAFT): "A glass of milk with dinner helps Maya build strong bones." / "Lights out by 10:30 gets Jordan closer to 8 hours of sleep." Maya's view shows no calories anywhere.
+  - Interactions for the handoff: tap another avatar to switch the whole Home; tap the active avatar to open Family; "<name>'s view ▾" opens the same switch.
