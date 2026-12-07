@@ -120,3 +120,7 @@ AI-generated (Magnific), home-cooked style, cut out to transparent PNG (288 px):
 - jb-mood-sweet.png (cinnamon roll), jb-mood-salty.png (popcorn), jb-mood-crunchy.png (roasted chickpeas): background removed by Magnific.
 - jb-mood-creamy.png (hummus), jb-mood-warm.png (tomato soup), jb-mood-chocolate.png (brownies): cut out locally from a white background; the shadow is kept as a soft transparent shadow.
 Originals in mood-src/.
+
+## N4 eating style, proposed copy (8 Dec)
+AI-generated (Magnific), cut out locally from a white background:
+- eat-low-carb-v2.png (zucchini noodles with cherry tomatoes), eat-halal-v2.png (lamb kofta skewers). Originals in mood-src/.
