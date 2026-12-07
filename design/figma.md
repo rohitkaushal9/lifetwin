@@ -555,4 +555,4 @@ Rohit asked for an icon variation of the original question screens. New section 
 - 270:1065 Orange / Onboarding / B. Questions: a clone of teal 176:2, recoloured to orange glass. Subsections 1 About you, 2 Your body, 3 What matters most, 4 Any way you like to eat, 5 Any food allergies, 6 Your plan is ready, 7 Create account, 7b Sign in, 8 Who's at your table. N3 and N6 were swapped for the Round 2 designs (268:952, 268:1001).
 - 260:418 Orange / Onboarding / C. Building your plan, answers, fallback (C1/C3/C4 v1-v3) now sits under B at x -80.
 - Recolour rules: teal accent → glass/accent, buttons → glass/button #CC4E0E, ink and ink2 → glass ink, sheets #FFF8F3, focus strokes and keypad Done → accent. System keyboards, Google colours, scrims and person colours are kept.
-- Open: Round 2 N3/N6 still use #F26A21 buttons; move them to glass/button.
+- N3 Continue and N6 Save my plan buttons now bound to glass/button (#CC4E0E, 4.5:1 with white text).
