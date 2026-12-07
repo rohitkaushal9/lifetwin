@@ -660,3 +660,4 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - No-device state: "–" inside the empty rings and the labels read "Connect steps" / "Connect sleep" in button orange.
   - The card is 248 tall.
 - 8 Dec: The This week ring row is aligned to the card content edges: ring 1 left at 16, ring 3 right at 334, ring 2 centred between (centres 46/175/304; the no-device state uses 46/170/294 so "Connect sleep" fits).
+- 8 Dec: No-lab state: desc shortened to "Plans use goals and allergies until then" (DRAFT), card padded to 248 so the frame is 1553 like the others and the tab bar/Ask line up across all 4 frames.
