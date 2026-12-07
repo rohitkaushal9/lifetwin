@@ -824,3 +824,6 @@ After J5 in the Home row (x 13410-14700). Brief §6.10. Entry: H10 "Manage famil
 
 ## View switcher (8 Dec)
 "Your view" replaced on all 18 Home screens by option B: auto-layout row "View switcher" (x 20, y 150, 44 tall) = 22 px avatar of the person in view + "[Name]’s view" 15 px SemiBold ink + chevron, centred on one line, aligned with the month row. Maya’s view (H3) and Jordan’s view (H4) show their own avatar. Variations section deleted.
+
+## Orange / Home regrouped (8 Dec)
+Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in one row (80 px apart, frames 40 apart, 80 padding, white). 1 Home (8), 2 Pick a day (3), 3 Whose view (3), 4 Dinner check-in (1), 5 Urgent alert (2), 6 Notifications (3), 7 Profile menu (2), 8 Health connect (4), 9 Joyful Bites (5), 10 Family (4). Frame x positions noted earlier in this file are now relative to these sub-sections.
