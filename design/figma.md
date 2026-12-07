@@ -722,3 +722,9 @@ Frames 270:1983, 270:2039, 283:460 (glass set). Same sheet language as F2: warm 
 - D3 Reset: 24 Bold title, subtitle broken over two lines, "Email" label above the field, field in focused state (orange border + soft ring + caret), Send link.
 - D3 sent + D4: centred layout. Envelope hero (white disc in two soft-orange rings) with an orange check badge = "sent". 26 Bold title, email address in SemiBold ink. Open mail app, then two text links: "Didn't get it? Resend link" and NEW "Wrong email? Change it" (DRAFT; covers a mistyped address, checklist D6). Sheet height fits content.
 - Earlier non-glass D3 set (214:*) left as is.
+
+## 8 Dec: Home urgent alert + premium Home proposal
+- 362:412 "H1 Home / Alex (urgent alert)": red-bordered alert card under the view line, above the week strip (safety first, brief §7). "URGENT · RAY", "Ray's blood pressure is 182/121", "Measured 6:42 PM. If Ray has chest pain, trouble breathing or a severe headache, call 911 now." (DRAFT, needs the client's clinical review), Call 911 (filled red) + Call clinician (outline). Red is a fixed danger colour, not a theme variable.
+- 363:412 "H1 Home / Alex (premium proposal)": Tonight as a full-bleed photo hero (frosted time label, 28 Bold white title, detail line DRAFT "Ready in 45 min · uses peppers from your fridge", avatars + white Start cooking button floating on the photo, check-in band under it); Up next as a swipeable row of photo cards with the third peeking; family avatars wrapped in progress rings (Alex protein 69%, Jordan steps 81%, Maya meals 75%, Ray sodium 61% of limit).
+- Both placed in the top row of section "Orange / Home" (user: all screens in one row).
+- Waiting for approval before applying the proposal to the other Home states.
