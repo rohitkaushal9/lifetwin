@@ -80,3 +80,14 @@ Thumbnail stills from Freepik/Magnific premium stock video, used only as placeho
 | video-stills/A-family-preparing-meal-4717689.jpg | "Family Preparing a Meal Together" (4717689) | A1 Get started |
 | video-stills/B-couple-preparing-meal-4732279.jpg | "Couple preparing a meal together" (4732279) | B1 Get started |
 | video-stills/C-family-meal-kitchen-4721889.jpg | "Family Preparing a Meal Together in the Kitchen" (4721889) | C1 Get started |
+
+## Get started HD photos (2026-12-07)
+These replace the low-res video-thumbnail stand-ins on A1, B1 and C1 (Round 2). Each is a free Freepik licence downloaded at full size and cropped to 1170×2532 (3x).
+
+| Row | File | Freepik title | ID | Licence |
+|---|---|---|---|---|
+| A | get-started-hd/A-family-cooking-vegetables-21539275.jpg | Close up on family enjoying food together | 21539275 | Free (attribution "Image by Freepik" needed unless premium) |
+| B | get-started-hd/B-healthy-bowls-47696985.jpg | High angle people eating salmon bowls | 47696985 | Free (attribution) |
+| C | get-started-hd/C-couple-preparing-healthy-food-16688832.jpg | Medium shot couple preparing healthy food | 16688832 | Free (attribution) |
+
+The video stills 4717689, 4732279 and 4721889 are no longer on the screens.

@@ -497,3 +497,8 @@ Rohit asked for an icon variation of the original question screens. New section 
 - Row gradient and glow copied in. The white cards are now glass (white 55%, blur 24, white stroke). Teal changed to the row accent. Primary buttons use the row button colour. The Opening tile is a glossy accent gradient with a glass halo.
 - Family avatar colours and the green check and red allergy colours are kept on purpose.
 - The Smiling U dot tint now follows the row. The middle page dot on Welcome 2 was hidden in the J source; it is visible in the new copies.
+
+## 2026-12-07 Round 2: HD photos on Get started (A1 222:15, B1 222:30, C1 222:47)
+- Photo layers 222:16, 222:31 and 222:48 now hold full-resolution free Freepik photos at 1170×2532: A family cooking vegetables, B healthy bowls at the table, C couple preparing healthy food. See CREDITS.md.
+- Added a "Top shade" gradient (220 px, row ink at 55% fading to 0) so the white logo and status bar stay readable on bright kitchens.
+- These are still stills. The background video loop remains open.
