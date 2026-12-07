@@ -743,3 +743,13 @@ All in the top row of "Orange / Home".
 - 369:412 "H1 Home / Alex (no dinner planned)": Tonight card without photo: cooking-pot tile, "TONIGHT", "No dinner planned yet", "Pick one that fits all 4, or let LifeTwin choose." (DRAFT), button "Plan tonight"; check-in kept. Card 46 px shorter.
 - 370:428 "H2 Home / Alex (first day)": "Welcome, Alex"; Monday before the account greyed with no dot; all four meals not ticked; family values "Not yet" with empty ring tracks; This week "Day 1 of your week", rings empty with "–", tip "Tick meals as you eat them. Your week fills in from here." (DRAFT). Tonight's dinner shown because onboarding already made the plan.
 - 370:658 "H1 Home / Alex (loading plan)": skeleton pattern for AI loading (brief §10.8): soft-orange photo block with a spinner + "Picking dinners the table will enjoy…", grey skeleton bars for avatars, button and Up next rows. Check-in, family and This week stay live (not AI data).
+
+## 8 Dec: Home module complete
+All in the top row of "Orange / Home" (292:462).
+- H6 Health connect, three states (from the bell? no: from the drawer row and the Status card prompts):
+  - 373:424 nothing linked: family switcher top-right (labs and devices are per person), lab report card with the only filled button "Upload report", devices list, "No wearable? Log sleep, steps and mood in the daily check-in." card, privacy footer.
+  - 374:423 connected: subtitle "Plans use your lab results and Apple Health.", lab "✓ Nov 12 · values confirmed" + soft "Add new report", Apple Health "Connected · synced 2 h ago" + grey "Disconnect", no No-wearable card.
+  - 374:506 WHOOP error: soft red banner above the devices list "WHOOP didn't connect / Sign-in was cancelled or timed out." + "Try again" (from the current-app video's error banner, brief §10.9).
+- 375:412 H5 Notifications (bell): "Mark all as read"; New (2, orange dot, soft-orange icon tiles): weekly brief ready, Jordan joined; Earlier: tonight's dinner, Ray's lipid test due (test reminder), Ray's lab values saved. Copy DRAFT.
+- 375:496 H7 Notification settings (drawer > Notifications): Daily nudges, Weekly brief, Test reminders as toggles; Health alerts "Always on" (no toggle); lock-screen note "Lock-screen messages never show health values." (brief §6.11).
+- 375:558 drawer, nothing linked: Health connect row shows an orange dot + "Not linked" (brief §6.2 "dot if nothing is connected").
