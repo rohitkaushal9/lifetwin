@@ -835,3 +835,5 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 8 Dec: J1 spacing pass. 32 px between sections (search > By mood, tiles > Popular), 12 px from a section title to its content, 12 px tile gaps, 10 px photo > label. Tile photo 58 px, 16 px from the right edge to match the 16 px label inset, vertically centred. Screenshot 309.
 
 - 8 Dec: J1 fits one 844 screen (no vertical scroll): tiles 169x72 with 54 px photos, Popular photos 128x112 so the third is cut by the edge (sideways scroll hint), content ends 800, 31 px above the home indicator. "For Alex" on J1 and J2 is now an auto-layout row (22 px A avatar + name + chevron, gap 8, 44 tall) matching the Home view switcher. Screenshot 310.
+
+- 8 Dec: J1 and J2 header: "For Alex" dropdown replaced by a family avatar row (A selected 34 px with 2.5 px white ring + soft shadow; J M R 30 px; gap 8; right edge 370). Screenshot 311.

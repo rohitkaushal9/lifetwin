@@ -52,7 +52,7 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 ## Joyful Bites and Family taps
 | Screen | Tappable | Goes to | Status |
 |---|---|---|---|
-| J1 | "For Alex ⌄" | H10 Whose view (switch person) | Done |
+| J1, J2 | Avatar row A J M R | Switches the person in place (no sheet); "+N" opens H10 when the family has more than 4 | Done |
 | J1 | Mood tile / typed search | J2 Picks | Done |
 | J1, J2 | Dish / pick row | J3 loading → J4 result | Done |
 | J4 | Log it | Logged state (J5 shows it for Maya) | Done |

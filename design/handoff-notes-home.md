@@ -34,7 +34,8 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - Stock & Shop adds only items not in the pantry (need − have = buy).
 
 ## Joyful Bites (J1-J5)
-- Opens for the person in view; "For [name]" switches person. The result is worked out for that person's day so far.
+- Opens for the person in view. The avatar row at the top right (J1, J2) picks who the treat is for: one tap switches, the selected avatar is larger with a white ring. The result is worked out for that person's day so far.
+- Avatar row: each avatar gets a 44 x 44 tap area; screen reader label "[Name], selected" / "[Name]". Show up to 4 people; with more, the 4th slot becomes "+N" and opens H10 Whose view.
 - Search accepts any dish from any cuisine; unknown names are still sent ("Search as typed").
 - Children: no Nutrition section and no calorie numbers anywhere; portion words only.
 - Log it adds the treat to that person's day; the Undo toast shows for 6 s and the button becomes "Done" (back to Home). Before logging, "Log the twist instead" logs the twist; after, it reads "Swap for the twist".
