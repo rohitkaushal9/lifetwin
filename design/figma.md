@@ -784,3 +784,9 @@ New section "Orange / Plan and cook" (383:423) below Home. All copy is DRAFT.
 - P8 Weekend meal prep (392:499): Sunday Dec 13 · about 2 hours; Lunches (Quinoa vegetable bowl ×4), Dinners (Turkey chili Mon/Wed, Chicken and green bean bake Tue) = the 4 lunches and 3 dinners on P1; Order of work timeline; "Stock & Shop" adds the 14 missing items to the list. Screenshot 268.
 - P9 Writing the recipe (392:552): hero, title and meta are known, the rest is skeleton with "Writing the recipe… portions for each of you"; Start cooking disabled. 
 - P10 No plan yet (392:680): week strip without planned dots, card "Let's plan this week", Make my plan, Add a meal myself. Screenshot 269 (whole row).
+
+## Home audit (8 Dec, evening)
+- Mistake fixed: Future day (Wed Dec 9) breakfast and snack did not match Home Up next ("Tomorrow 8:00 AM Oatmeal with orange", "3:30 PM Yogurt with raspberries"). Future day now uses those meals and the same photos. Screenshot 271.
+- Missing state built: H11 Home / Alex (offline) (393:654). Tonight card becomes "You're offline", check-ins saved on the phone, last updated time, outline "Try again"; Up next "Add" disabled; the rest shows saved data. Brief §7 graceful degradation, §10.9. Screenshot 270.
+- Tap map: Tonight, Start cooking, Up next and Plan tonight now point to P2 / P7 / P5 (Done).
+- Still open for the client (deliberate deviations, not misses): no quick-action grid (Scan, Progress are in the tab bar, Joyful Bites has its row, Devices lives in the profile drawer with a dot) and no shopping summary on Home (Shop tab). Listed in next-screens-plan.md question 4.

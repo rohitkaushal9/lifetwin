@@ -12,12 +12,12 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | Month name "December" | H8 Pick a day (calendar sheet), 120 days back | Done |
 | Past day in the strip | Past day state (Mon Dec 7) | Done |
 | Future day in the strip | Future day state (Wed Dec 9): plan list, no check-in | Done |
-| Tonight photo / meal name | Meal detail ("why this meal") | Later: Plan and cook |
-| Start cooking | Cook mode | Later: Plan and cook |
+| Tonight photo / meal name | P2 Meal detail ("why this meal") | Done |
+| Start cooking | P7 Cook mode | Done |
 | "Fits all 4" avatars | Not tappable (information) | n/a |
 | Check-in tick (Breakfast..Dinner) | Tap = toggle eaten. Tap an already-planned meal later in the day = H9 check-in sheet (ate it / part / something else / skipped, who ate) | Done |
-| Plan tonight (no dinner planned) | Replace / "Your pick" search | Later: Plan and cook |
-| Up next row | Meal detail | Later: Plan and cook |
+| Plan tonight (no dinner planned) | P5 Replace / "Your pick" search | Done |
+| Up next row | P2 Meal detail | Done |
 | Up next "Add" | Adds the suggestion to the plan; toast "Added to Wednesday lunch · Undo" | Dev note (no screen) |
 | Your table today: a person | Member (health twin) | Later: Family |
 | This week rings | Progress tab | Later: Progress |
@@ -40,3 +40,5 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | H6 Health connect | Connect Apple Health / WHOOP | iOS Health permission / WHOOP web sign-in | System |
 | H6 Health connect | Disconnect | H6b Disconnect sheet (keep or delete synced data) | Done |
 | H6 Health connect | Try again (WHOOP error) | WHOOP sign-in again | System |
+
+| H11 offline | Try again | Reloads Home; stays on H11 if still offline | Done |
