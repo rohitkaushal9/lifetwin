@@ -556,3 +556,9 @@ Rohit asked for an icon variation of the original question screens. New section 
 - 260:418 Orange / Onboarding / C. Building your plan, answers, fallback (C1/C3/C4 v1-v3) now sits under B at x -80.
 - Recolour rules: teal accent → glass/accent, buttons → glass/button #CC4E0E, ink and ink2 → glass ink, sheets #FFF8F3, focus strokes and keypad Done → accent. System keyboards, Google colours, scrims and person colours are kept.
 - N3 Continue and N6 Save my plan buttons now bound to glass/button (#CC4E0E, 4.5:1 with white text).
+
+## 7 Dec: C variants picked
+- Rohit picked C1 v2 (meals arrive around the logo) and C4 v2 (calm starter-plan message).
+- Section 260:418 is now "Orange / Onboarding / C. Building your plan, fallback" with only these two frames: 267:866 "C1 Building your plan" and 267:1060 "C4 Plan could not be made (starter plan)".
+- The other 7 (C1 v1/v3, C3 v1-v3, C4 v1/v3) moved to 275:412 "Orange / Onboarding / C. Not picked (kept for reference)" below it. Not deleted.
+- C3 Edit my answers was not picked: the "Edit answers" link on N6 has no target screen yet.
