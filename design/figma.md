@@ -693,3 +693,10 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   4. Sign out (muted, no chevron)
 - "Settings" renamed "Account": the brief's Settings holds notifications, privacy, sources and delete account; three of those are already rows, so Account keeps only email, password and Delete account (no repeated items). Flag to client.
 - Video check: the current app's profile "G ▾" button never opens in the recording; Health Connect is a Home tile there, here it lives in the drawer + the Status card no-device / no-lab prompts.
+
+## 8 Dec: profile drawer made premium (350:423)
+- Warm gradient panel with a soft orange glow top-right, left shadow over Home.
+- Header: 64 px avatar with white ring + soft shadow, "Alex" 24 Bold, "Household admin · 4 at your table" (DRAFT copy).
+- "Health profile | Edit details" merged into one glass card with two actions (orange icons = the only accent).
+- Rows moved into two glass cards (iOS inset-grouped): Family & sharing (4 people), Health connect (Apple Health) / Notifications (On), Privacy & data, Sources, Account. Ink line icons, no badges, light chevrons, trailing status values (DRAFT).
+- No group labels; spacing does the grouping. Sign out anchored at the bottom, muted.
