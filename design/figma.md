@@ -831,3 +831,5 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 8 Dec: H1 no device linked, status card: the "+" in the Avg steps / Avg sleep rings was a text glyph sitting low in its line box. Replaced with 14 px vector plus icons (stroke 2.25, round caps) centred on the ring centre (239,42 and 307,42). Screenshot 307.
 
 - 8 Dec: J1 mood tiles now carry a cut-out PNG on the right (66 px, 6 px from the edge). Tiles 169x84, labels wrap at 78 px; rows 12 apart. Popular row moved down 84; J1 is now 890 tall and the Glow was stretched to match. Screenshot 308.
+
+- 8 Dec: J1 spacing pass. 32 px between sections (search > By mood, tiles > Popular), 12 px from a section title to its content, 12 px tile gaps, 10 px photo > label. Tile photo 58 px, 16 px from the right edge to match the 16 px label inset, vertically centred. Screenshot 309.
