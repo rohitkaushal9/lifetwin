@@ -822,5 +822,5 @@ After J5 in the Home row (x 13410-14700). Brief §6.10. Entry: H10 "Manage famil
 - M3 You / Alex (417:671): sharing toggles, "Share meals and goals" on, "Share lab details" off by default; your allergies, foods to avoid "Not answered". Jordan and Ray use this template; adults control their own sharing.
 - M4 Invite sent (417:809): Sam row "invited, not joined yet" with Resend, toast "Invite sent to Sam · Undo".
 
-## Home header variations (8 Dec, section 419:412, temporary)
-V0 current "Your view", V1 avatars are the switcher (chevron after avatars, "Your view" removed), V2 "Alex’s view" label in dark 15 px, V3 greeting in the top row ("Good evening" small + "Alex ⌄", avatars removed, Home 36 px shorter). Delete the section once one is applied.
+## "Your view" variations (8 Dec, section 419:412, temporary)
+Only the "Your view" line changes; the rest of H1 is untouched. Current, A "Alex’s view" dark 15 px, B mini avatar + "Alex’s view", C "Viewing Alex" (Viewing in ink2, Alex in ink SemiBold), D "Alex’s view" orange link. All need a 44 px tap area. Delete the section once one is applied.
