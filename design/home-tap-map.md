@@ -6,6 +6,7 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 |---|---|---|
 | Family avatars A J M R | Switches whose view: H3 Maya (child), H4 Jordan | Done |
 | "Your view ▾" | H10 Whose view menu: names + roles, "Manage family" | Done |
+| H10 "Manage family" | M1 Family (then M2 member, M3 your sharing, Add a person sheet F2, M4 invite sent) | Done |
 | Bell (unread count) | H5 Notifications | Done |
 | Profile button | H1b drawer (and drawer "nothing linked") | Done |
 | ‹ › next to the month | Previous / next week in the strip | Done (past day state) |
@@ -31,7 +32,7 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 ## Linked screens
 | Screen | Tappable | Goes to | Status |
 |---|---|---|---|
-| H1b drawer | Health profile, Edit details, Family & sharing, Privacy & data, Sources, Account | Later: Family, profile, settings | Later |
+| H1b drawer | Family & sharing → M1 Family (done). Health profile, Edit details, Privacy & data, Sources, Account | Later: profile, settings | Partly done |
 | H1b drawer | Notifications | H7 Notification settings | Done |
 | H1b drawer | Health connect | H6 | Done |
 | H1b drawer | Sign out | System alert "Sign out of LifeTwin?" Cancel / Sign out | Dev note |
@@ -48,4 +49,4 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | Push notifications | H13 lock screen: no health values in the text | Done |
 
 ## Still pointing to later modules (not misses)
-Meal detail / cook (now built in Plan and cook), Member (Family), Progress (rings, brief), lab upload + confirm (Progress and health), drawer items Health profile / Edit details / Family & sharing / Privacy & data / Sources / Account (Family, profile, settings), Scan, Ask.
+Meal detail / cook (now built in Plan and cook), Member (Family), Progress (rings, brief), lab upload + confirm (Progress and health), drawer items Health profile / Edit details / Privacy & data / Sources / Account (Family, profile, settings), Scan, Ask.

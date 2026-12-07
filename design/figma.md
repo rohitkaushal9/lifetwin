@@ -814,3 +814,10 @@ Audit fixes (8 Dec): no "Lunch was light" (it is 9:41 AM), adult tip no longer s
 Audit 2 (8 Dec): J1b merged into J2 (same layout, fewer screens). J3 skeletons now match the J4 card sizes. J5 twist is nut-free (frozen yogurt with berries) because Maya has a tree-nut allergy; the almond photo was a safety mistake. Alex's twist photo cropped to the bowl (kiwis removed). "Where to get it" now says where (grocery store, ice cream shop), one line each.
 Ice cream hero (J3-J5) and J1 thumb replaced 8 Dec with a warmer, premium shot (bowl on oak, peach linen, vanilla pod; AI-generated, see CREDITS). Large Freepik previews (?w=1380) carry a watermark: never use them.
 J1 Popular row (pizza, burger, biryani, tacos) restyled 8 Dec to match the ice cream shot: one set-up (oak table, peach linen, soft window light), AI-generated.
+
+## Family / Manage family (M1-M4), in section "Orange / Home" (8 Dec)
+After J5 in the Home row (x 13410-14700). Brief §6.10. Entry: H10 "Manage family" and drawer "Family & sharing". Built on the H7 settings template (back, title, glass cards, 40x24 toggles). Prefix M because onboarding already uses F1-F10.
+- M1 Family (417:412): 4 members with role and status (Alex admin, Jordan joined today, Maya child no calorie numbers, Ray joined Nov 2), "Add a person" opens the onboarding sheet F2 (356:423, add by hand or invite by email; not duplicated), privacy line.
+- M2 Maya (417:539): allergies (tree nuts, checked in every plan, scan and treat), foods to avoid, child rules (no calorie numbers, bowl portions), Remove from family.
+- M3 You / Alex (417:671): sharing toggles, "Share meals and goals" on, "Share lab details" off by default; your allergies, foods to avoid "Not answered". Jordan and Ray use this template; adults control their own sharing.
+- M4 Invite sent (417:809): Sam row "invited, not joined yet" with Resend, toast "Invite sent to Sam · Undo".

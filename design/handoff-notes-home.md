@@ -39,3 +39,9 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - Log it adds the treat to that person's day; the Undo toast shows for 6 s and the button becomes "Done" (back to Home). Before logging, "Log the twist instead" logs the twist; after, it reads "Swap for the twist".
 - A mood tap and a typed search open the same list (J2). Each row shows the cuisine and a one-line reason it fits today.
 - The twist must pass the person's allergies like any meal (Maya: tree nuts), in both the text and the photo.
+
+## Family (M1-M4)
+- Only the admin sees Remove and Add a person. Adults set their own sharing; the admin cannot switch on another adult's lab sharing.
+- "Share lab details" is off by default for every adult. Children have no lab sharing and never show calorie numbers.
+- Invite: email invite shows "invited, not joined yet" with Resend until accepted; Undo on the toast cancels the invite.
+- Allergies set here feed the same allergy check used in plans, Scan and Joyful Bites.
