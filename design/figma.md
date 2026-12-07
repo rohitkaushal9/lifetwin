@@ -512,3 +512,8 @@ Rohit asked for an icon variation of the original question screens. New section 
 
 ## 2026-12-07 Opening screens: smaller logo
 - A 227:162, B 227:395, C 227:632. The logo tile is reduced from 96 to 79 px and the glass halo from 176 to 144 px, both kept centred. "LifeTwin" and the tagline move up to keep the same gap.
+
+## 2026-12-07 QA pass before sharing Round 2
+- Fixed a black strip on the right edge of the cinematic videos and posters. The cause was the ffmpeg blend filter at 1080 px wide; it now blends at 1088 px and crops to 1080. Re-encoded all three and replaced the posters (230:263, 230:291, 230:319).
+- The Welcome 1 header logo (A 227:187, B 227:421, C 227:657) now uses the same tiled Smiling U as Welcome 2 and 3; it was a bare U.
+- Checked and OK: Opening, Welcome 1-3, cinematic and photo Get started, What matters most, and Your plan is ready in all three rows.
