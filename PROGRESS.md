@@ -16,7 +16,13 @@
 | 4 Dec | Figma reconnected (Antier-email account, same Demo team; no client workspace yet). C2 applied to Scan result 33:5, Cook mode 34:5, Meal detail 35:5; dashed next-plate segments lightened | Done |
 | 4 Dec | Logo: 6 options in phone context; client chose Smiling ü; 6 colour options (working: basil green). Contract countersigned + payment received; old logo dropped | Done |
 
+| 5-6 Dec | Onboarding in teal, client feedback "do better" (refs Noom, Zoe, Lifesum, Superpower) | Done |
+| 7 Dec | Round 2 glass directions A/B/C; client picked A orange video Get started; orange build with colour variables | Done |
+| 7-8 Dec | Orange Home (26 screens), Plan and cook P1-P10, Joyful Bites J1-J5, Family M1-M4, view switcher, Home regrouped like B. Questions | Done |
+| 8 Dec | Audit vs brief: misses listed in design/next-screens-plan.md and design/home-tap-map.md | Open |
+
 ## Next (resume here)
+0. 8 Dec: fix the misses in next-screens-plan.md, then Shop (§6.4). Delivery 22 Dec.
 1. Done 4 Dec: C2 on Scan, Cook, Meal detail.
 2. Review Pinterest / Dribbble references Rohit will supply (save privately in `research/references/`).
 3. Present A / B / C2 to the client; after the pick: Step 3 design system, Step 4 screens module by module.

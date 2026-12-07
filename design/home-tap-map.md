@@ -20,7 +20,7 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | Plan tonight (no dinner planned) | P5 Replace / "Your pick" search | Done |
 | Up next row | P2 Meal detail | Done |
 | Up next "Add" | Button turns "Added"; toast "Added to Thursday lunch · Undo" (H1 suggestion added) | Done |
-| Your table today: a person | Member (health twin) | Later: Family |
+| Your table today: a person | Member health twin (their day, metrics, lab-based targets) | Later: Progress and health (M2 is the manage page, not the twin) |
 | This week rings | Progress tab | Later: Progress |
 | "+" in an empty ring (no device) | H6 Health connect | Done |
 | "Add a lab report" (no lab) | H6 Health connect, lab first | Done |
@@ -36,7 +36,8 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | H1b drawer | Notifications | H7 Notification settings | Done |
 | H1b drawer | Health connect | H6 | Done |
 | H1b drawer | Sign out | System alert "Sign out of LifeTwin?" Cancel / Sign out | Dev note |
-| H5 Notifications | Weekly brief / Jordan joined / Tonight / Test due / Lab saved | Progress brief / Family / Meal detail / H6 / Lab values | Later |
+| H5 Notifications | Jordan joined → M1 Family; Tonight → P2 Meal detail; Test due → H6 | Done |
+| H5 Notifications | Weekly brief / Lab saved | Progress brief / Lab values | Later: Progress and health |
 | H6 Health connect | Upload report / Add new report | Lab upload and confirm flow | Later: Progress and health |
 | H6 Health connect | Connect Apple Health / WHOOP | iOS Health permission / WHOOP web sign-in | System |
 | H6 Health connect | Disconnect | H6b Disconnect sheet (keep or delete synced data) | Done |
@@ -48,5 +49,23 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | H12 Measure again | Opens the reading log for Ray | Later: Progress |
 | Push notifications | H13 lock screen: no health values in the text | Done |
 
+## Joyful Bites and Family taps
+| Screen | Tappable | Goes to | Status |
+|---|---|---|---|
+| J1 | "For Alex ⌄" | H10 Whose view (switch person) | Done |
+| J1 | Mood tile / typed search | J2 Picks | Done |
+| J1, J2 | Dish / pick row | J3 loading → J4 result | Done |
+| J4 | Log it | Logged state (J5 shows it for Maya) | Done |
+| J4 | Log the twist instead | Logs the twist, same logged state | Done |
+| M1 | Alex row | M3 You (sharing) | Done |
+| M1 | Jordan / Ray row | Same template as M3, read-only sharing (their own choice) | Template |
+| M1 | Maya row | M2 Maya | Done |
+| M1 | Add a person | Onboarding sheet F2 (356:423) | Done |
+| M2, M3 | Edit allergies / Foods to avoid | Allergy edit sheet | MISSING |
+| M2 | Remove Maya from family | Confirm sheet | MISSING |
+| M3 | Clinician PDF export, access log (brief §6.9) | Not on the screen yet | MISSING |
+| M2, M3 | Full health profile (brief §6.10, §8, ~35 fields) | Progressive profile editor | Later: profile module (needs an entry row on M2/M3) |
+| M4 | Resend | Toast "Invite sent again" | Dev note |
+
 ## Still pointing to later modules (not misses)
-Meal detail / cook (now built in Plan and cook), Member (Family), Progress (rings, brief), lab upload + confirm (Progress and health), drawer items Health profile / Edit details / Privacy & data / Sources / Account (Family, profile, settings), Scan, Ask.
+Member health twin (Progress and health), Progress (rings, brief), lab upload + confirm (Progress and health), drawer items Health profile / Edit details / Privacy & data / Sources / Account (Family, profile, settings), Scan, Ask.
