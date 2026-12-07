@@ -611,3 +611,6 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
 - 306:412 "V4 Home / Bento (full page)": Tonight tile (photo + text side by side), then two tiles: Today check-in list and This week bars (Food / Activity / Sleep) - status moves onto the first screen; then Up next, Joyful Bites, Your table today, This week's plan, Shopping. Tab bar: floating glass capsule, active tab expands to icon + "Home", Scan dark circle inside.
 - 8 Dec: Rohit picked H1 Home / Alex (full page) (300:412) as the Home design. V3 and V4 variations stay in 303:412 for reference only.
 - 8 Dec: variations section 303:412 (V3, V4) deleted at Rohit's request; screenshots 182-183 keep them.
+- 8 Dec: Tonight photo enlarged to 168 px in both H1 frames (302:424, 300:412) so the dish reads clearly.
+- 8 Dec: "This week" status card redesigned: the 3 rings became 3 rows (36 px icon badge, label, value on the right, 6 px progress bar), matching the plan card's badge style. Card is 208 tall; the full page is now 2002 tall. "6,200 of 8,000 steps": "steps" is DRAFT copy.
+- 8 Dec: First view (302:424) gets a 90 px scroll fade above the tab bar, so the content under the Ask button reads as scrolling, not as an overlap.
