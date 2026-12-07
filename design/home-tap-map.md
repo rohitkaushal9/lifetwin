@@ -18,7 +18,7 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | Check-in tick (Breakfast..Dinner) | Tap = toggle eaten. Tap an already-planned meal later in the day = H9 check-in sheet (ate it / part / something else / skipped, who ate) | Done |
 | Plan tonight (no dinner planned) | P5 Replace / "Your pick" search | Done |
 | Up next row | P2 Meal detail | Done |
-| Up next "Add" | Adds the suggestion to the plan; toast "Added to Wednesday lunch · Undo" | Dev note (no screen) |
+| Up next "Add" | Button turns "Added"; toast "Added to Thursday lunch · Undo" (H1 suggestion added) | Done |
 | Your table today: a person | Member (health twin) | Later: Family |
 | This week rings | Progress tab | Later: Progress |
 | "+" in an empty ring (no device) | H6 Health connect | Done |
@@ -42,3 +42,10 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | H6 Health connect | Try again (WHOOP error) | WHOOP sign-in again | System |
 
 | H11 offline | Try again | Reloads Home; stays on H11 if still offline | Done |
+| Urgent alert card body | H12 Urgent (Ray): reading, 911 symptoms, if Ray feels fine, Call 911 / Call clinician / Measure again, Sources | Done |
+| H12 Sources link | Sources screen | Later: Safety |
+| H12 Measure again | Opens the reading log for Ray | Later: Progress |
+| Push notifications | H13 lock screen: no health values in the text | Done |
+
+## Still pointing to later modules (not misses)
+Meal detail / cook (now built in Plan and cook), Member (Family), Progress (rings, brief), Joyful Bites, lab upload + confirm (Progress and health), drawer items Health profile / Edit details / Family & sharing / Privacy & data / Sources / Account (Family, profile, settings), Scan, Ask.

@@ -791,3 +791,10 @@ New section "Orange / Plan and cook" (383:423) below Home. All copy is DRAFT.
 - Tap map: Tonight, Start cooking, Up next and Plan tonight now point to P2 / P7 / P5 (Done).
 - Still open for the client (deliberate deviations, not misses): no quick-action grid (Scan, Progress are in the tab bar, Joyful Bites has its row, Devices lives in the profile drawer with a dot) and no shopping summary on Home (Shop tab). Listed in next-screens-plan.md question 4.
 - H11 offline: kept your side-by-side icon + text layout; button now 20 px under the text, card 208 tall, everything below moved up 62 px (frame 1405).
+
+## Home full audit (8 Dec, night): every tappable item, every screen, vs brief
+- Fixed H5 Notifications: the weekly brief said "6:30 PM" today, but H7 says it comes every Sunday. Now "Sun" with last week's numbers, listed under Jordan's newer item. Monday's dinner reminder said "Beef and pepper stew" (that's tonight); now "Roast chicken" like the past-day screen. Screenshot 275.
+- Built H12 Urgent (Ray) (396:423): the brief's dedicated Urgent screen, opened from the urgent card. 182/121 reading with source, "Call 911 now if Ray has any of these" (chest pain, trouble breathing, back pain, numbness or weakness, change in vision, trouble speaking), "If Ray feels fine", "Checked on this phone, not by AI. Based on American Heart Association guidance." + Sources, red Call 911, Call Ray's clinician, Measure again. Wording needs the client's clinical review (brief §7). Screenshot 272.
+- Built H1 suggestion added (396:496): Add becomes "Added", toast "Added to Thursday lunch · Undo". Screenshot 273.
+- Built H13 lock-screen notifications (396:728): shows the §6.11 rule, no health values on the lock screen ("Ray has a new reading · Open LifeTwin to see it"). Screenshot 274.
+- Tap map updated: every Home tap now goes to a built screen, a system screen, or a later module (listed at the end of home-tap-map.md).
