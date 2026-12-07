@@ -577,3 +577,4 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
 - D3 reset-password sheets recoloured to the warm sheet colour #FFF8F3.
 - Subsections in B re-spaced left to right.
 - DRAFT copy (not from the brief): email sheet sentence, spend ranges, F3 title/subtitle/descriptions, invite title/subtitle/descriptions, demo subtitle and member lines.
+- F3 icons unified: 36 px badges like the other screens, stroke 2, similar-size glyphs (test tube, heart, pulse, folder), centred; Health Records no longer faded. A3 subtitle break fixed (check-ins kept together).
