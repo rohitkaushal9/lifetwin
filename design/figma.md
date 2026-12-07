@@ -507,5 +507,5 @@ Rohit asked for an icon variation of the original question screens. New section 
 - New frame in each row at x 1800, after Welcome 3. The later frames move right by 430.
   - A 230:262, B 230:290, C 230:318
 - Layout follows the reference: full-screen video, Smiling U wordmark at the top centre, no headline, white "Get started" pill, glass "Sign in", legal links.
-- The poster layer holds a still from the video. The real loops are in design/video/{A,B,C}-get-started-cinematic.mp4: 1080×2338, 16 s, four clips with dips to black, and a row-tint overlay grade (A #E8641E, B #6E56CF, C #2E7D4F at 55%) plus a vignette.
+- The poster layer holds a still from the video. The real loops are in design/video/{A,B,C}-get-started-cinematic.mp4: 888×1920 (H.264 Main 4.0 + silent audio, so phones and WhatsApp play it), 16 s, four clips with dips to black, and a row-tint overlay grade (A #E8641E, B #6E56CF, C #2E7D4F at 55%) plus a vignette.
 - DRAFT copy: "Privacy Policy / Terms of Service" (needs the real links) and "Get started".
