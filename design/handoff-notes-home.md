@@ -8,6 +8,13 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - Up next "Add" (64 × 36): extend the tap area to 44 tall.
 - View switcher ("Alex’s view ⌄"): the whole row (avatar + name + chevron) is one 44 px tall tap target and opens H10 Whose view.
 
+## Pick a day (H8)
+- Day cells are 44 x 44 tap targets. Checked-in = white circle + grey dot; planned = light orange tint + orange dot; today = orange gradient. Status is never colour only (dot + fill).
+- The Home screen behind the sheet is blurred (background blur 6). Days older than 120 days are disabled.
+
+## Urgent (H12)
+- Symptom icons are decorative; the screen reader reads the text only. Icons and text use the alert red.
+
 ## Ask ✦ button and content under it
 - Ask floats 16 px above the tab bar on every tab and stays put while scrolling.
 - At the end of the scroll, keep at least 72 px of empty space above the tab bar, so the last card is never under Ask.

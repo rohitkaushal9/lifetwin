@@ -19,6 +19,7 @@
 | 5-6 Dec | Onboarding in teal, client feedback "do better" (refs Noom, Zoe, Lifesum, Superpower) | Done |
 | 7 Dec | Round 2 glass directions A/B/C; client picked A orange video Get started; orange build with colour variables | Done |
 | 7-8 Dec | Orange Home (26 screens), Plan and cook P1-P10, Joyful Bites J1-J5, Family M1-M4, view switcher, Home regrouped like B. Questions | Done |
+| 8 Dec | Polish from review: status-card plus icons centred (H1 no device); J1 mood tiles with home-cooked cut-out PNGs, spacing pass, fits one screen; family avatar row on J1/J2; H12 symptom icons; H8 calendar sheet made premium (screenshots 307-313) | Done |
 | 8 Dec | Audit vs brief: misses listed in design/next-screens-plan.md and design/home-tap-map.md | Open |
 
 ## Next (resume here)
