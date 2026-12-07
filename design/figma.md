@@ -746,7 +746,7 @@ All in the top row of "Orange / Home".
 
 ## 8 Dec: Home module complete
 All in the top row of "Orange / Home" (292:462).
-- H6 Health connect, three states (from the bell? no: from the drawer row and the Status card prompts):
+- H6 Health connect, three states (opened from the drawer row and the Status card prompts):
   - 373:424 nothing linked: family switcher top-right (labs and devices are per person), lab report card with the only filled button "Upload report", devices list, "No wearable? Log sleep, steps and mood in the daily check-in." card, privacy footer.
   - 374:423 connected: subtitle "Plans use your lab results and Apple Health.", lab "✓ Nov 12 · values confirmed" + soft "Add new report", Apple Health "Connected · synced 2 h ago" + grey "Disconnect", no No-wearable card.
   - 374:506 WHOOP error: soft red banner above the devices list "WHOOP didn't connect / Sign-in was cancelled or timed out." + "Try again" (from the current-app video's error banner, brief §10.9).
