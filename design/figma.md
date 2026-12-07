@@ -630,3 +630,9 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - A: three glass tiles (icon, label, bold value, unit) + a tip card. About 238 tall including the title.
   - B: a statement card, "THIS WEEK / On plan so far" in 24 Bold, with 3 mini rings + values and the tip. 206 tall.
   - C: a week-dots card, M–S columns with today highlighted, Food/Activity/Sleep rows (filled = met, ring = today in progress, faint = upcoming), and the tip. 274 tall.
+- 8 Dec: Option B (statement card) chosen for This week. It is now in H1 (322:412, the compact build, now named "H1 Home / Alex") and in 3 states rebuilt from it: no device linked (326:450, Activity/Sleep rings empty with "Connect"), no lab report (326:660), past day (326:871). Ring ends rounded with 4 px caps. The old H1, the old states and the options frame were deleted. Headline variants to write (DRAFT): "On plan so far" / "A little behind on sleep" / "Great week".
+- 8 Dec spacing pass (all 4 Home frames):
+  - Card padding is 16 everywhere. Up next: photo 16, text 78, dividers end 16 from the right, Add button 16 from the right. Joyful row: badge 16, text 64. Tonight: "Fits all 4" and the lab line at 16, the check-in spread edge to edge.
+  - The week strip is centred (27/27).
+  - Vertical rhythm: 24 between sections, 10 from a title to its card, 12 between cards.
+  - Frames are 1539 tall.
