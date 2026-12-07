@@ -23,3 +23,11 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - Shimmer: animate the skeleton gradient left to right, 1.2 s loop. Respect Reduce Motion (static blocks, no shimmer).
 - One progress line per screen, in the biggest block, saying what is happening ("Picking dinners the table will enjoy…"). Never a bare spinner.
 - Data that is not AI (check-in, family values, This week) loads normally and is never skeletoned.
+
+## Plan and cook (P1-P10)
+- Swap: tapping an option swaps at once and shows the Undo toast for 6 s. Undo puts the old meal back. Toast sits left of Ask, above the tab bar.
+- Your pick: one custom meal per person per day. Free text is checked against everyone's allergies before it is saved; the rest of that day is rebalanced (show "Replacing…").
+- Eaten: tick on the dinner card moves the meal to "Eaten today"; tapping an eaten row undoes it.
+- Cook mode keeps the screen awake, works with the step timer in the background (notification when it ends), and the ingredients button opens the full list as a sheet. "Next step" on the last step becomes "Done" and marks the dinner as cooked.
+- Children: portions show bowl sizes only, never calories.
+- Stock & Shop adds only items not in the pantry (need − have = buy).
