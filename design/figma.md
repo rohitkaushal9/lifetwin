@@ -517,3 +517,11 @@ Rohit asked for an icon variation of the original question screens. New section 
 - Fixed a black strip on the right edge of the cinematic videos and posters. The cause was the ffmpeg blend filter at 1080 px wide; it now blends at 1088 px and crops to 1080. Re-encoded all three and replaced the posters (230:263, 230:291, 230:319).
 - The Welcome 1 header logo (A 227:187, B 227:421, C 227:657) now uses the same tiled Smiling U as Welcome 2 and 3; it was a bare U.
 - Checked and OK: Opening, Welcome 1-3, cinematic and photo Get started, What matters most, and Your plan is ready in all three rows.
+
+## 2026-12-07 Round 2: card-stack welcome screens (from A1 77:458/512/562) in A, B, C
+- Inserted after Welcome 3 at x 1800. The later frames move right by 1290.
+  - A: 243:334, 243:398, 243:458
+  - B: 243:534, 243:599, 243:660
+  - C: 243:737, 243:801, 243:861
+- The Hero panel is now a glass sheet (white 28%, blur, 36 px bottom corners). The cards are glass, and the front card is more opaque for legibility. The tiled Smiling U logo, the row accent, buttons and gradient and glow follow each row. Copy is unchanged from A1.
+- Welcome 2 front card: removed the empty gap above the update box.
