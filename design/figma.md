@@ -593,3 +593,10 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
 - Mono eyebrows at 13 px (the welcome cards use 11 px; below the 13 px rule).
 - 296:412 "H1 Home / Alex (full page)" (1876 tall) beside the first-view frame: Up next with 3 items (snack, suggested + Add, tomorrow breakfast), "Your table today" family cards (one metric each; Maya shows meals, no calories), Quick actions (Scan, Joyful Bites, Devices with not-connected dot, Progress), Shopping list summary, This week's plan summary (5 of 7 days, next 3 dinners). Tab bar pinned at the bottom, Ask above it.
 - Suggestion renamed "Sautéed vegetables" (no wrap). DRAFT: family metrics, "14 items for this week", dinner names.
+
+## 7 Dec: H1 v2 (fixes after review), beside v1 for comparison
+- 298:664 "H1 v2 Home / Alex" and 298:412 "H1 v2 Home / Alex (full page)". v1 frames (292:463, 296:412) kept unchanged.
+- Order in section 292:462: v1 first view, v1 full page, v2 first view, v2 full page.
+- Fixes: check-in row in the Tonight card (Breakfast, Lunch, Snack ticked; Dinner dashed, not yet) = brief "day card ... and check-in"; Profile button next to the bell (brief header "profile"); bell shows a count "2" instead of a colour-only dot; Devices tile reads "Connect" with the dot; Up next starts after dinner (tomorrow breakfast, suggested, tomorrow snack); status "On plan so far", Food 2 of 2 days (full ring), Activity 6,200 of 8,000, Sleep 7 h 10 m of 8 h; "Open list" / "See plan" in #CC4E0E (4.5:1).
+- Layout tightened (photo 84, week strip 64, status card 126) so the Ask button no longer covers the status card.
+- Open for client: no numeric score (brief §6.2 says "score"); kept pillars only per §10.10.
