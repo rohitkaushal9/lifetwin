@@ -763,3 +763,8 @@ All in the top row of "Orange / Home" (292:462).
   - 379:412 H9 Dinner check-in: Ate it / Ate part of it / Ate something else / Skipped, "Who ate?" avatars, Save.
   - 379:699 H6b Disconnect Apple Health: keep vs delete synced data (the H6 footer promise), red Disconnect, Cancel.
   - 379:806 H10 Whose view menu (from "Your view ▾"): names + roles (Maya "Child · no calorie numbers"), check on current, "Manage family".
+
+## Future day: meal photos + button (8 Dec)
+- Future day (378:423), Day plan card: each of the 4 meal rows now has a 52×52 photo (radius 14, hairline) on the left; text moved to x 80; row pitch 72; dividers start under the text.
+- Photos (new, used nowhere else): scrambled eggs on toast, red lentil soup with bread, hummus with carrot sticks, salmon on rice. 3x thumbs in design/photos/thumbs, credits in CREDITS.md.
+- "Back to today" is now a full-width soft button (318×48, radius 24, label centred), same as the other soft buttons. Card 412 tall; Status card, Joyful Bites and chrome reflowed; frame 1147 tall. Screenshot 259.

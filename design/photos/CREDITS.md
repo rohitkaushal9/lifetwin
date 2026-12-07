@@ -101,3 +101,7 @@ Free Freepik video licence (attribution needed unless premium). The clips are cu
 | 2 | Preparing a fresh salad with olive oil | 6458432 |
 | 3 | Woman Cooking Delicious Curry in Kitchen | 5867581 |
 | 4 | Father and Son Cooking Together: A Generational Recipe | 5867554 |
+| thumbs/scrambled-eggs-toast.png | Freepik "Toast with scrambled eggs on green plate" (16027691), preview 740 px, cropped 156 px (Future day breakfast) | Freepik free licence: attribution required |
+| thumbs/red-lentil-soup-bread.png | Freepik "Red lentil soup with lemon, tomato, bread, herbs, spice, spoon in a bowl" (8888534), preview 740 px, cropped 156 px (Future day lunch) | Freepik free licence: attribution required |
+| thumbs/hummus-carrot-sticks.png | Freepik "Top view vegetables and humus arrangement" (8810537), preview 740 px, cropped 156 px (Future day snack) | Freepik free licence: attribution required |
+| thumbs/salmon-on-rice.png | Freepik "Grilled salmon on rice with dill pepper side view" (7785705), preview 740 px, cropped 156 px (Future day dinner) | Freepik free licence: attribution required |
