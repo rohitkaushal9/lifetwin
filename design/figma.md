@@ -665,3 +665,4 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - The This week card was removed.
   - Under the greeting there is now a 40 px "Week line": check-circle icon, "On plan this week" (15 SemiBold), "Food 2/2 · 6.2k steps · 7.2 h sleep" (13 ink2) and a chevron. Tapping it opens Progress.
   - The tip moves to the Ask sheet as a suggested question. Missing-data prompts would take the line's place ("Connect a device for steps and sleep ›").
+- 8 Dec: Week-line copy (341:412): the week line is now a glass row card like the Joyful row (36 badge + check icon, title, pillars line, chevron), 64 tall. The header is back to greeting → "Your view ‹ December ›" → week strip. Priority order: Tonight → Up next → Your table today → On plan this week → Joyful Bites (optional, last). Frame is 1357 tall.
