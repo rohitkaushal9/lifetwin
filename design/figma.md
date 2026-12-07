@@ -642,3 +642,10 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - TB3 Floating glass with active highlight (328:845): inset 16, radius 38, a 40 soft-orange circle behind the active icon, Scan an inline 48 circle.
 - 8 Dec: TB1 floating glass tab bar chosen. It is now in H1, the 3 states and H1b Profile menu, with the bottom scroll fade, the home indicator outside the bar and Ask 16 above the bar. The TB1/TB2/TB3 variation frames were deleted and the section re-spaced.
 - 8 Dec: The Tonight card has one action again. The lab line was removed from all Home frames (card now 270, frames 1511); the lab reason moves to Meal detail ("why this meal", §6.9). The no-lab state (326:660) now has a full-width row in the This week card instead of the tip: badge with test tube, "Add a lab report" + "Plans use your goals and allergies until then" (DRAFT), and a chevron. Missing-data prompts (devices, lab) now all live in the This week card.
+- 8 Dec UX review fixes (all Home frames):
+  - This week labels are now weekly: "Food days", "Avg steps", "Avg sleep" (DRAFT).
+  - Family values show goals: 62 of 90 g, 8,100 of 10k, 3 of 4 eaten, 1.4 of 2.3 g.
+  - The past-day state says "Your table on Monday" with Monday's values: 88 of 90 g, 9,400 of 10k, 4 of 4 eaten, 1.9 of 2.3 g (sample data).
+  - The Shop "14" count was removed (keep only the Plan dot).
+  - Profile menu "Notifications" was renamed "Notification settings" (the bell is the feed).
+  - Tap areas and the Ask overlap are in design/handoff-notes-home.md.
