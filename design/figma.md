@@ -769,3 +769,9 @@ All in the top row of "Orange / Home" (292:462).
 - Photos (new, used nowhere else): scrambled eggs on toast, red lentil soup with bread, hummus with carrot sticks, salmon on rice. 3x thumbs in design/photos/thumbs, credits in CREDITS.md.
 - "Back to today" is now a full-width soft button (318×48, radius 24, label centred), same as the other soft buttons. Card 412 tall; Status card, Joyful Bites and chrome reflowed; frame 1147 tall. Screenshot 259.
 - Fix: "Back to today" blended into the card (soft peach on peach). Now a white outline button: white 85%, 1.5 px orange border, soft orange shadow, SemiBold orange label. Screenshot 260.
+
+## Plan and cook module (started 8 Dec)
+New section "Orange / Plan and cook" (383:423) below Home. All copy is DRAFT.
+- P1 Plan week (383:424), Plan tab active. Title "This week", "Dec 7 – 13 · planned for 4", the Home week strip (today Tue 8). "Today, Tuesday · 3 of 4 eaten". The next meal is the hero: same dinner and photo as Home Tonight (Beef and pepper stew), why-this-meal line with Ray's Nov 12 lab, portions for each person, and three actions: Swap, Replace, Eaten (brief §6.3). "Eaten today" card: breakfast, lunch and snack with photos and an orange tick. "Weekend meal prep" entry card. Shopping is not repeated (it's in the tab bar). Screenshot 261.
+- P2 Meal detail (384:434): full-bleed photo, glass Back, warm sheet panel. Why this meal + "Based on Ray's lab report, Nov 12" (brief §6.9 link made visible), Compared with your usual stew (salt, fiber, oil; no calories), Portions for each of you (Maya: no numbers beyond bowl size), Prep ahead / Pair with, Ingredients (serves 4), Method (5 steps), Family twist / Storage, fixed "Start cooking" button. Screenshot 262.
+- Next: P3 Swap sheet (3 alternatives + Undo toast), P4 Replace / Your pick, P5 Cook mode, P6 Weekend meal prep, loading "Writing the recipe…" / "Replacing…", no-plan empty state.
