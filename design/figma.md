@@ -602,3 +602,4 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
 - Open for client: no numeric score (brief §6.2 says "score"); kept pillars only per §10.10.
 - 300:412 "H1 v3 Home / Alex (full page)" at x 1800: no repeats (Rohit: "we dont repeat the things"). Quick actions removed: Scan and Progress are in the tab bar. Joyful Bites moved up as one row under Up next ("Craving something?" + brief mantra "Satisfy it, don't fight it."). Connect prompt not shown for Alex (devices connected; steps and sleep are on screen); it belongs on H2 first day / no device. First view is the same as v2 (changes are below the fold).
 - Brief §6.2 lists the 4 quick actions: deviation to confirm with the client.
+- Rohit chose v3. v1 and v2 frames deleted. Section 292:462 now holds 301:412 "H1 Home / Alex" (first view, made from v3) at x 80 and 300:412 "H1 Home / Alex (full page)" at x 510. Screenshots 176-179 still show v1/v2.
