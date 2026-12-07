@@ -37,4 +37,5 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - Search accepts any dish from any cuisine; unknown names are still sent ("Search as typed").
 - Children: no Nutrition section and no calorie numbers anywhere; portion words only.
 - Log it adds the treat to that person's day; the Undo toast shows for 6 s and the button becomes "Done" (back to Home). Before logging, "Log the twist instead" logs the twist; after, it reads "Swap for the twist".
-- A mood tap lists 3 picks for that person, each with a one-line reason it fits today.
+- A mood tap and a typed search open the same list (J2). Each row shows the cuisine and a one-line reason it fits today.
+- The twist must pass the person's allergies like any meal (Maya: tree nuts), in both the text and the photo.

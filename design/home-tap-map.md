@@ -23,7 +23,7 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | This week rings | Progress tab | Later: Progress |
 | "+" in an empty ring (no device) | H6 Health connect | Done |
 | "Add a lab report" (no lab) | H6 Health connect, lab first | Done |
-| Joyful Bites row | Joyful Bites | Done: J1 Pick a craving (then J1b mood, J2 search, J3 loading, J4 result, J5 logged) |
+| Joyful Bites row | Joyful Bites | Done: J1 Pick a craving (then J2 picks for a mood or search, J3 loading, J4 result, J5 logged) |
 | Urgent alert: Call 911 / Call clinician | Phone dialer | System |
 | Urgent alert: × | Hides the card for this reading | Done |
 | Tab bar, Scan, Ask ✦ | Their modules | Later |

@@ -802,13 +802,13 @@ New section "Orange / Plan and cook" (383:423) below Home. All copy is DRAFT.
 - H13 lock screen: app icons now use the Smiling U tile (clone of 239:295 from Welcome 1), 38 px, radius 9.
 
 ## Joyful Bites (J1-J5), in section "Orange / Home" (8 Dec)
-At the right end of the Home row (x 11260-13410), entry is the Home "Joyful Bites" row. Brief §6.6.
+At the right end of the Home row (x 11260-12980), entry is the Home "Joyful Bites" row. Brief §6.6.
 - J1 Pick a craving (404:423): "For Alex" person switch, tagline "Satisfy it, don't fight it.", search "Any dish, any cuisine", 6 moods as plain tiles, Popular dishes scroll (Pizza, Ice cream, Burger, Biryani, Tacos).
-- J1b Something sweet (406:442): a mood tap shows 3 picks, each with why it fits the day.
-- J2 Search any cuisine (404:572): "pho" typed, 3 matches, "Search as typed" for anything not listed.
+- J2 Picks, mood or search (404:572): one list screen for both a mood tap and typed search ("pho" shown). Each row: cuisine + why it fits today. "Search as typed" for anything not listed.
 - J3 Checking your day (403:1680): loading, same pattern as P9.
-- J4 Result, Alex (403:1709): how it fits your day, healthier twist (frozen yogurt with banana, "Log the twist instead"), nutrition per scoop (Calories 140, Protein 2 g, Sat. fat 4.5 g, Added sugar 14 g), where to get it (home / eating out), Log it.
+- J4 Result, Alex (403:1709): how it fits your day, healthier twist (frozen yogurt with banana and almonds, "Log the twist instead"), nutrition per scoop (Calories 140, Protein 2 g, Sat. fat 4.5 g, Added sugar 14 g), where to get it (home / eating out), Log it.
 - J5 Logged, Maya (403:1808): child, so no Nutrition section; "Logged for Maya · Undo" toast, outline "Done" button, twist link becomes "Swap for the twist".
 Photos: design/photos/jb-*.jpg and thumbs/jb-*.jpg (credits in CREDITS.md).
 
 Audit fixes (8 Dec): no "Lunch was light" (it is 9:41 AM), adult tip no longer says kids' cup, curly apostrophe, no repeated "Logged" on J5, J2 note removed (repeated the action), dish labels aligned, J1/J1b/J2 bottom glow softened, mood dead end fixed with J1b.
+Audit 2 (8 Dec): J1b merged into J2 (same layout, fewer screens). J3 skeletons now match the J4 card sizes. J5 twist is nut-free (frozen yogurt with berries) because Maya has a tree-nut allergy; the almond photo was a safety mistake. Alex's twist photo cropped to the bowl (kiwis removed). "Where to get it" now says where (grocery store, ice cream shop), one line each.
