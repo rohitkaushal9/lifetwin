@@ -502,3 +502,10 @@ Rohit asked for an icon variation of the original question screens. New section 
 - Photo layers 222:16, 222:31 and 222:48 now hold full-resolution free Freepik photos at 1170×2532: A family cooking vegetables, B healthy bowls at the table, C couple preparing healthy food. See CREDITS.md.
 - Added a "Top shade" gradient (220 px, row ink at 55% fading to 0) so the white logo and status bar stay readable on bright kitchens.
 - These are still stills. The background video loop remains open.
+
+## 2026-12-07 Round 2: cinematic video Get started, from the client's Superpower video
+- New frame in each row at x 1800, after Welcome 3. The later frames move right by 430.
+  - A 230:262, B 230:290, C 230:318
+- Layout follows the reference: full-screen video, Smiling U wordmark at the top centre, no headline, white "Get started" pill, glass "Sign in", legal links.
+- The poster layer holds a still from the video. The real loops are in design/video/{A,B,C}-get-started-cinematic.mp4: 1080×2338, 16 s, four clips with dips to black, and a row-tint overlay grade (A #E8641E, B #6E56CF, C #2E7D4F at 55%) plus a vignette.
+- DRAFT copy: "Privacy Policy / Terms of Service" (needs the real links) and "Get started".

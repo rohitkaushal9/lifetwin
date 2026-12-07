@@ -91,3 +91,13 @@ These replace the low-res video-thumbnail stand-ins on A1, B1 and C1 (Round 2). 
 | C | get-started-hd/C-couple-preparing-healthy-food-16688832.jpg | Medium shot couple preparing healthy food | 16688832 | Free (attribution) |
 
 The video stills 4717689, 4732279 and 4721889 are no longer on the screens.
+
+## Cinematic Get started video clips (2026-12-07)
+Free Freepik video licence (attribution needed unless premium). The clips are cut together, slowed to 0.8x, cropped to 1080×2338 and colour graded per row.
+
+| Order | Freepik title | ID |
+|---|---|---|
+| 1 | Family Cooking Healthy Salad in Kitchen | 6458434 |
+| 2 | Preparing a fresh salad with olive oil | 6458432 |
+| 3 | Woman Cooking Delicious Curry in Kitchen | 5867581 |
+| 4 | Father and Son Cooking Together: A Generational Recipe | 5867554 |
