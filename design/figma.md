@@ -713,3 +713,6 @@ F1 355:1365, F2 356:423, F3 356:593, E1 356:660. Same language as the approved p
 ## 8 Dec: old setup + invite frames replaced
 - Deleted old F1 270:2096, F2 270:2153, F3 284:412, E1 284:518.
 - Premium versions moved into their places: section 8 "Who's at your table" now holds F1 355:1365, F2 356:423, F3 356:593; section 9 "Invite" holds E1 356:660. Temp section 8b removed.
+
+## 8 Dec: sign-in field icons removed
+- Removed the mail and lock icons from the email/password fields in D2 Sign in, D2 typing, D3 Reset password and D3 email sent (both the earlier and the glass sets). Text, divider and caret moved left by 32 so the text starts 22 px in. Eye (show password) icon kept: it is an action.
