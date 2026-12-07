@@ -827,3 +827,5 @@ After J5 in the Home row (x 13410-14700). Brief §6.10. Entry: H10 "Manage famil
 
 ## Orange / Home regrouped (8 Dec)
 Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in one row (80 px apart, frames 40 apart, 80 padding, white). 1 Home (8), 2 Pick a day (3), 3 Whose view (3), 4 Dinner check-in (1), 5 Urgent alert (2), 6 Notifications (3), 7 Profile menu (2), 8 Health connect (4), 9 Joyful Bites (5), 10 Family (4). Frame x positions noted earlier in this file are now relative to these sub-sections.
+
+- 8 Dec: H1 no device linked, status card: the "+" in the Avg steps / Avg sleep rings was a text glyph sitting low in its line box. Replaced with 14 px vector plus icons (stroke 2.25, round caps) centred on the ring centre (239,42 and 307,42). Screenshot 307.
