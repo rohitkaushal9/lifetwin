@@ -525,3 +525,25 @@ Rohit asked for an icon variation of the original question screens. New section 
   - C: 243:737, 243:801, 243:861
 - The Hero panel is now a glass sheet (white 28%, blur, 36 px bottom corners). The cards are glass, and the front card is more opaque for legibility. The tiled Smiling U logo, the row accent, buttons and gradient and glow follow each row. Copy is unchanged from A1.
 - Welcome 2 front card: removed the empty gap above the update box.
+
+## 2026-12-07 Orange chosen: work moves to page 03
+- Client team: orange (A). New variable collection "LifeTwin glass theme" (VariableCollectionId:260:412).
+  - Modes: A Orange, B Lavender, C Lime.
+  - Variables: glass/accent, glass/button, glass/ink, glass/ink2, glass/accent soft.
+  - New screens bind to these, so a colour swap is a mode change.
+  - glass/button is #CC4E0E, chosen so white text reaches 4.5:1. The older A screens use #F26A21 buttons (3.1:1); move them to the variable when they are finalised.
+- Page 03, section 268:932 "Orange (final) / Onboarding: opening, welcome, get started, questions, plan": a copy of Round 2 row A. The original stays on page 02.
+- Page 03, section 260:418 "Orange (final) / Onboarding: remaining screens", with 3 options each. Pick one later.
+  - C1 Building your plan:
+    - v1: progress list
+    - v2: meals arrive around the logo, plus a progress bar
+    - v3: full photo with a glass progress card
+  - C3 Edit my answers:
+    - v1: single list
+    - v2: grouped (About you, Food, Allergies)
+    - v3: tiles; "Not answered" is a dashed tile with "Add"
+  - C4 Plan could not be made:
+    - v1: starter plan list
+    - v2: calm photo message
+    - v3: inline notice on a starter day with photos
+- DRAFT copy on C1, C3 and C4: progress lines, fallback wording, the starter meals and their reasons.
