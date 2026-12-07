@@ -800,3 +800,12 @@ New section "Orange / Plan and cook" (383:423) below Home. All copy is DRAFT.
 - Tap map updated: every Home tap now goes to a built screen, a system screen, or a later module (listed at the end of home-tap-map.md).
 - H12 Urgent: bottom bar 214 tall so "Measure again" sits clear of the home indicator; the trust line is now a small glass card (shield in a soft circle, text, "See sources ›"), 24 px above the bar. Frame 1162.
 - H13 lock screen: app icons now use the Smiling U tile (clone of 239:295 from Welcome 1), 38 px, radius 9.
+
+## Joyful Bites (J1-J5), in section "Orange / Home" (8 Dec)
+At the right end of the Home row (x 11260-12980), entry is the Home "Joyful Bites" row. Brief §6.6.
+- J1 Pick a craving (404:423): "For Alex" person switch, tagline "Satisfy it, don't fight it.", search "Any dish, any cuisine", 6 moods as plain tiles, Popular dishes scroll (Pizza, Ice cream, Burger, Biryani, Tacos).
+- J2 Search any cuisine (404:572): "pho" typed, 3 matches, "Search as typed" for anything not listed.
+- J3 Checking your day (403:1680): loading, same pattern as P9.
+- J4 Result, Alex (403:1709): how it fits your day, healthier twist (frozen yogurt with banana, "Log the twist instead"), nutrition per scoop (Calories 140, Protein 2 g, Sat. fat 4.5 g, Added sugar 14 g), where to get it (home / eating out), Log it.
+- J5 Logged, Maya (403:1808): child, so no Nutrition section; outline "Logged for tonight" button and "Logged for Maya · Undo" toast.
+Photos: design/photos/jb-*.jpg and thumbs/jb-*.jpg (credits in CREDITS.md).

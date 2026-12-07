@@ -23,7 +23,7 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | This week rings | Progress tab | Later: Progress |
 | "+" in an empty ring (no device) | H6 Health connect | Done |
 | "Add a lab report" (no lab) | H6 Health connect, lab first | Done |
-| Joyful Bites row | Joyful Bites | Later: Joyful Bites |
+| Joyful Bites row | Joyful Bites | Done: J1 Pick a craving (then J2 search, J3 loading, J4 result, J5 logged) |
 | Urgent alert: Call 911 / Call clinician | Phone dialer | System |
 | Urgent alert: × | Hides the card for this reading | Done |
 | Tab bar, Scan, Ask ✦ | Their modules | Later |
@@ -48,4 +48,4 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | Push notifications | H13 lock screen: no health values in the text | Done |
 
 ## Still pointing to later modules (not misses)
-Meal detail / cook (now built in Plan and cook), Member (Family), Progress (rings, brief), Joyful Bites, lab upload + confirm (Progress and health), drawer items Health profile / Edit details / Family & sharing / Privacy & data / Sources / Account (Family, profile, settings), Scan, Ask.
+Meal detail / cook (now built in Plan and cook), Member (Family), Progress (rings, brief), lab upload + confirm (Progress and health), drawer items Health profile / Edit details / Family & sharing / Privacy & data / Sources / Account (Family, profile, settings), Scan, Ask.

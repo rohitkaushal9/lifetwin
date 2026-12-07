@@ -31,3 +31,9 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - Cook mode keeps the screen awake, works with the step timer in the background (notification when it ends), and the ingredients button opens the full list as a sheet. "Next step" on the last step becomes "Done" and marks the dinner as cooked.
 - Children: portions show bowl sizes only, never calories.
 - Stock & Shop adds only items not in the pantry (need − have = buy).
+
+## Joyful Bites (J1-J5)
+- Opens for the person in view; "For [name]" switches person. The result is worked out for that person's day so far.
+- Search accepts any dish from any cuisine; unknown names are still sent ("Search as typed").
+- Children: no Nutrition section and no calorie numbers anywhere; portion words only.
+- Log it adds the treat to that person's day; the button turns into "Logged for tonight" and the Undo toast shows for 6 s. "Log the twist instead" logs the twist.

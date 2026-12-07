@@ -105,3 +105,13 @@ Free Freepik video licence (attribution needed unless premium). The clips are cu
 | thumbs/red-lentil-soup-bread.png | Freepik "Red lentil soup with lemon, tomato, bread, herbs, spice, spoon in a bowl" (8888534), preview 740 px, cropped 156 px (Future day lunch) | Freepik free licence: attribution required |
 | thumbs/hummus-carrot-sticks.png | Freepik "Top view vegetables and humus arrangement" (8810537), preview 740 px, cropped 156 px (Future day snack) | Freepik free licence: attribution required |
 | thumbs/salmon-on-rice.png | Freepik "Grilled salmon on rice with dill pepper side view" (7785705), preview 740 px, cropped 156 px (Future day dinner) | Freepik free licence: attribution required |
+
+## Joyful Bites (2026-12-08)
+| File | Source | Licence |
+|---|---|---|
+| jb-homemade-pizzas.jpg, thumbs/jb-pizza.jpg | Freepik "Small homemade pizzas fresh with basil" (11515214) | Freepik free licence: attribution required |
+| jb-ice-cream-bowl.jpg, thumbs/jb-ice-cream.jpg | Freepik "Milk ice cream in bowl on wood table" (1018523) | Freepik free licence: attribution required |
+| jb-homemade-burger.jpg, thumbs/jb-burger.jpg | Freepik "Homemade burger on plate next to a glass of juice" (12938583) | Freepik free licence: attribution required |
+| jb-chicken-biryani.jpg, thumbs/jb-biryani.jpg | Freepik "Traditional indian dish with rice and chicken" (5622227), preview 626 px | Freepik free licence: attribution required |
+| jb-tacos-plate.jpg, thumbs/jb-tacos.jpg | Freepik "Top view delicious tacos on plate" (11082498), preview 626 px | Freepik free licence: attribution required |
+| jb-yogurt-banana-almond.jpg | Freepik "Top view of yogurt with bananas and almond" (8738882), preview 626 px | Freepik free licence: attribution required |
