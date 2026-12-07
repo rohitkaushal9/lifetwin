@@ -565,3 +565,15 @@ Rohit asked for an icon variation of the original question screens. New section 
 - Later 7 Dec: the 7 unpicked variants were deleted. C1 (267:866) and C4 (267:1060) moved into B. Questions as subsection 276:412 "5b Building your plan", between 5 Any food allergies and 6 Your plan is ready. Subsections 6-8 shifted right by 1060. Section C (260:418) removed because it was empty.
 - Flow check 7 Dec: N5 "No allergies" changed to the brief's "No food allergies" (both N5 frames; two lines, centred). Open flow gaps: question order differs from brief §6.1 (goals is Q2 in the brief); N6 "Edit answers" has no target; no email confirm after Create account; F1 avoid list is not per person; F2 has no email invite or birthday; weekly spend, what to connect, invite and demo mode not designed yet.
 - 7 Dec: the 4 dev annotations on the orange screens were removed at Rohit's request; text kept in design/dev-notes-onboarding.md for handoff.
+
+## 7 Dec: pending onboarding screens built (orange, page 03)
+Brief §3, §5, §6.1. Kept to the fewest new screens.
+- 283:460 "D4 Check your email (sheet)" in 7 Create account (brief "Auth callback"). Sheet reused from the reset-password sheet.
+- F1 Who's at your table (270:2096): avoid label is now per person ("Anything Alex should avoid?"), new "Weekly food spend" row (Under $150 / $150 to $300 / Over $300), button now "Continue" (goes to F3).
+- F2 Add a person sheet (270:2211): "Add by hand / Invite by email" switch, Role label, "Anything Jordan should avoid?" with the 9 allergens, nothing pre-selected.
+- 284:412 "F3 Connect your health data" in 8 (brief "Health context"): lab report first (upload, confirm values, privacy line), then Apple Health, WHOOP, Health Records "Coming soon" (brief §6.9 device list). Button "Start using LifeTwin".
+- 284:518 "E1 You're invited" in new subsection 284:517 "9 Invite (join household)": share meals and goals on, share lab details off by default.
+- 284:596 "A3 See how it works / sample family" in A. Entry (brief §3 demo mode): "This is a sample family" banner, the Carter family (Alex, Jordan, Maya 9, Ray), "Explore the sample" and "Make it yours".
+- D3 reset-password sheets recoloured to the warm sheet colour #FFF8F3.
+- Subsections in B re-spaced left to right.
+- DRAFT copy (not from the brief): email sheet sentence, spend ranges, F3 title/subtitle/descriptions, invite title/subtitle/descriptions, demo subtitle and member lines.
