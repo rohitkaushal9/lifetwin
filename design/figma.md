@@ -636,3 +636,7 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - The week strip is centred (27/27).
   - Vertical rhythm: 24 between sections, 10 from a title to its card, 12 between cards.
   - Frames are 1539 tall.
+- 8 Dec: 3 tab bar variations on first-view copies of H1, each with a 170 px bottom scroll fade and the bar fill at 90% with a 24 blur:
+  - TB1 Floating glass (328:423): inset 16, radius 36, 72 tall, Scan raised -22.
+  - TB2 Flat minimal (328:633): full width, 90 tall, top hairline, a 3 px orange line above the active tab, Scan an inline 44 rounded square (r16).
+  - TB3 Floating glass with active highlight (328:845): inset 16, radius 38, a 40 soft-orange circle behind the active icon, Scan an inline 48 circle.
