@@ -640,3 +640,4 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - TB1 Floating glass (328:423): inset 16, radius 36, 72 tall, Scan raised -22.
   - TB2 Flat minimal (328:633): full width, 90 tall, top hairline, a 3 px orange line above the active tab, Scan an inline 44 rounded square (r16).
   - TB3 Floating glass with active highlight (328:845): inset 16, radius 38, a 40 soft-orange circle behind the active icon, Scan an inline 48 circle.
+- 8 Dec: TB1 floating glass tab bar chosen. It is now in H1, the 3 states and H1b Profile menu, with the bottom scroll fade, the home indicator outside the bar and Ask 16 above the bar. The TB1/TB2/TB3 variation frames were deleted and the section re-spaced.
