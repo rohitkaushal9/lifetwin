@@ -709,3 +709,7 @@ F1 355:1365, F2 356:423, F3 356:593, E1 356:660. Same language as the approved p
 - F3: lab report as the hero card with a soft Upload button (keeps one filled button on screen); devices in one glass list with outline Connect buttons.
 - E1: Alex in front of Maya and Ray (the table you join); sharing rows with icon tiles and toggles; note now points to Privacy & data (the drawer has no Settings row).
 - Old versions kept in sections 8 / 9 until the user approves, then delete.
+
+## 8 Dec: old setup + invite frames replaced
+- Deleted old F1 270:2096, F2 270:2153, F3 284:412, E1 284:518.
+- Premium versions moved into their places: section 8 "Who's at your table" now holds F1 355:1365, F2 356:423, F3 356:593; section 9 "Invite" holds E1 356:660. Temp section 8b removed.
