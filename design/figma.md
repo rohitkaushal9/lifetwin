@@ -487,3 +487,13 @@ Rohit asked for an icon variation of the original question screens. New section 
     3. Your plan is ready: N6 copy; daily targets as a glass hero card with big numbers; the four meals in one glass list with photos.
   - Glass recipe: white fill 16 to 55%, BACKGROUND_BLUR 20 to 28, 1 px white stroke at 38 to 90%, soft 5% drop shadow. Glows are blurred ellipses (layer blur 90).
   - Screenshot 158.
+
+## 2026-12-07 Round 2: opening + welcome screens added to A, B, C
+- Section 222:13 (page 02). Each row now starts with 4 new frames, and the earlier 3 frames move right by 1720.
+  - A: 227:162 Opening, 227:187 Welcome 1, 227:285 Welcome 2, 227:336 Welcome 3
+  - B: 227:395, 227:421, 227:520, 227:572
+  - C: 227:632, 227:657, 227:755, 227:806
+- Built from A0 v2 light (154:286) and the A1-J welcome screens (160:3, 130:342, 130:392). Old frames untouched.
+- Row gradient and glow copied in. The white cards are now glass (white 55%, blur 24, white stroke). Teal changed to the row accent. Primary buttons use the row button colour. The Opening tile is a glossy accent gradient with a glass halo.
+- Family avatar colours and the green check and red allergy colours are kept on purpose.
+- The Smiling U dot tint now follows the row. The middle page dot on Welcome 2 was hidden in the J source; it is visible in the new copies.
