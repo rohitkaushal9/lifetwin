@@ -768,3 +768,4 @@ All in the top row of "Orange / Home" (292:462).
 - Future day (378:423), Day plan card: each of the 4 meal rows now has a 52×52 photo (radius 14, hairline) on the left; text moved to x 80; row pitch 72; dividers start under the text.
 - Photos (new, used nowhere else): scrambled eggs on toast, red lentil soup with bread, hummus with carrot sticks, salmon on rice. 3x thumbs in design/photos/thumbs, credits in CREDITS.md.
 - "Back to today" is now a full-width soft button (318×48, radius 24, label centred), same as the other soft buttons. Card 412 tall; Status card, Joyful Bites and chrome reflowed; frame 1147 tall. Screenshot 259.
+- Fix: "Back to today" blended into the card (soft peach on peach). Now a white outline button: white 85%, 1.5 px orange border, soft orange shadow, SemiBold orange label. Screenshot 260.
