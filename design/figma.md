@@ -716,3 +716,9 @@ F1 355:1365, F2 356:423, F3 356:593, E1 356:660. Same language as the approved p
 
 ## 8 Dec: sign-in field icons removed
 - Removed the mail and lock icons from the email/password fields in D2 Sign in, D2 typing, D3 Reset password and D3 email sent (both the earlier and the glass sets). Text, divider and caret moved left by 32 so the text starts 22 px in. Eye (show password) icon kept: it is an action.
+
+## 8 Dec: D3 Reset, D3 email sent, D4 Check your email sheets improved
+Frames 270:1983, 270:2039, 283:460 (glass set). Same sheet language as F2: warm gradient top, 28 px corners, top shadow, grabber + close button (sheets had no visible close before).
+- D3 Reset: 24 Bold title, subtitle broken over two lines, "Email" label above the field, field in focused state (orange border + soft ring + caret), Send link.
+- D3 sent + D4: centred layout. Envelope hero (white disc in two soft-orange rings) with an orange check badge = "sent". 26 Bold title, email address in SemiBold ink. Open mail app, then two text links: "Didn't get it? Resend link" and NEW "Wrong email? Change it" (DRAFT; covers a mistyped address, checklist D6). Sheet height fits content.
+- Earlier non-glass D3 set (214:*) left as is.
