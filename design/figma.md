@@ -560,5 +560,5 @@ Rohit asked for an icon variation of the original question screens. New section 
 ## 7 Dec: C variants picked
 - Rohit picked C1 v2 (meals arrive around the logo) and C4 v2 (calm starter-plan message).
 - Section 260:418 is now "Orange / Onboarding / C. Building your plan, fallback" with only these two frames: 267:866 "C1 Building your plan" and 267:1060 "C4 Plan could not be made (starter plan)".
-- The other 7 (C1 v1/v3, C3 v1-v3, C4 v1/v3) moved to 275:412 "Orange / Onboarding / C. Not picked (kept for reference)" below it. Not deleted.
+- The other 7 (C1 v1/v3, C3 v1-v3, C4 v1/v3) were deleted at Rohit's request; screenshots 162-165 still show them.
 - C3 Edit my answers was not picked: the "Edit answers" link on N6 has no target screen yet.
