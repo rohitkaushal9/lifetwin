@@ -6,6 +6,7 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - The ‹ › week arrows next to "December": the visual is 20 px.
 - Week strip days: each day column is the tap area (full card height).
 - Up next "Add" (64 × 36): extend the tap area to 44 tall.
+- View switcher ("Alex’s view ⌄"): the whole row (avatar + name + chevron) is one 44 px tall tap target and opens H10 Whose view.
 
 ## Ask ✦ button and content under it
 - Ask floats 16 px above the tab bar on every tab and stays put while scrolling.

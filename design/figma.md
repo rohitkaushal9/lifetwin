@@ -822,5 +822,5 @@ After J5 in the Home row (x 13410-14700). Brief §6.10. Entry: H10 "Manage famil
 - M3 You / Alex (417:671): sharing toggles, "Share meals and goals" on, "Share lab details" off by default; your allergies, foods to avoid "Not answered". Jordan and Ray use this template; adults control their own sharing.
 - M4 Invite sent (417:809): Sam row "invited, not joined yet" with Resend, toast "Invite sent to Sam · Undo".
 
-## "Your view" variations (8 Dec, section 419:412, temporary)
-Only the "Your view" line changes; the rest of H1 is untouched. Current, A "Alex’s view" dark 15 px, B mini avatar + "Alex’s view", C "Viewing Alex" (Viewing in ink2, Alex in ink SemiBold), D "Alex’s view" orange link. All need a 44 px tap area. Delete the section once one is applied.
+## View switcher (8 Dec)
+"Your view" replaced on all 18 Home screens by option B: auto-layout row "View switcher" (x 20, y 150, 44 tall) = 22 px avatar of the person in view + "[Name]’s view" 15 px SemiBold ink + chevron, centred on one line, aligned with the month row. Maya’s view (H3) and Jordan’s view (H4) show their own avatar. Variations section deleted.
