@@ -682,3 +682,14 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - H3 "Home / Maya (child view)" (346:464) and H4 "Home / Jordan (switched view)" (346:677) added. Avatar order stays A·J·M·R; the selected person gets the 44 px size + orange ring. The view line turns orange SemiBold ("Maya's view ▾" / "Jordan's view ▾"). Up next shows "SUGGESTED FOR MAYA/JORDAN". This week values: Maya 2/2, 9.1k, 9.5 h; Jordan 2/2, 8.4k, 6.8 h. Tips (DRAFT): "A glass of milk with dinner helps Maya build strong bones." / "Lights out by 10:30 gets Jordan closer to 8 hours of sleep." Maya's view shows no calories anywhere.
   - Interactions for the handoff: tap another avatar to switch the whole Home; tap the active avatar to open Family; "<name>'s view ▾" opens the same switch.
 - 8 Dec: The view chevron and the ‹ › month arrows are optically aligned to the text x-height (centre at 58% of the text box) instead of the box centre. The chevron gap is now 2 px. Applied to all 6 Home frames.
+
+## 8 Dec: profile menu is now a right-side drawer (H1b, 350:423)
+- The profile button is top-right, so the menu slides in from the right: 320 px panel, full height, rounded left corners, scrim over Home, close button top-right in the same spot as the profile button.
+- Rebuilt on a fresh H1 background (old bottom-sheet frame 320:412 deleted).
+- Rows, grouped by hairlines (no group labels):
+  1. My health profile, Edit details
+  2. Family & sharing (new: add member, invites, per-person sharing), Health connect
+  3. Notifications, Privacy & data, Sources (new, brief §5/§7), Account (was "Settings")
+  4. Sign out (muted, no chevron)
+- "Settings" renamed "Account": the brief's Settings holds notifications, privacy, sources and delete account; three of those are already rows, so Account keeps only email, password and Delete account (no repeated items). Flag to client.
+- Video check: the current app's profile "G ▾" button never opens in the recording; Health Connect is a Home tile there, here it lives in the drawer + the Status card no-device / no-lab prompts.
