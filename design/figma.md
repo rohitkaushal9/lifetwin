@@ -837,3 +837,5 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 8 Dec: J1 fits one 844 screen (no vertical scroll): tiles 169x72 with 54 px photos, Popular photos 128x112 so the third is cut by the edge (sideways scroll hint), content ends 800, 31 px above the home indicator. "For Alex" on J1 and J2 is now an auto-layout row (22 px A avatar + name + chevron, gap 8, 44 tall) matching the Home view switcher. Screenshot 310.
 
 - 8 Dec: J1 and J2 header: "For Alex" dropdown replaced by a family avatar row (A selected 34 px with 2.5 px white ring + soft shadow; J M R 30 px; gap 8; right edge 370). Screenshot 311.
+
+- 8 Dec: H12 Urgent (Ray) symptom list: red dots replaced with 20 px Lucide icons in the same red (heart-pulse, wind, person-standing, hand, eye, message-square-warning). Icon at x 16, text and dividers moved to x 48. Screenshot 312.
