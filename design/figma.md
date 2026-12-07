@@ -798,3 +798,5 @@ New section "Orange / Plan and cook" (383:423) below Home. All copy is DRAFT.
 - Built H1 suggestion added (396:496): Add becomes "Added", toast "Added to Thursday lunch · Undo". Screenshot 273.
 - Built H13 lock-screen notifications (396:728): shows the §6.11 rule, no health values on the lock screen ("Ray has a new reading · Open LifeTwin to see it"). Screenshot 274.
 - Tap map updated: every Home tap now goes to a built screen, a system screen, or a later module (listed at the end of home-tap-map.md).
+- H12 Urgent: bottom bar 214 tall so "Measure again" sits clear of the home indicator; the trust line is now a small glass card (shield in a soft circle, text, "See sources ›"), 24 px above the bar. Frame 1162.
+- H13 lock screen: app icons now use the Smiling U tile (clone of 239:295 from Welcome 1), 38 px, radius 9.
