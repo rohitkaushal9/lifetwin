@@ -468,3 +468,22 @@ Rohit asked for an icon variation of the original question screens. New section 
     - N4 photo version: "No preference" and "Low carb" photos are different files but look alike (grilled meat and vegetables).
     - D1 Create account still uses the older white labelled fields, while D2 uses the grouped card.
   - Screenshot 157.
+- Round 2 after the client feedback of 6 Dec:
+  - What the client asked for:
+    - "do better"
+    - references: Noom, Zoe, Nourish, Lifesum, Superpower
+    - colour references: orange glass, pastel iridescent glass, Lifesum lime
+    - glassmorphism
+    - a Superpower-style video Get started screen
+    - logo deferred, keep the Smiling U
+  - New top-level section "Onboarding / Round 2 glass directions" (222:13) sits below the onboarding artboard. Old screens untouched.
+  - Three rows, one per direction:
+    - A Warm glass: peach gradient with orange glow, orange primary.
+    - B Pastel glass: lavender, pink, mint and peach glow; ink primary; lavender accent.
+    - C Fresh lime glass: lime gradient; dark green primary; lime Get started button.
+  - Each row has three screens:
+    1. Get started (video): full-bleed still standing in for a background video loop, soft-light colour grade + bottom shade, white Smiling U + LifeTwin, J1 headline "One plan for everyone at your table", frosted glass panel with "Get started" (DRAFT copy) and "Sign in".
+    2. What matters most: N3 copy and cut-outs in glass tiles (white fill, background blur, white hairline) with a progress ring around a glass back button; selected tiles tinted with a check badge.
+    3. Your plan is ready: N6 copy; daily targets as a glass hero card with big numbers; the four meals in one glass list with photos.
+  - Glass recipe: white fill 16 to 55%, BACKGROUND_BLUR 20 to 28, 1 px white stroke at 38 to 90%, soft 5% drop shadow. Glows are blurred ellipses (layer blur 90).
+  - Screenshot 158.

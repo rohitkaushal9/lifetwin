@@ -71,3 +71,12 @@ Goal cut-outs for N3 What matters most (design/photos/goals/, 192 x 156 PNG at 3
 | goal-sleep.png | "Closeup tea with chamomile flower isolated on white" (20672884), cut out by us as a circle so the whole saucer shows |
 | goal-protein.png | "Three Classic Deviled Eggs Appetizer on White Background" (422713087) |
 | goal-drinks.png | "Front view of water in a glass with lime and lemon on a white surface" (9635410) |
+
+## Video stills (Round 2 Get started screens)
+Thumbnail stills from Freepik/Magnific premium stock video, used only as placeholders for the background video loop. Each clip needs a premium licence (600 credits each) before use.
+
+| File | Clip | Used on |
+|---|---|---|
+| video-stills/A-family-preparing-meal-4717689.jpg | "Family Preparing a Meal Together" (4717689) | A1 Get started |
+| video-stills/B-couple-preparing-meal-4732279.jpg | "Couple preparing a meal together" (4732279) | B1 Get started |
+| video-stills/C-family-meal-kitchen-4721889.jpg | "Family Preparing a Meal Together in the Kitchen" (4721889) | C1 Get started |
