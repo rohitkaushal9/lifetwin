@@ -1,0 +1,42 @@
+# Home: every tappable item and where it goes
+Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the current-app recording.
+"Home" = this module. "Later: X" = the screen is designed in module X (see next-screens-plan.md).
+
+| On Home | Goes to | Status |
+|---|---|---|
+| Family avatars A J M R | Switches whose view: H3 Maya (child), H4 Jordan | Done |
+| "Your view ▾" | H10 Whose view menu: names + roles, "Manage family" | Done |
+| Bell (unread count) | H5 Notifications | Done |
+| Profile button | H1b drawer (and drawer "nothing linked") | Done |
+| ‹ › next to the month | Previous / next week in the strip | Done (past day state) |
+| Month name "December" | H8 Pick a day (calendar sheet), 120 days back | Done |
+| Past day in the strip | Past day state (Mon Dec 7) | Done |
+| Future day in the strip | Future day state (Wed Dec 9): plan list, no check-in | Done |
+| Tonight photo / meal name | Meal detail ("why this meal") | Later: Plan and cook |
+| Start cooking | Cook mode | Later: Plan and cook |
+| "Fits all 4" avatars | Not tappable (information) | n/a |
+| Check-in tick (Breakfast..Dinner) | Tap = toggle eaten. Tap an already-planned meal later in the day = H9 check-in sheet (ate it / part / something else / skipped, who ate) | Done |
+| Plan tonight (no dinner planned) | Replace / "Your pick" search | Later: Plan and cook |
+| Up next row | Meal detail | Later: Plan and cook |
+| Up next "Add" | Adds the suggestion to the plan; toast "Added to Wednesday lunch · Undo" | Dev note (no screen) |
+| Your table today: a person | Member (health twin) | Later: Family |
+| This week rings | Progress tab | Later: Progress |
+| "+" in an empty ring (no device) | H6 Health connect | Done |
+| "Add a lab report" (no lab) | H6 Health connect, lab first | Done |
+| Joyful Bites row | Joyful Bites | Later: Joyful Bites |
+| Urgent alert: Call 911 / Call clinician | Phone dialer | System |
+| Urgent alert: × | Hides the card for this reading | Done |
+| Tab bar, Scan, Ask ✦ | Their modules | Later |
+
+## Linked screens
+| Screen | Tappable | Goes to | Status |
+|---|---|---|---|
+| H1b drawer | Health profile, Edit details, Family & sharing, Privacy & data, Sources, Account | Later: Family, profile, settings | Later |
+| H1b drawer | Notifications | H7 Notification settings | Done |
+| H1b drawer | Health connect | H6 | Done |
+| H1b drawer | Sign out | System alert "Sign out of LifeTwin?" Cancel / Sign out | Dev note |
+| H5 Notifications | Weekly brief / Jordan joined / Tonight / Test due / Lab saved | Progress brief / Family / Meal detail / H6 / Lab values | Later |
+| H6 Health connect | Upload report / Add new report | Lab upload and confirm flow | Later: Progress and health |
+| H6 Health connect | Connect Apple Health / WHOOP | iOS Health permission / WHOOP web sign-in | System |
+| H6 Health connect | Disconnect | H6b Disconnect sheet (keep or delete synced data) | Done |
+| H6 Health connect | Try again (WHOOP error) | WHOOP sign-in again | System |

@@ -753,3 +753,13 @@ All in the top row of "Orange / Home" (292:462).
 - 375:412 H5 Notifications (bell): "Mark all as read"; New (2, orange dot, soft-orange icon tiles): weekly brief ready, Jordan joined; Earlier: tonight's dinner, Ray's lipid test due (test reminder), Ray's lab values saved. Copy DRAFT.
 - 375:496 H7 Notification settings (drawer > Notifications): Daily nudges, Weekly brief, Test reminders as toggles; Health alerts "Always on" (no toggle); lock-screen note "Lock-screen messages never show health values." (brief §6.11).
 - 375:558 drawer, nothing linked: Health connect row shows an orange dot + "Not linked" (brief §6.2 "dot if nothing is connected").
+
+## 8 Dec: Home tap audit, fixes and missing destinations
+- Audit (every Home frame): text ≥13 px OK, no black-paint bugs. Fixed: "Nov 12 · values confirmed" overflowed its card (fixed-width box); bell showed 2 on the first day (hidden: no notifications yet); urgent state bell now 3.
+- All toggles in the file resized to 40 × 24 (knob 20) on request, one size for the whole app.
+- New destinations so every Home tap leads somewhere designed (map: design/home-tap-map.md):
+  - 377:412 H8 Pick a day: calendar sheet, Dec 2026, today pill, planned dots (orange) and checked-in dots (grey), "You can look back 120 days."
+  - 378:423 future day (Wed Dec 9): pill on W, today's 8 in orange, day plan card with 4 meals (DRAFT meals) + "Back to today"; Up next and Your table today hidden (no data for a future day).
+  - 379:412 H9 Dinner check-in: Ate it / Ate part of it / Ate something else / Skipped, "Who ate?" avatars, Save.
+  - 379:699 H6b Disconnect Apple Health: keep vs delete synced data (the H6 footer promise), red Disconnect, Cancel.
+  - 379:806 H10 Whose view menu (from "Your view ▾"): names + roles (Maya "Child · no calorie numbers"), check on current, "Manage family".
