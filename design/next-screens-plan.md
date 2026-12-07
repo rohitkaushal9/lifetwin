@@ -22,7 +22,7 @@ Note: `onboarding-checklist.md` § G still says "no glass cards, no gradients". 
 | # | Screen | Must show | Brief |
 |---|---|---|---|
 | C1 | Building your plan (loading) | Real progress lines: "Checking allergies", "Picking dinners the table will enjoy" | §6.3, §10.8 |
-| C3 | Edit my answers | All 9 answers; "Not answered" where skipped; tap to change | §6.1, §7 |
+| C3 | Edit my answers | All 9 answers; "Not answered" where skipped; tap to change | Not in the brief: from the current-app recording; target of the N6 "Edit answers" link |
 | C4 | Plan could not be made | Rule-based starter plan, and it says so | §7 |
 | A3 | Demo mode ("See how it works") | Sample family with 8 weeks of data, "This is a sample family" banner, "Make it yours" | §3 |
 | D4-D6 | Check your email, confirmed or expired, sign-up errors | Resend, open mail app, consent not ticked, email in use | §5, §10.9 |
