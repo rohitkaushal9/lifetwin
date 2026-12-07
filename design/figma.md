@@ -654,3 +654,8 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - "Fits all 4" avatar stack restored with initials: 26 px circles, 13 SemiBold white letters A/J/M/R, 2 px white outline, 23 px step.
   - No-lab row icon changed from a test tube to file-plus (a report you add).
   - This week rings were congested: each column is now stacked and centred (36 ring, value 15 SemiBold, label 13). The card is 242 tall (238 in the no-lab state); frames are 1547.
+- 8 Dec:
+  - The tip row gets the same 36 badge + 20 icon as the lab row, with text at 64.
+  - This week rings: the stacked 36 px version was rejected ("not looks good"). Rings are now 60 px with a 6 px stroke, the value inside (16 SemiBold: 2/2, 6.2k, 7.2 h; DRAFT units) and the label below.
+  - No-device state: "–" inside the empty rings and the labels read "Connect steps" / "Connect sleep" in button orange.
+  - The card is 248 tall.
