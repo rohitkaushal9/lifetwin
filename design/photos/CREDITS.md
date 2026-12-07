@@ -114,3 +114,9 @@ Free Freepik video licence (attribution needed unless premium). The clips are cu
 | ai-ice-cream-vanilla-bowl.png, jb-ice-cream-hero.jpg, thumbs/jb-ice-cream.jpg | AI-generated with Magnific (8 Dec 2026), not stock. Replaced the Freepik bowl photo, which looked plain, as a more premium hero (J1 thumb, J3-J5 hero). Swap for a licensed stock photo if the client wants real photos only | Magnific generation, user's account |
 
 | ai-pizza-board.png, ai-burger-plate.png, ai-chicken-biryani-bowl.png, ai-chicken-tacos-plate.png (thumbs/jb-pizza, jb-burger, jb-biryani, jb-tacos) | AI-generated with Magnific (8 Dec 2026), same oak, peach linen and window light set-up as the ice cream hero, for one premium J1 Popular row | Magnific generation, user's account |
+
+## Joyful Bites mood tiles (J1), added 8 Dec
+AI-generated (Magnific), home-cooked style, cut out to transparent PNG (288 px):
+- jb-mood-sweet.png (cinnamon roll), jb-mood-salty.png (popcorn), jb-mood-crunchy.png (roasted chickpeas): background removed by Magnific.
+- jb-mood-creamy.png (hummus), jb-mood-warm.png (tomato soup), jb-mood-chocolate.png (brownies): cut out locally from a white background; the shadow is kept as a soft transparent shadow.
+Originals in mood-src/.
