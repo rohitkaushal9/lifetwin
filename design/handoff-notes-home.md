@@ -36,4 +36,5 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - Opens for the person in view; "For [name]" switches person. The result is worked out for that person's day so far.
 - Search accepts any dish from any cuisine; unknown names are still sent ("Search as typed").
 - Children: no Nutrition section and no calorie numbers anywhere; portion words only.
-- Log it adds the treat to that person's day; the button turns into "Logged for tonight" and the Undo toast shows for 6 s. "Log the twist instead" logs the twist.
+- Log it adds the treat to that person's day; the Undo toast shows for 6 s and the button becomes "Done" (back to Home). Before logging, "Log the twist instead" logs the twist; after, it reads "Swap for the twist".
+- A mood tap lists 3 picks for that person, each with a one-line reason it fits today.
