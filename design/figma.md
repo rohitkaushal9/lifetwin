@@ -728,3 +728,8 @@ Frames 270:1983, 270:2039, 283:460 (glass set). Same sheet language as F2: warm 
 - 363:412 "H1 Home / Alex (premium proposal)": Tonight as a full-bleed photo hero (frosted time label, 28 Bold white title, detail line DRAFT "Ready in 45 min · uses peppers from your fridge", avatars + white Start cooking button floating on the photo, check-in band under it); Up next as a swipeable row of photo cards with the third peeking; family avatars wrapped in progress rings (Alex protein 69%, Jordan steps 81%, Maya meals 75%, Ray sodium 61% of limit).
 - Both placed in the top row of section "Orange / Home" (user: all screens in one row).
 - Waiting for approval before applying the proposal to the other Home states.
+
+## 8 Dec: premium proposal declined, ring avatars kept
+- User: keep the previous Home design, but likes the ringed avatars. Deleted 363:412 (proposal).
+- "Your table today" avatars now have 52 px progress rings (3.5 px, accent, round caps, soft track) on all Home frames: H1, no device, no lab, past day (Monday values: 98 / 94 / 100 / 83%), Maya view, Jordan view, urgent alert, drawer background. Fill = value ÷ goal from each frame's own text.
+- Urgent alert body: manual line breaks to avoid the "911 now." orphan.
