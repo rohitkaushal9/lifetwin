@@ -60,7 +60,7 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | M1 | Alex row | M3 You (sharing) | Done |
 | M1 | Jordan / Ray row | Same template as M3, read-only sharing (their own choice) | Template |
 | M1 | Maya row | M2 Maya | Done |
-| M1 | Add a person | Onboarding sheet F2 (356:423) | Done |
+| M1 | Add a person | Onboarding sheet F2 (446:479) | Done |
 | M2, M3 | Edit allergies / Foods to avoid | Allergy edit sheet | MISSING |
 | M2 | Remove Maya from family | Confirm sheet | MISSING |
 | M3 | Clinician PDF export, access log (brief §6.9) | Not on the screen yet | MISSING |

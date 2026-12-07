@@ -702,7 +702,7 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
 - No group labels; spacing does the grouping. Sign out anchored at the bottom, muted.
 
 ## 8 Dec: setup + invite redesigned premium (section 8b, 355:1364)
-F1 355:1365, F2 356:423, F3 356:593, E1 356:660. Same language as the approved profile drawer. Background = the original orange gradient + Glow frame (matched to the other screens on request).
+F1 355:1365, F2 446:479, F3 356:593, E1 356:660. Same language as the approved profile drawer. Background = the original orange gradient + Glow frame (matched to the other screens on request).
 - Shared: 2-step progress bar at top (F1 → F3), 30 Bold titles, glass cards, selected tiles = white + orange border + corner check badge (state not by colour alone), one filled button per screen.
 - F1: people as a "table" row (Alex avatar + dashed Add circle, hint "Partner, kids, anyone you cook for" DRAFT); allergy note "Allergies come first in every plan." DRAFT; white thumb on the spend segmented control.
 - F2: avatar preview that takes the typed initial; NEW Relationship + Birthday fields (checklist F2 required them); role as 3 icon cards; "+ Other" moved to the heading row; button "Add Jordan".
@@ -712,7 +712,7 @@ F1 355:1365, F2 356:423, F3 356:593, E1 356:660. Same language as the approved p
 
 ## 8 Dec: old setup + invite frames replaced
 - Deleted old F1 270:2096, F2 270:2153, F3 284:412, E1 284:518.
-- Premium versions moved into their places: section 8 "Who's at your table" now holds F1 355:1365, F2 356:423, F3 356:593; section 9 "Invite" holds E1 356:660. Temp section 8b removed.
+- Premium versions moved into their places: section 8 "Who's at your table" now holds F1 355:1365, F2 446:479, F3 356:593; section 9 "Invite" holds E1 356:660. Temp section 8b removed.
 
 ## 8 Dec: sign-in field icons removed
 - Removed the mail and lock icons from the email/password fields in D2 Sign in, D2 typing, D3 Reset password and D3 email sent (both the earlier and the glass sets). Text, divider and caret moved left by 32 so the text starts 22 px in. Eye (show password) icon kept: it is an action.
@@ -817,7 +817,7 @@ J1 Popular row (pizza, burger, biryani, tacos) restyled 8 Dec to match the ice c
 
 ## Family / Manage family (M1-M4), in section "Orange / Home" (8 Dec)
 After J5 in the Home row (x 13410-14700). Brief §6.10. Entry: H10 "Manage family" and drawer "Family & sharing". Built on the H7 settings template (back, title, glass cards, 40x24 toggles). Prefix M because onboarding already uses F1-F10.
-- M1 Family (417:412): 4 members with role and status (Alex admin, Jordan joined today, Maya child no calorie numbers, Ray joined Nov 2), "Add a person" opens the onboarding sheet F2 (356:423, add by hand or invite by email; not duplicated), privacy line.
+- M1 Family (417:412): 4 members with role and status (Alex admin, Jordan joined today, Maya child no calorie numbers, Ray joined Nov 2), "Add a person" opens the onboarding sheet F2 (446:479, add by hand or invite by email; not duplicated), privacy line.
 - M2 Maya (417:539): allergies (tree nuts, checked in every plan, scan and treat), foods to avoid, child rules (no calorie numbers, bowl portions), Remove from family.
 - M3 You / Alex (417:671): sharing toggles, "Share meals and goals" on, "Share lab details" off by default; your allergies, foods to avoid "Not answered". Jordan and Ray use this template; adults control their own sharing.
 - M4 Invite sent (417:809): Sam row "invited, not joined yet" with Resend, toast "Invite sent to Sam · Undo".
@@ -848,3 +848,5 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 8 Dec: section "Orange / Onboarding / B. Questions (proposed changes)" (437:412) is a full copy of B. Questions placed to its right (x 13350) for side-by-side review. Only the copy has: N2 activity card removed, slider moved up, description under it (all three N2 frames); F1 Alex allergy grid replaced by a "Shellfish · Edit" summary card, frame 1104 -> 942; F2 allergy tiles 40 tall + full-width "No food allergies", Add Jordan at 702; N4 photos new Low carb (zucchini noodles) and Halal (lamb kofta); N4 icons Halal = moon-star, Kosher = circled K; N3 icons Gut health = sprout; Done on N1b, birthday picker and height picker all at y 754. Screenshots 319-324. When approved: delete the original section and rename the copy.
 
 - 8 Dec: the proposed copy (now 412:2625, moved by Rohit above the original) has blue dashed "Change highlight" boxes with numbered "Change note" labels (1-7) on every changed area. Delete all nodes named "Change highlight" / "Change note" before handoff. Screenshots 325-326.
+
+- 8 Dec: Rohit approved changes 2-7 and kept N2 as it was (activity card + slider). Applied to the original "Orange / Onboarding / B. Questions" (270:1065) by swapping in the copy frames; the copy section and all highlights are deleted. New frame ids: F1 446:412, F2 446:479, N4 photos 446:643, N4 icons 446:703, N3 icons 446:807, N1b 446:889, birthday picker 446:968. Height picker (original id kept) Done moved to y 754. Subsection 8 is now 1182 tall (F1 942), section 1342. Screenshots 327-328.
