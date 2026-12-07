@@ -547,3 +547,12 @@ Rohit asked for an icon variation of the original question screens. New section 
     - v2: calm photo message
     - v3: inline notice on a starter day with photos
 - DRAFT copy on C1, C3 and C4: progress lines, fallback wording, the starter meals and their reasons.
+
+## 7 Dec: orange onboarding on page 03, same structure as the teal set
+- Orange is chosen, so page 03 (2:5) now has the orange onboarding laid out like the teal one. The teal sections are untouched.
+- 269:1065 Orange / Onboarding / A0. Opening
+- 269:1066 Orange / Onboarding / A. Entry: Welcome 1-3 (headline), Welcome 1-3 (cards), Get started cinematic video (chosen), Get started photo
+- 270:1065 Orange / Onboarding / B. Questions: a clone of teal 176:2, recoloured to orange glass. Subsections 1 About you, 2 Your body, 3 What matters most, 4 Any way you like to eat, 5 Any food allergies, 6 Your plan is ready, 7 Create account, 7b Sign in, 8 Who's at your table. N3 and N6 were swapped for the Round 2 designs (268:952, 268:1001).
+- 260:418 Orange / Onboarding / C. Building your plan, answers, fallback (C1/C3/C4 v1-v3) now sits under B at x -80.
+- Recolour rules: teal accent → glass/accent, buttons → glass/button #CC4E0E, ink and ink2 → glass ink, sheets #FFF8F3, focus strokes and keypad Done → accent. System keyboards, Google colours, scrims and person colours are kept.
+- Open: Round 2 N3/N6 still use #F26A21 buttons; move them to glass/button.
