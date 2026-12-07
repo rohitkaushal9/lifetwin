@@ -562,3 +562,4 @@ Rohit asked for an icon variation of the original question screens. New section 
 - Section 260:418 is now "Orange / Onboarding / C. Building your plan, fallback" with only these two frames: 267:866 "C1 Building your plan" and 267:1060 "C4 Plan could not be made (starter plan)".
 - The other 7 (C1 v1/v3, C3 v1-v3, C4 v1/v3) were deleted at Rohit's request; screenshots 162-165 still show them.
 - C3 Edit my answers was not picked: the "Edit answers" link on N6 has no target screen yet.
+- Later 7 Dec: the 7 unpicked variants were deleted. C1 (267:866) and C4 (267:1060) moved into B. Questions as subsection 276:412 "5b Building your plan", between 5 Any food allergies and 6 Your plan is ready. Subsections 6-8 shifted right by 1060. Section C (260:418) removed because it was empty.
