@@ -649,3 +649,4 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - The Shop "14" count was removed (keep only the Plan dot).
   - Profile menu "Notifications" was renamed "Notification settings" (the bell is the feed).
   - Tap areas and the Ask overlap are in design/handoff-notes-home.md.
+- 8 Dec: The "Fits all 4" avatar stack (4 colour circles with no letters, repeating the family switcher) was replaced by an 18 px check-circle icon + "Fits all 4" in all Home frames.
