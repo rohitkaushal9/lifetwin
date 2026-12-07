@@ -666,3 +666,14 @@ Brief §3, §5, §6.1. Kept to the fewest new screens.
   - Under the greeting there is now a 40 px "Week line": check-circle icon, "On plan this week" (15 SemiBold), "Food 2/2 · 6.2k steps · 7.2 h sleep" (13 ink2) and a chevron. Tapping it opens Progress.
   - The tip moves to the Ask sheet as a suggested question. Missing-data prompts would take the line's place ("Connect a device for steps and sleep ›").
 - 8 Dec: Week-line copy (341:412): the week line is now a glass row card like the Joyful row (36 badge + check icon, title, pillars line, chevron), 64 tall. The header is back to greeting → "Your view ‹ December ›" → week strip. Priority order: Tonight → Up next → Your table today → On plan this week → Joyful Bites (optional, last). Frame is 1357 tall.
+- 8 Dec: The This week card stays on the dashboard (the week-line copy 341:412 was deleted).
+  - Compact layout: "THIS WEEK / On plan / so far" (22 Bold, 2 lines) on the left, three 52 px rings (5 px stroke, value inside) on the right. The ring group's right edge sits on the 334 content line, and the headline baseline aligns with the label baseline.
+  - The card is 174 tall (172 in the no-lab state).
+  - No-device state: "+" in the empty rings, orange labels.
+  - Priority order: Tonight → Up next → Your table today → This week → Joyful Bites. Frames are ~1467 tall.
+- 8 Dec icons/colours pass:
+  - Every badge icon (tip, lab, Joyful) uses glass/button #CC4E0E; Joyful was #F26A21.
+  - Tab bar active = button, inactive = ink2, all bound to variables.
+  - Check-in ticks are stroke 2.
+  - Chevrons are ink2; the week arrows are ink.
+  - Bound paints are re-set with explicit base colours (paints created with a black base rendered black in some frames).
