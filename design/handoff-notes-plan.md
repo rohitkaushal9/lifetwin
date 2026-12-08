@@ -21,5 +21,9 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Plan and cook
 - The button adds only the missing items to the shopping list ("14 items you don't have yet"). One name for the feature: Shop tab, Shopping list screen.
 
 ## Cook mode
-- One screen per method step (5 for the stew). Step 1 has no Back. The last step says "Finish cooking" and opens the done screen (P15).
-- Show "For this step" only when the step adds ingredients; show the timer only when the step has a time.
+- One screen per method step. Keep recipes to 3 or 4 steps; merge small actions into one step (the stew is 3). Step 1 has no Back. The last step says "Finish cooking" and opens the done screen (P15).
+- Show "For this step" only when the step adds ingredients. Show the timer only when the step has a time.
+- An "Next: ..." line under the content previews the next step, so the cook never has to guess.
+- A timer keeps running after the cook moves on. The ring shows the time left, and the main button becomes Pause.
+- The list icon (top right) opens the "All steps" sheet: done steps have a tick, the current step is highlighted with its time left, and tapping any step jumps to it.
+- Tapping the step text also goes to the next step (wet hands). Voice "next" is a later option, not in v1.
