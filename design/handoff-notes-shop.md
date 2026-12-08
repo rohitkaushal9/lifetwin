@@ -23,7 +23,7 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Shop", five g
 - The list must work offline in the store and sync later.
 
 ## Send (S7)
-- Tap anywhere on a row to mark it in the cart; tap again to undo. Long-press (or tap the price) opens S3 Item. No check circles: the photo carries the state (dimmed + orange tick).
+- Marking an item: the round check button at the right of each row (thumb side). Soft peach with a faint tick = still to get; orange with a white tick = in the cart (row dims, name struck through). Tapping the row also toggles it; tapping the name or photo opens S3 Item. Tap again to undo.
 - S1 has one action, "Send your list" in the summary card; it opens S7 (no separate Share icon in the header).
 - "Order on Instacart" hands over the list (Instacart opens with the cart filled). If Instacart is down or not in the user's area, hide that row and keep "Share the list".
 - Prices are estimates; say so.
