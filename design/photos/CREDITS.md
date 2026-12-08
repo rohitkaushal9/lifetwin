@@ -124,3 +124,4 @@ Originals in mood-src/.
 ## N4 eating style, proposed copy (8 Dec)
 AI-generated (Magnific), cut out locally from a white background:
 - eat-low-carb-v2.png (zucchini noodles with cherry tomatoes), eat-halal-v2.png (lamb kofta skewers). Originals in mood-src/.
+| plan-chicken-soup.jpg | P13 Your pick (chicken soup) | AI-generated (Magnific), 8 Dec 2026 |

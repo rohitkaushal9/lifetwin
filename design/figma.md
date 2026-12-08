@@ -889,3 +889,4 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - Left out on purpose: separate Suggestions screen (Home "Suggested for you" + Swap cover it), "My meals" history (belongs to Progress / Log meal), Shopping list (Shop module).
 - Screenshots 347-353.
 - 8 Dec fix: content panels over hero photos (P2 384:440, P9 392:558, J3 403:1686, J4 403:1715, J5 403:1814) lost their fill in the rollout; restored solid cream so the rounded top overlaps the photo again. Screenshots 354, 355.
+- 8 Dec fix: P13 dinner photo replaced (was a chickpea cut-out on white, reused from P5) with a full-bleed home-cooked chicken soup photo, design/photos/plan-chicken-soup.jpg. Screenshot 356.
