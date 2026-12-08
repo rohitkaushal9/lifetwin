@@ -863,3 +863,4 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
   - White surfaces: 1 px hairline (ink 6%, inside) + layered shadow (0/1/2 at 4%, 0/10/28 spread -6 at 6%).
   - Orange actions (Sign in, Create account, Start cooking, Scan, selected day): top-light gradient #E66B24 → #C24509, 1 px white inner highlight, soft orange shadow.
   - Screenshots 330, 331, 332 (flat vs premium).
+- 8 Dec: user likes "D2 Sign in (premium)" 454:435. Rule: gradient glow NOT on all screens, only on screens agreed one by one; the rest are flat cream with premium cards/buttons.
