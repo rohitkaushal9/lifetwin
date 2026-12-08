@@ -64,7 +64,7 @@ $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. st
 
 ### Direction C2 system (recommended)
 - Colour = people: Alex #1F7A45 (also brand), Jordan #2B4FB8, Maya #8E3A8C, Ray #B8731A. Neutral chrome: bg #F4F4F0, surface #FFFFFF, table #E6E3DA, ink #121412, ink2 #5C605A, line #DCDCD4. Primary buttons ink black.
-- Type: Familjen Grotesk for everything in the app, including dates, quantities and lab values. No serif. No monospace and no uppercase letter-spaced labels (removed 9 Dec 2026: read as AI-made). Small labels are sentence case, Regular 12-13, muted colour, " · " between parts.
+- Type: Familjen Grotesk for everything in the app, including dates, quantities and lab values. No serif. No monospace and no uppercase letter-spaced labels (removed 9 Dec 2026: read as AI-made). Small labels are sentence case, Regular 12-13, muted colour, written as plain English ("Lunch at 12:30 PM", "1 lb for stew", "5 items, $12.47"). No "·" separators.
 - The table seen from above: tonight's dish as an overhead photo on a round table, family seated around it with colour + status badge.
 - Status by shape: filled + check = fits, half-filled = adjusted, slash = not for them.
 - Plates as the progress language (week of plates, today's plate; no score until real data).
