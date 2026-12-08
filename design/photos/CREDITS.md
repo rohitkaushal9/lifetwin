@@ -131,3 +131,4 @@ AI-generated (Magnific), cut out locally from a white background:
 | shop/*.jpg (33 product tiles) | Shop rows, Add item, Shopping done, Pantry, empty list | AI-generated (Magnific), two 4x4 grids + bananas, cut and colour-matched, 9 Dec 2026 |
 
 - shop-white/*.jpg: white-background copies of shop/ tiles (same AI source, background lifted to white). Replace with licensed photos before release.
+- pho-beef.jpg, pho-chicken.jpg, pho-veg.jpg: AI-generated (Magnific, free model), 9 Dec 2026. Replace with licensed photos before release.
