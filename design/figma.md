@@ -865,3 +865,12 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
   - Screenshots 330, 331, 332 (flat vs premium).
 - 8 Dec: user likes "D2 Sign in (premium)" 454:435. Rule: gradient glow NOT on all screens, only on screens agreed one by one; the rest are flat cream with premium cards/buttons.
 - 8 Dec: user also likes "H1 Home / Alex (premium)" 454:508. Both D2 and H1 keep the glow.
+
+## 8 Dec: Rollout of the flat + premium look (approved)
+- Scope: every Orange screen after the entry flow: B. Questions 270:1065 (N, C, D, F, E), Home 292:462 (H, J, M), Plan and cook 383:423 (P). Entry sections (269:1065, 269:1066) unchanged. H13 lock screen skipped (system UI).
+- Layouts untouched. Old Glow layers removed; background blur removed; translucent glass cards made solid white.
+- All screens: white cards with 1 px hairline (ink 6%) + layered soft shadow; orange actions get top-light gradient + inner highlight + warm shadow; tab bar white with hairline.
+- Sheets and drawers: plain solid white, soft upward shadow, no gradient. Lab report card made white.
+- Glow (two radial glows fading to cream) only on agreed screens: D1, D2 (+typing), D3/D4 sheets, N6 Plan ready, all H1/H2/H3/H4/H11 Home states, H8/H9/H10 sheets and H1b drawers over Home, J1 Pick a craving, J5 Logged. Everything else flat cream.
+- Loading skeletons keep their peach shimmer.
+- QA screenshots 333-343.
