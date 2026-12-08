@@ -93,3 +93,11 @@ Working order agreed 4 Dec: (1) brand from the new Smiling ü logo, (2) client s
 - 4 Dec (latest): CORRECTION, client colour is OCEAN TEAL (Rohit picked cobalt by mistake). Brand #0F766E, tint #99E6DA, soft #E3F2EF (same brand/primary variables). Person colours: Alex Rose #BE185D (aqua was too close to teal), Jordan back to Cobalt #2B4FB8, Maya Plum, Ray Saffron. Status green #1F7A45 kept for Fits / In range.
 - Icons: outline, stroke 1.5 at 24 px (scale with size, min 1.25). Never the 2 px default.
 - Any list where the user picks or recognises food shows a photo (meal or ingredient). Text-only only when no photo can exist (a meal the user typed).
+
+## UX writing rules (9 Dec)
+- Say the specific thing: name the person, the food, the number ("covers Maya's calcium for today"), never a slogan ("made personal", "don't fight it").
+- No health filler or soft claims ("helps your meal settle", "strong bones"); only what the plan actually does.
+- Plain words over feature jargon: Meal reminders, Weekly summary, Health data. No "nudges", "brief", "twist", "Good to know".
+- Buttons say the result: "See my plan", "Set up my family", "Log this instead". Not "Make it yours", "Explore".
+- Loading lines say what is being checked, with the item and the people.
+- No "·" separators, no uppercase or monospace labels, sentence case everywhere.
