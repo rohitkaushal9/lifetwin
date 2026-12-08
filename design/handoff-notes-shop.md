@@ -61,3 +61,4 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Shop", five g
 ## Product photos and provenance (10 Dec)
 - Product photos are transparent cut-outs on the white row, no grey box. Source PNGs: design/photos/shop-cutout/. Typed items still get no photo.
 - A row says who added an item when it didn't come from the plan: "6 for snacks, added by Jordan". Plan items keep their meal reason ("for stew").
+- List rows are 76 high with a 56 px cut-out, no box behind it. The photo is the product, so it gets the space; the name and note stay one line each and must clear the price column (shorten the note, never wrap).

@@ -947,3 +947,5 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 10 Dec: Shop header trimmed to title + subtitle + allergy line (user: header text "not look good"); budget/savings moved into the pinned bar subline. Screens 55px shorter. QA 450, 452.
 
 - 10 Dec: Shop premium pass. All 204 product photos in the Shop section (lists, sheets, pantry, found list) swapped from grey-boxed photos to transparent cut-outs (design/photos/shop-cutout/*.png, made from shop/*.jpg with an edge flood fill; butter and cooked rice clipped to a soft ellipse). No grey base fill. Provenance added: Bananas row "6 for snacks, added by Jordan" (brief §6.4: items come from plan, scans or a family member). QA 454-456.
+
+- 10 Dec: S1 premium pass. List rows 64 -> 76 high, cut-outs 44 -> 56 with no box, text column moved to x 112, prices centred, section titles 20. Applied to S1, S1b, S5 (screens +156, now 1897) and behind the sheets on S3, S4, S4b, S7, S7b, S5b (fixed 844). Bananas cut-out cleaned; "2 cans, no salt, for stew and soup" -> "2 no-salt cans, stew and soup" so it clears the price. QA 457-459.
