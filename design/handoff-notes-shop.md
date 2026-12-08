@@ -23,6 +23,7 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Shop", five g
 - The list must work offline in the store and sync later.
 
 ## Send (S7)
+- S1 has one action, "Send your list" in the summary card; it opens S7 (no separate Share icon in the header).
 - "Order on Instacart" hands over the list (Instacart opens with the cart filled). If Instacart is down or not in the user's area, hide that row and keep "Share the list".
 - Prices are estimates; say so.
 
