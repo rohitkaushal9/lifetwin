@@ -1,0 +1,32 @@
+# Handoff notes: Shop (DRAFT)
+
+Figma: page "03 Screens, states and Play Store", section "Orange / Shop", five groups: Shopping list, Item, In the store, Send, Pantry.
+
+## Names
+- Tab: Shop. Screens: Shopping list, Pantry. Don't use "Stock & Shop" or "Inventory" anywhere.
+
+## The list (S1)
+- Buy = what the week's plan needs, minus what's in the pantry. Say it in words ("We left out 9 things you already have"), never as maths ("Need 0.25, have 0").
+- Show amounts in shopper units: 4 bell peppers, 15 oz can, 1 lb. Round up to what a store sells.
+- Every row shows which meal it's for (the "use note") and an estimated Kroger price. A deal shows the deal price in orange with "was $x" under it.
+- Groups: Produce, Meat and fish, Cans and dry goods, Dairy and eggs (store aisles). The word "Pantry" is only for what you have at home.
+- Empty list (S2): no plan yet. "Plan this week" goes to Plan; "Add an item" opens S4.
+
+## Item and adding (S3, S4)
+- Tapping a row opens S3: amount stepper, meal, Kroger price and deal end date, "I already have it" (moves it to the pantry), "Remove from list".
+- Every added item is checked against everyone's allergies (S4). A clash shows in red with the person's name. The item can still be added; the warning stays on its row.
+
+## In the store (S5, S6)
+- Tapping the circle checks an item off. Checked rows stay in place (so the aisle order doesn't jump), struck through and faded.
+- "Done shopping" marks checked items as bought and moves them to the pantry, then shows S6 (deal savings this trip, saved this month, spent this trip).
+- If items are unchecked at Done shopping: ask once, "Keep 8 items on the list for next time?" (Keep / Remove).
+- The list must work offline in the store and sync later.
+
+## Send (S7)
+- "Order on Instacart" hands over the list (Instacart opens with the cart filled). If Instacart is down or not in the user's area, hide that row and keep "Share the list".
+- Prices are estimates; say so.
+
+## Pantry (S8)
+- Fed by the fridge scan (Scan tab, Fridge mode), "I already have it" and "Done shopping".
+- "Use soon" first, sorted by date. "On the plan" marks items this week's meals use.
+- "Scan your fridge" opens Scan in Fridge mode.
