@@ -53,3 +53,5 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Shop", five g
 - S8c Swipe a pantry row left for "Used it". It leaves the pantry, so the next list adds it back if the plan needs it.
 - S9 Use what you have (large photo cards, max 3 ideas, scrolls): meal ideas built from the pantry, ordered by what goes off first; each says what it uses and by when, and "Add to plan" puts it on the week. All ideas pass everyone's allergy and salt rules.
 - Still open for the client: "Your impact" (food used, rescued, wasted) from the current app. Not designed; ask whether to keep it.
+- S8d Type an item (sheet): search, then Add. A matched item shows a photo and how long it keeps; "Add “parsley” as you typed it" adds free text with no photo. Added items stay off the next shopping list.
+- S8e Check what we found: after a receipt or fridge scan, every item read is listed ticked. Anything the scan isn't sure about shows what it read in orange ("We read “BRTH LS 32OZ”") with Fix. Nothing enters the pantry until "Add 13 items to your pantry" is tapped (same rule as confirming lab values). The cameras themselves are in the Scan module.
