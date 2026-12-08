@@ -850,3 +850,11 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 8 Dec: the proposed copy (now 412:2625, moved by Rohit above the original) has blue dashed "Change highlight" boxes with numbered "Change note" labels (1-7) on every changed area. Delete all nodes named "Change highlight" / "Change note" before handoff. Screenshots 325-326.
 
 - 8 Dec: Rohit approved changes 2-7 and kept N2 as it was (activity card + slider). Applied to the original "Orange / Onboarding / B. Questions" (270:1065) by swapping in the copy frames; the copy section and all highlights are deleted. New frame ids: F1 446:412, F2 446:479, N4 photos 446:643, N4 icons 446:703, N3 icons 446:807, N1b 446:889, birthday picker 446:968. Height picker (original id kept) Done moved to y 754. Subsection 8 is now 1182 tall (F1 942), section 1342. Screenshots 327-328.
+
+## 8 Dec: Flat direction pilot (client feedback: not the same gradient on every screen)
+- Section "Orange / Flat direction pilot" 451:1778. Entry screens (A0, A1 ×6, A2 ×2, A3) keep the full gradient.
+- Same screen layouts as before; only the background and surfaces change: cream base (0.965, 0.945, 0.918), white solid cards, no background blur, lighter shadows.
+- Soft top gradient: peach (1, 0.835, 0.70) fading into cream over the top ~420 px.
+- D2 Sign in 451:1781, D1 Create account 451:1834, H1 Home / Alex 451:1890.
+- Restructured Home test removed (user: don't change the screen designs).
+- Screenshot 329.
