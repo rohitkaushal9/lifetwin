@@ -27,3 +27,9 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Plan and cook
 - A timer keeps running after the cook moves on. The ring shows the time left, and the main button becomes Pause.
 - The list icon (top right) opens the "All steps" sheet: done steps have a tick, the current step is highlighted with its time left, and tapping any step jumps to it.
 - Tapping the step text also goes to the next step (wet hands). Voice "next" is a later option, not in v1.
+
+## Edge cases (no extra screens)
+- Leaving cook mode (X) while a timer runs: ask once, "Leave cooking? Your timer keeps running." Reopening the meal returns to the same step.
+- When a timer ends: sound, vibration and a lock-screen notification ("Simmer done: add the beans"), even if the app is closed.
+- Recipe writing (P9) when the AI is off: show the stored library recipe with standard portions, and say portions could not be split per person right now.
+- No internet while planning (P11): keep the last plan, show "Couldn't make the plan. Try again", and never show a half plan.
