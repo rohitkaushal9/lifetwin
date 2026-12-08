@@ -931,3 +931,5 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 9 Dec: S4b dialog fixed: body "Maya is allergic to tree nuts. If you add it, we’ll mark it on the list as not for her." (no orphan, no promise the list cannot keep); dialog moved below the sheet title so "Add an item" is not cut. QA 433.
 
 - 9 Dec: S9 made a single screen (844, no scroll): ideas are compact rows (100px photo left, name, what it uses, meal + time, Add to plan). User asked why it scrolled. QA 438.
+
+- 9 Dec: S9 back to large photo cards (user preferred them); scrolls, 1164 tall. QA 438.
