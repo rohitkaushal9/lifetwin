@@ -39,3 +39,17 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Shop", five g
 - Sheets with a Done button have no ✕; swipe down also closes.
 - Ticked items stay where they are (aisle order) so the walk through the store doesn't jump; "All in cart" shows on a finished aisle.
 - The list enters the in-store state (S5) on the first tick: the summary switches from "$47 / Send your list" to "N of 13 / Done shopping".
+
+## Added 9 Dec (brief and current-app check): Shop is now 15 screens
+- S1: the summary links the estimate to the weekly budget from onboarding ("within your $150 to $300 a week").
+- S1b Prices off: Kroger prices unavailable. Prices and aisle totals hide; the summary shows "13 items to get" and "Kroger prices are off right now". Send still works.
+- S4b Unsafe item check: a dialog before adding an item someone can't have. Safe choice is the main button ("Don't add it"); "Add anyway" marks the item on the list.
+- S5: in the store, the "5 of 13 / Done shopping" bar is pinned above the tab bar, so it's always reachable. The top summary no longer repeats the button.
+- S5b Items left at Done shopping: "8 items aren't in your cart. Keep them on the list for next time?" (Keep them on the list / Remove them).
+- S6: totals are estimates ("This trip, estimated: About $47"). The app never knows what was actually paid.
+- S7b Instacart off: only "Share the list", with one line saying Instacart ordering isn't available right now.
+- S8: the bottom button is "Add to your pantry" (opens S8b). A "Use what you have" row under Use soon opens S9.
+- S8b Add to your pantry (sheet): Type it, Scan a receipt, Scan your fridge. The receipt and fridge cameras live in the Scan module.
+- S8c Swipe a pantry row left for "Used it". It leaves the pantry, so the next list adds it back if the plan needs it.
+- S9 Use what you have: meal ideas built from the pantry, ordered by what goes off first; each says what it uses and by when, and "Add to plan" puts it on the week. All ideas pass everyone's allergy and salt rules.
+- Still open for the client: "Your impact" (food used, rescued, wasted) from the current app. Not designed; ask whether to keep it.
