@@ -943,3 +943,5 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 10 Dec: S1 summary rebuilt twice (user disliked the stacked-lines card, then asked for award-level): hero $47 + right savings + budget range meter + corner glow (507:424), copied to S3/S4/S4b/S7/S7b and adapted for S1b. S2 empty card: cut-out still life design/photos/empty-list-stilllife.png (made from shop/*.jpg with PIL), title "Nothing to buy yet". QA 442-449.
 
 - 10 Dec: summary cards removed from all Shop list screens (user: "i dont like cards its AI slops"). Header info (plain text + allergy line) under the subtitle; "Pinned / Send" bar above the tab bar on S1, S1b, S3, S4, S4b, S7, S7b; in-store screens keep only the allergy line + their Done shopping bar. Bars lifted 26 above the tab bar so the Scan button clears them. QA 450-453.
+
+- 10 Dec: Shop header trimmed to title + subtitle + allergy line (user: header text "not look good"); budget/savings moved into the pinned bar subline. Screens 55px shorter. QA 450, 452.
