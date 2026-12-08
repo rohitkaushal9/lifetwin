@@ -33,3 +33,8 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Plan and cook
 - When a timer ends: sound, vibration and a lock-screen notification ("Simmer done: add the beans"), even if the app is closed.
 - Recipe writing (P9) when the AI is off: show the stored library recipe with standard portions, and say portions could not be split per person right now.
 - No internet while planning (P11): keep the last plan, show "Couldn't make the plan. Try again", and never show a half plan.
+
+## Meal detail (P2), shortened 9 Dec
+- No method on P2: "Start cooking" opens cook mode, and its All steps sheet lists every step. One place for steps.
+- Ingredients scroll sideways as photo tiles. Items already in the pantry say "at home"; the title line shows how many are on the shopping list and opens it.
+- Storage lives on the done screen (P15), not here.
