@@ -858,3 +858,8 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - D2 Sign in 451:1781, D1 Create account 451:1834, H1 Home / Alex 451:1890.
 - Restructured Home test removed (user: don't change the screen designs).
 - Screenshot 329.
+- Premium copy below the flat pilot, same layouts: 3 Login (premium) 454:434 (D2 454:435, D1 454:473), 4 Dashboard (premium) 454:507 (H1 454:508).
+  - Background: cream base + two soft radial glows (peach top-left, blush top-right) fading into cream by ~520 px.
+  - White surfaces: 1 px hairline (ink 6%, inside) + layered shadow (0/1/2 at 4%, 0/10/28 spread -6 at 6%).
+  - Orange actions (Sign in, Create account, Start cooking, Scan, selected day): top-light gradient #E66B24 → #C24509, 1 px white inner highlight, soft orange shadow.
+  - Screenshots 330, 331, 332 (flat vs premium).
