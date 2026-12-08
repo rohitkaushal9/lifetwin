@@ -49,7 +49,7 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Shop", five g
 - S6: totals are estimates ("This trip, estimated: About $47"). The app never knows what was actually paid.
 - S7b Instacart off: only "Share the list", with one line saying Instacart ordering isn't available right now.
 - S8: the bottom button is "Add to your pantry" (opens S8b). A "Use what you have" row under Use soon opens S9.
-- S8b Add to your pantry (sheet): Type it, Scan a receipt, Scan your fridge. The receipt and fridge cameras live in the Scan module.
+- S8b Add to your pantry (sheet): Type an item, Scan a receipt, Scan your fridge. The receipt and fridge cameras live in the Scan module.
 - S8c Swipe a pantry row left for "Used it". It leaves the pantry, so the next list adds it back if the plan needs it.
 - S9 Use what you have (large photo cards, max 3 ideas, scrolls): meal ideas built from the pantry, ordered by what goes off first; each says what it uses and by when, and "Add to plan" puts it on the week. All ideas pass everyone's allergy and salt rules.
 - Still open for the client: "Your impact" (food used, rescued, wasted) from the current app. Not designed; ask whether to keep it.

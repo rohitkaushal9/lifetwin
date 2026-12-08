@@ -933,3 +933,5 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 9 Dec: S9 made a single screen (844, no scroll): ideas are compact rows (100px photo left, name, what it uses, meal + time, Add to plan). User asked why it scrolled. QA 438.
 
 - 9 Dec: S9 back to large photo cards (user preferred them); scrolls, 1164 tall. QA 438.
+
+- 9 Dec: S8b copy: subtitle "We leave these off your next shopping list.", option "Type an item". QA 436.
