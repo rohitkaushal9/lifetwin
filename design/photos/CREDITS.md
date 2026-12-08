@@ -132,3 +132,5 @@ AI-generated (Magnific), cut out locally from a white background:
 
 - shop-white/*.jpg: white-background copies of shop/ tiles (same AI source, background lifted to white). Replace with licensed photos before release.
 - pho-beef.jpg, pho-chicken.jpg, pho-veg.jpg: AI-generated (Magnific, free model), 9 Dec 2026. Replace with licensed photos before release.
+
+- empty-plate.jpg: generated with Magnific (free), 9 Dec. H1 no-dinner Tonight card.

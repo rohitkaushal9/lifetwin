@@ -33,7 +33,7 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - Data that is not AI (check-in, family values, This week) loads normally and is never skeletoned.
 
 ## Plan and cook (P1-P10)
-- Swap: tapping an option swaps at once and shows the Undo toast for 6 s. Undo puts the old meal back. Toast sits left of Ask, above the tab bar.
+- Swap: tapping an option swaps at once and turns the Swap action into Undo and the card line says "Swapped in for dinner". Undo puts the old meal back.
 - Your pick: one custom meal per person per day. Free text is checked against everyone's allergies before it is saved; the rest of that day is rebalanced (show "Replacing…").
 - Eaten: tick on the dinner card moves the meal to "Eaten today"; tapping an eaten row undoes it.
 - Cook mode keeps the screen awake, works with the step timer in the background (notification when it ends), and the ingredients button opens the full list as a sheet. "Next step" on the last step becomes "Done" and marks the dinner as cooked.
@@ -45,12 +45,12 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - Avatar row: each avatar gets a 44 x 44 tap area; screen reader label "[Name], selected" / "[Name]". Show up to 4 people; with more, the 4th slot becomes "+N" and opens H10 Whose view.
 - Search accepts any dish from any cuisine; unknown names are still sent ("Search as typed").
 - Children: no Nutrition section and no calorie numbers anywhere; portion words only.
-- Log it adds the treat to that person's day; the Undo toast shows for 6 s and the button becomes "Done" (back to Home). Before logging, "Log the twist instead" logs the twist; after, it reads "Swap for the twist".
+- Log it adds the treat to that person's day; a "Logged for <name>'s day" line with Undo appears under the portion and the button becomes "Done" (back to Home). Before logging, "Log the twist instead" logs the twist; after, it reads "Swap for the twist".
 - A mood tap and a typed search open the same list (J2). Each row shows the cuisine and a one-line reason it fits today.
 - The twist must pass the person's allergies like any meal (Maya: tree nuts), in both the text and the photo.
 
 ## Family (M1-M4)
 - Only the admin sees Remove and Add a person. Adults set their own sharing; the admin cannot switch on another adult's lab sharing.
 - "Share lab details" is off by default for every adult. Children have no lab sharing and never show calorie numbers.
-- Invite: email invite shows "invited, not joined yet" with Resend until accepted; Undo on the toast cancels the invite.
+- Invite: email invite shows "invited, not joined yet" with Resend until accepted; right after sending, the row says "Invite sent just now" and Resend becomes Undo, which cancels the invite.
 - Allergies set here feed the same allergy check used in plans, Scan and Joyful Bites.

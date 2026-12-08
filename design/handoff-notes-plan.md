@@ -39,6 +39,11 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Plan and cook
 - Ingredients scroll sideways as photo tiles. Items already in the pantry say "at home"; the title line shows how many are on the shopping list and opens it.
 - Storage lives on the done screen (P15), not here.
 
-## Toasts (app-wide)
-- Slide down from the top, under the status bar, full width. Never at the bottom (it collides with the Ask button and the Scan tab).
-- Stay 4 seconds, or until Undo is tapped; swipe up to dismiss. One toast at a time; a new one replaces the old.
+## Confirmations and Undo (app-wide, 9 Dec)
+- No toasts or snackbars. A dark bar sliding in reads as a website, not a phone app.
+- Confirm on the item that changed, and put Undo in the same place the action was:
+  - Suggestion added (H1): the row line says "Added to Thursday lunch" in orange, and the Add button becomes Undo.
+  - Swap (P4) and your pick (P13): the card line says what changed ("Swapped in for dinner at 7:00 PM"), and the Swap action becomes Undo.
+  - Joyful Bites logged (J5): a "Logged for Maya's day" line with a tick and Undo, under the portion.
+  - Invite sent (M4): Sam's row says "Invite sent just now", and Resend becomes Undo.
+- Undo stays until the person leaves the screen, then the item returns to its normal state (Add, Swap, Resend).

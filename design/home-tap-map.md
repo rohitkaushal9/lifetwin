@@ -19,7 +19,7 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | Check-in tick (Breakfast..Dinner) | Tap = toggle eaten. Tap an already-planned meal later in the day = H9 check-in sheet (ate it / part / something else / skipped, who ate) | Done |
 | Plan tonight (no dinner planned) | P5 Replace / "Your pick" search | Done |
 | Up next row | P2 Meal detail | Done |
-| Up next "Add" | Button turns "Added"; toast "Added to Thursday lunch · Undo" (H1 suggestion added) | Done |
+| Up next "Add" | Row line says "Added to Thursday lunch" and the button becomes Undo (H1 suggestion added) | Done |
 | Your table today: a person | Member health twin (their day, metrics, lab-based targets) | Later: Progress and health (M2 is the manage page, not the twin) |
 | This week rings | Progress tab | Later: Progress |
 | "+" in an empty ring (no device) | H6 Health connect | Done |
@@ -65,7 +65,7 @@ Checked 8 Dec 2026 against the brief (§5, §6.2, §6.9, §6.11, §7) and the cu
 | M2 | Remove Maya from family | Confirm sheet | MISSING |
 | M3 | Clinician PDF export, access log (brief §6.9) | Not on the screen yet | MISSING |
 | M2, M3 | Full health profile (brief §6.10, §8, ~35 fields) | Progressive profile editor | Later: profile module (needs an entry row on M2/M3) |
-| M4 | Resend | Toast "Invite sent again" | Dev note |
+| M4 | Resend | Row line says "Invite sent again" | Dev note |
 
 ## Still pointing to later modules (not misses)
 Member health twin (Progress and health), Progress (rings, brief), lab upload + confirm (Progress and health), drawer items Health profile / Edit details / Privacy & data / Sources / Account (Family, profile, settings), Scan, Ask.
