@@ -47,7 +47,7 @@ $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. st
 3. **No client name in Figma.** Use the sample household: Alex (you), Jordan, Maya (8, tree-nut allergy), Ray (lab report 12 Nov). The client's name may appear only in the private repo.
 4. **Save everything to the repo and push without asking** after each step.
 5. Safety rules from the brief: never diagnose, allergy check first everywhere, no calorie numbers for children, a skipped allergy is "not answered" (never "none"), confirm lab values before saving, cite sources with an evidence grade, designed fallback states.
-6. Fonts: free Google Fonts only: Familjen Grotesk + IBM Plex Mono (OFL), bundled in the app.
+6. Fonts: free Google Fonts only: Familjen Grotesk (OFL), bundled in the app. IBM Plex Mono only for design-system documentation (hex codes, type specs), never in app screens.
 7. Figma Starter plan limits: max 3 pages; the Figma MCP call limit was hit once. Keep calls efficient. Recommend upgrading the Demo team to Professional.
 8. Pinterest / Dribbble block automation; Rohit will provide references. Keep references private in `research/references/`, never in the client Figma file.
 
@@ -64,7 +64,7 @@ $2,000 fixed, UX + UI, mobile app (iPhone + Android), about 110 screens incl. st
 
 ### Direction C2 system (recommended)
 - Colour = people: Alex #1F7A45 (also brand), Jordan #2B4FB8, Maya #8E3A8C, Ray #B8731A. Neutral chrome: bg #F4F4F0, surface #FFFFFF, table #E6E3DA, ink #121412, ink2 #5C605A, line #DCDCD4. Primary buttons ink black.
-- Type: Familjen Grotesk (UI and headlines) + IBM Plex Mono (dates, quantities, lab values). No serif.
+- Type: Familjen Grotesk for everything in the app, including dates, quantities and lab values. No serif. No monospace and no uppercase letter-spaced labels (removed 9 Dec 2026: read as AI-made). Small labels are sentence case, Regular 12-13, muted colour, " · " between parts.
 - The table seen from above: tonight's dish as an overhead photo on a round table, family seated around it with colour + status badge.
 - Status by shape: filled + check = fits, half-filled = adjusted, slash = not for them.
 - Plates as the progress language (week of plates, today's plate; no score until real data).
