@@ -19,3 +19,7 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Plan and cook
 
 ## Weekend meal prep
 - The button adds only the missing items to the shopping list ("14 items you don't have yet"). One name for the feature: Shop tab, Shopping list screen.
+
+## Cook mode
+- One screen per method step (5 for the stew). Step 1 has no Back. The last step says "Finish cooking" and opens the done screen (P15).
+- Show "For this step" only when the step adds ingredients; show the timer only when the step has a time.
