@@ -126,3 +126,5 @@ AI-generated (Magnific), cut out locally from a white background:
 - eat-low-carb-v2.png (zucchini noodles with cherry tomatoes), eat-halal-v2.png (lamb kofta skewers). Originals in mood-src/.
 | plan-chicken-soup.jpg | P13 Your pick (chicken soup) | AI-generated (Magnific), 8 Dec 2026 |
 | plan-chicken-veg-soup.jpg | P5 / P14 recipe row (Chicken and vegetable soup) | AI-generated (Magnific), 8 Dec 2026 |
+| stew-premium-hero.jpg / -card.jpg / -welcome.jpg | Beef and pepper stew everywhere (A1 Welcome cards, all Home states, Plan cards, P2/P9 hero); replaces the blue-pot photo | AI-generated (Magnific), 8 Dec 2026 |
+| turkey-chili.jpg | P8 Weekend meal prep, Turkey chili (was reusing the stew photo) | AI-generated (Magnific), 8 Dec 2026 |
