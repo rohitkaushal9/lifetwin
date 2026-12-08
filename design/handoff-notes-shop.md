@@ -57,3 +57,7 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Shop", five g
 - S8e Check what we found: after a receipt or fridge scan, every item read is listed ticked. Anything the scan isn't sure about shows what it read in orange ("We read “BRTH LS 32OZ”") with Fix. Nothing enters the pantry until "Add 13 items to your pantry" is tapped (same rule as confirming lab values). The cameras themselves are in the Scan module.
 - No summary card (10 Dec, client and Rohit found it generic). The header is only the title, "13 items for 4, Dec 7 – 13" and the allergy line. The total, budget and savings live in the bar pinned above the tab bar: "About $47" / "Within budget, $1.50 saved" + Send your list (S1b: "13 items" / "Prices are off right now"). Same bar pattern as in-store "5 of 13 / Done shopping".
 - S2 Empty list: a cut-out produce still life on a peach glow, "Nothing to buy yet", Plan this week, Add an item.
+
+## Product photos and provenance (10 Dec)
+- Product photos are transparent cut-outs on the white row, no grey box. Source PNGs: design/photos/shop-cutout/. Typed items still get no photo.
+- A row says who added an item when it didn't come from the plan: "6 for snacks, added by Jordan". Plan items keep their meal reason ("for stew").
