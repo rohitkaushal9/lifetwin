@@ -33,3 +33,5 @@
 - Upgrade the Figma "Demo" team to Professional (3-page cap, MCP call limit).
 - Original logo, TestFlight / missing screens from client.
 - Agree 2 review rounds + extras in writing.
+
+| 8 Dec | Plan and cook completed: P11-P16 (planning loading, swap AI-off, your pick adjusted, your pick allergy block, cook done, empty day); glow/flat backgrounds set for the module. Next: Shop. |

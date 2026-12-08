@@ -876,3 +876,15 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - QA screenshots 333-343.
 - 8 Dec: glow added to C1 Building your plan 267:866, C4 Plan could not be made 267:1060, E1 You are invited 356:660 (user request). Screenshots 344, 345.
 - 8 Dec: A3 See how it works / sample family 284:596 moved from full entry gradient to the soft glow + premium cards/button (user request). Screenshot 346.
+
+## 8 Dec: Plan and cook completed (P11-P16) + module backgrounds
+- Gap check vs brief §6.3, screen inventory, gaps table and the app recording. New frames in Orange / Plan and cook 383:423 (section widened to 16 frames):
+  - P11 Planning your week (loading) 467:412: after "Make my plan"; allergy/salt checks ticked, dinner picking in progress.
+  - P12 Swap unavailable (AI off) 467:508: library recipes that already fit all 4, "Try new ideas again" (brief gap #9; recording showed dev text).
+  - P13 Your pick added (day adjusted) 467:642: Your pick dinner, what changed for Jordan/Ray, toast with Undo.
+  - P14 Your pick: allergy found 467:783: almond chicken blocked for Maya (tree nuts), "Use it without almonds", safe alternative.
+  - P15 Cook mode: dinner is ready 467:935: per-person portions, leftovers note, Later / Mark as eaten.
+  - P16 Sunday, nothing planned 467:999: one empty day inside a planned week, Plan this day / Add a meal myself.
+- Backgrounds: glow on Plan tab screens and sheets over them (P1, P3-P6, P10-P14, P16) and P15 (done moment). Flat cream on P2, P9 (photo heroes), P7 cook mode, P8 meal prep.
+- Left out on purpose: separate Suggestions screen (Home "Suggested for you" + Swap cover it), "My meals" history (belongs to Progress / Log meal), Shopping list (Shop module).
+- Screenshots 347-353.

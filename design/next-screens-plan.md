@@ -8,9 +8,9 @@ Until the colour is picked, build each new module once and show its hero screen 
 Note: `onboarding-checklist.md` § G still says "no glass cards, no gradients". The client's 6 Dec feedback overrides that rule for LifeTwin; glass and gradients are now allowed.
 
 ## Where we are (updated 8 Dec)
-- **Built in Orange (page 03):** onboarding A0, A, B questions; Home (35 frames in 10 groups incl. Joyful Bites J1-J5 and Family M1-M4); Plan and cook P1-P10.
+- **Built in Orange (page 03):** onboarding A0, A, B questions; Home (35 frames in 10 groups incl. Joyful Bites J1-J5 and Family M1-M4); Plan and cook P1-P16 (complete 8 Dec).
 - **Still to build:** Shop (§6.4), Scan (§6.5), Ask (§6.7), Progress and health incl. lab upload/confirm and member health twin (§6.8-6.9), profile editor (~35 fields), Settings / Privacy / Sources / Delete account (§6.11, §7), error and fallback states per AI feature (§7, §10.9), desktop/tablet if in scope (§3, §10.12), Play Store graphics.
-- **Misses found 8 Dec in built modules:** allergy edit sheet (M2/M3 Edit), Remove-member confirm, clinician PDF export + access log on sharing (§6.9), entry to the full health profile from M2/M3, error/fallback states for Plan swap/replace and Joyful Bites when AI is off.
+- **Misses found 8 Dec in built modules:** allergy edit sheet (M2/M3 Edit), Remove-member confirm, clinician PDF export + access log on sharing (§6.9), entry to the full health profile from M2/M3, error/fallback state for Joyful Bites when AI is off (Plan swap done as P12).
 
 ### Earlier status (7 Dec)
 - **Done:**
