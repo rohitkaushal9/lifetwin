@@ -38,3 +38,7 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Plan and cook
 - No method on P2: "Start cooking" opens cook mode, and its All steps sheet lists every step. One place for steps.
 - Ingredients scroll sideways as photo tiles. Items already in the pantry say "at home"; the title line shows how many are on the shopping list and opens it.
 - Storage lives on the done screen (P15), not here.
+
+## Toasts (app-wide)
+- Slide down from the top, under the status bar, full width. Never at the bottom (it collides with the Ask button and the Scan tab).
+- Stay 4 seconds, or until Undo is tapped; swipe up to dismiss. One toast at a time; a new one replaces the old.
