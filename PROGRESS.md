@@ -35,3 +35,4 @@
 - Agree 2 review rounds + extras in writing.
 
 | 8 Dec | Plan and cook completed: P11-P16 (planning loading, swap AI-off, your pick adjusted, your pick allergy block, cook done, empty day); glow/flat backgrounds set for the module. Next: Shop. |
+| 8 Dec | Plan and cook closed: grouped in rows like Home, P5b Your pick limit, P8 "Add to shopping list", handoff-notes-plan.md. Next: Shop. |
