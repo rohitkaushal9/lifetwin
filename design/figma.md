@@ -874,3 +874,4 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - Glow (two radial glows fading to cream) only on agreed screens: D1, D2 (+typing), D3/D4 sheets, N6 Plan ready, all H1/H2/H3/H4/H11 Home states, H8/H9/H10 sheets and H1b drawers over Home, J1 Pick a craving, J5 Logged. Everything else flat cream.
 - Loading skeletons keep their peach shimmer.
 - QA screenshots 333-343.
+- 8 Dec: glow added to C1 Building your plan 267:866, C4 Plan could not be made 267:1060, E1 You are invited 356:660 (user request). Screenshots 344, 345.
