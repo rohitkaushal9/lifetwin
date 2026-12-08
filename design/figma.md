@@ -875,3 +875,4 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - Loading skeletons keep their peach shimmer.
 - QA screenshots 333-343.
 - 8 Dec: glow added to C1 Building your plan 267:866, C4 Plan could not be made 267:1060, E1 You are invited 356:660 (user request). Screenshots 344, 345.
+- 8 Dec: A3 See how it works / sample family 284:596 moved from full entry gradient to the soft glow + premium cards/button (user request). Screenshot 346.
