@@ -101,3 +101,14 @@ Working order agreed 4 Dec: (1) brand from the new Smiling ü logo, (2) client s
 - Buttons say the result: "See my plan", "Set up my family", "Log this instead". Not "Make it yours", "Explore".
 - Loading lines say what is being checked, with the item and the people.
 - No "·" separators, no uppercase or monospace labels, sentence case everywhere.
+
+## Pick up here (end of 10 Dec)
+Figma file qvH53SF8CMtOV3EklOPoGp, page "03 Screens, states and Play Store", section "Orange / Shop" (487:412). Shop is 17 screens; change log in design/figma.md, decisions in design/handoff-notes-shop.md, QA shots up to design/screenshots/459.
+- Done today: summary cards removed (pinned bar holds total + action), lean header, transparent product cut-outs (design/photos/shop-cutout/), 76 px rows with 56 px cut-outs, "added by Jordan" provenance, S8d/S8e pantry add flows.
+- To do:
+  1. Swap the Greek yogurt photo (white tub on white row is faint); Magnific free limit resets 00:00 UTC.
+  2. Decide S1b: drop it and show "Prices are off right now" as a variant of the S1 bar (recommended).
+  3. List loading state, with the other AI loading screens.
+  4. Ask the client: "Your impact" screen, tablet/desktop layouts in v1 or not.
+  5. Client (Gowtham, 10 Dec: "looks very basic") will leave comments in Figma: read them first.
+- Rohit re-copies changed sections into his free Figma file before sending.
