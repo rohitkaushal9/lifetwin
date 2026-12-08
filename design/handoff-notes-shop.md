@@ -32,3 +32,10 @@ Figma: page "03 Screens, states and Play Store", section "Orange / Shop", five g
 - Fed by the fridge scan (Scan tab, Fridge mode), "I already have it" and "Done shopping".
 - "Use soon" first, sorted by date. "On the plan" marks items this week's meals use.
 - "Scan your fridge" opens Scan in Fridge mode.
+
+## UX audit 9 Dec
+- Pantry is opened from the "Already at home" row at the end of the list (S1, S5).
+- An item that is unsafe for someone shows the reason in red and a grey "Add". Tapping it asks once: "Almond milk has tree nuts. Maya can't have it. Add anyway?" Never add silently.
+- Sheets with a Done button have no ✕; swipe down also closes.
+- Ticked items stay where they are (aisle order) so the walk through the store doesn't jump; "All in cart" shows on a finished aisle.
+- The list enters the in-store state (S5) on the first tick: the summary switches from "$47 / Send your list" to "N of 13 / Done shopping".
