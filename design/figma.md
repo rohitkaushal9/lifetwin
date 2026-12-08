@@ -890,3 +890,4 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - Screenshots 347-353.
 - 8 Dec fix: content panels over hero photos (P2 384:440, P9 392:558, J3 403:1686, J4 403:1715, J5 403:1814) lost their fill in the rollout; restored solid cream so the rounded top overlaps the photo again. Screenshots 354, 355.
 - 8 Dec fix: P13 dinner photo replaced (was a chickpea cut-out on white, reused from P5) with a full-bleed home-cooked chicken soup photo, design/photos/plan-chicken-soup.jpg. Screenshot 356.
+- 8 Dec fix: option rows in Plan sheets (P3, P5, P12, P14) were white-on-white (or cream); now white + 1 px hairline (ink 8%), no shadow. Recipe thumbnail in P5/P14 replaced (cut-out plate) with full-bleed photo design/photos/plan-chicken-veg-soup.jpg. P14 alert card re-laid out (icon/button positions). Screenshots 357-359.
