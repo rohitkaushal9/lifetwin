@@ -939,3 +939,5 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 9 Dec: S8d Type an item sheet (551:412, parsley photo shop/parsley.jpg) and S8e Check what we found (551:565, receipt confirm, flagged broth row with Fix, pinned Add button). Pantry group re-laid out: S8, S8b, S8d, S8e, S8c, S9. Shop is 17 screens. QA 440-441.
 
 - 9 Dec: S9 cards shorter (photo 118, tighter text), screen 1041. QA 438.
+
+- 10 Dec: S1 summary rebuilt twice (user disliked the stacked-lines card, then asked for award-level): hero $47 + right savings + budget range meter + corner glow (507:424), copied to S3/S4/S4b/S7/S7b and adapted for S1b. S2 empty card: cut-out still life design/photos/empty-list-stilllife.png (made from shop/*.jpg with PIL), title "Nothing to buy yet". QA 442-449.
