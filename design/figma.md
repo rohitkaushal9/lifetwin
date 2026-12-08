@@ -929,3 +929,5 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 9 Dec: Shop grown from 8 to 15 screens after a brief + recording check. New: S1b prices off (544:470), S4b unsafe item dialog (544:641), S5b items left dialog (544:840), S7b Instacart off (544:1026), S8b Add to pantry sheet (544:1233, new pencil/receipt/camera icons at 1.5), S8c swipe Used it (544:1365), S9 Use what you have (544:428, photos rice.jpg, home-porridge.jpg, home-quinoa-veg-bowl.jpg). Edits: S1 budget line, S5 pinned Done shopping bar (screen 1888), S6 estimate copy, S8 Use what you have row + Add to your pantry button. Groups re-laid out. QA 429-439.
 
 - 9 Dec: S4b dialog fixed: body "Maya is allergic to tree nuts. If you add it, we’ll mark it on the list as not for her." (no orphan, no promise the list cannot keep); dialog moved below the sheet title so "Add an item" is not cut. QA 433.
+
+- 9 Dec: S9 made a single screen (844, no scroll): ideas are compact rows (100px photo left, name, what it uses, meal + time, Add to plan). User asked why it scrolled. QA 438.
