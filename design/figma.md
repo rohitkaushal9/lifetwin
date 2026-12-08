@@ -888,3 +888,4 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - Backgrounds: glow on Plan tab screens and sheets over them (P1, P3-P6, P10-P14, P16) and P15 (done moment). Flat cream on P2, P9 (photo heroes), P7 cook mode, P8 meal prep.
 - Left out on purpose: separate Suggestions screen (Home "Suggested for you" + Swap cover it), "My meals" history (belongs to Progress / Log meal), Shopping list (Shop module).
 - Screenshots 347-353.
+- 8 Dec fix: content panels over hero photos (P2 384:440, P9 392:558, J3 403:1686, J4 403:1715, J5 403:1814) lost their fill in the rollout; restored solid cream so the rounded top overlaps the photo again. Screenshots 354, 355.
