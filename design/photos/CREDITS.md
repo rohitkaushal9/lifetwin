@@ -129,3 +129,5 @@ AI-generated (Magnific), cut out locally from a white background:
 | stew-premium-hero.jpg / -card.jpg / -welcome.jpg | Beef and pepper stew everywhere (A1 Welcome cards, all Home states, Plan cards, P2/P9 hero); replaces the blue-pot photo | AI-generated (Magnific), 8 Dec 2026 |
 | turkey-chili.jpg | P8 Weekend meal prep, Turkey chili (was reusing the stew photo) | AI-generated (Magnific), 8 Dec 2026 |
 | shop/*.jpg (33 product tiles) | Shop rows, Add item, Shopping done, Pantry, empty list | AI-generated (Magnific), two 4x4 grids + bananas, cut and colour-matched, 9 Dec 2026 |
+
+- shop-white/*.jpg: white-background copies of shop/ tiles (same AI source, background lifted to white). Replace with licensed photos before release.
