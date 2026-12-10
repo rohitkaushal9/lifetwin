@@ -58,3 +58,6 @@ Kept on purpose: green for "Fits everyone" and the eaten ticks (status), and the
 
 Not Home, still open: 16/18 icon recheck, 29 Profile foods, 31 H7 restyle, W2 own visual per module, and every screen after Home. These follow once Rohit picks a concept.
 Waiting on answers: 5a video or still, 6a "See how it works" link, 18a N5 allergies, Q3 plan-failure state, what the score measures.
+
+## Softer gradients (Rohit, 10 Dec)
+"Don't use too much hard gradient, a little bit soft." B hero field is now pale peach (blobs lighter, 75% opacity, wider blur), the Health data card is cream to light peach, and the Shop produce photo has a 30% cream wash. Week strip bars on B use dark for done days and a light grey for days to come.
