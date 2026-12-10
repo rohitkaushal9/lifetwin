@@ -145,3 +145,8 @@ Figma node 650:2242 next to V4; its three Up next cards side by side in 651:2345
 - Ask tile removed from Home, so the feature row is back to 3 (Joyful Bites, Health Connect, Lab report), spread evenly.
 - Progress is reached by tapping the score card on Home.
 - To explain to Gowtham: the brief lists Progress as a main tab. We moved it behind the score card so Ask can be on every screen. If he wants Progress back as a tab, Ask needs another home.
+
+## Progress added back as a Home tile (11 Dec)
+- Rohit: Progress goes in the feature row as the 4th tile. Row is now Joyful Bites, Health Connect, Lab report, Progress in all 5 variations.
+- Tab bar stays Home, Plan, Scan, Ask, Kitchen. So Progress is on Home (tile) and Ask is in the bar: each feature appears once.
+- Icon matches each variation: ceramic chart photo (V1, V3), orange tinted circle + line chart (V2), orange glass chart (V4), colourful 3D chart on white tile (V5).
