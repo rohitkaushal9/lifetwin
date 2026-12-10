@@ -81,3 +81,9 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - The link was my addition (from the ZOE "How you earn points" idea); neither the brief nor Gowtham asked for it. Removed from V1, V2 and V3.
 - For the developers: the whole score card is tappable and opens Progress, where the Food / Activity / Sleep breakdown explains the number (brief gap #10, non-judgmental score).
 - V2 score card tightened by 25 px to close the gap the link left.
+
+## 11 Dec: Up next trimmed to what the brief asks for (Rohit)
+- Removed everything the brief does not ask for: "Fits all 4" with the faces, the Start button, the peeking second card. Meal photo kept (Rohit: "meal pic is fine", likes the card style).
+- V1 and V3: one full-width photo card (tonight's stew) with a dark glass panel showing only "Tonight at 7:00 PM" and "Beef and pepper stew". Under it the list: Sautéed vegetables (Suggested for you, Add) and Oatmeal with orange (tomorrow 8:00 AM). 3 items in total, as the brief says.
+- V2: list only, now Tonight stew / Suggested vegetables with Add / Tomorrow oatmeal (yogurt row dropped to keep 3 items and show tonight's dinner, brief: "tonight's dinner 1 tap away").
+- Tapping the photo card or a row opens the meal detail, where Cook mode starts.
