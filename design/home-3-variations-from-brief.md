@@ -199,3 +199,10 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
   - Greeting 20 px below the header row, date 8 px below the greeting (unchanged). Side margins 16 px.
 - Feature-row dividers now stop 10 px above the labels, so "Health Connect" and "Joyful Bites" never touch them (V1 to V4).
 - V4 review strip reordered: tonight, suggested, tomorrow.
+
+## Feature icons, premium pass (V2 and V4, 11 Dec)
+- Same style Rohit liked (tinted circle + coloured line icon), refined:
+  - Badges: soft gradient from a near-white tint to the colour tint, 1.5 px white inner rim, small white top highlight, soft shadow in the icon colour (16%).
+  - Icons redrawn as duotone, 28 px, 1.6 px stroke with a light colour fill: ice cream with a round scoop and waffle lines, watch with a pulse line, report with folded corner and lines, rising bars with an arrow.
+  - Colours unchanged: pink Joyful Bites, blue Health Connect, indigo Lab report, orange Progress.
+- 3x close-up: design/screenshots/509-home-feature-icons-premium-3x.png
