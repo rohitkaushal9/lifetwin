@@ -78,3 +78,8 @@ Still open: N5 allergies has photo and icon versions but no comment yet. We expe
 | 39 | Your table today | For images and icons, see the reference: "Your Smart Food Analyzer", with fresh fruit splash photos and glass panels. | Food photos as hero objects with glass UI on top. |
 
 Note: the client is now asking for a score and trends, which overrides our earlier "no dashboard stat cards" rule for this app. We still keep it calm: one hero score, not a wall of meters.
+
+## Rohit's decisions on batch 4 (10 Dec)
+- Design one new Home first and send only that to Gowtham. Roll out to the other modules after he approves.
+- Switch the app font to a clean sans (Inter in Figma, SF Pro on iOS), lighter: headings 24 to 28 px, medium weight.
+- New person colours are soft pastels: light tinted circles with dark initials (peach, sky, lilac, mint).
