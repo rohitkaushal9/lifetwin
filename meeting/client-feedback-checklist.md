@@ -31,7 +31,7 @@ Status key:
 | 5 | A2 bright photo | Should be the starting screen | Done | Now "A1 Get started (starting screen)". |
 | 5a | | Still photo or a real video in that look? | Waiting | Q1 for the client. |
 | 6 | A2 (Anusha) | Remove the box around the buttons, keep it consistent | Done | |
-| 6a | | The sample family has no entry point now | Waiting | Rohit: add a "See how it works" link under Sign in? |
+| 6a | A1 | The sample family has no entry point now | Done | 11 Dec: "See how it works" link under Sign in on A1, opens A2. |
 
 ## C. Onboarding questions
 
