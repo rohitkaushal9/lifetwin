@@ -1,7 +1,7 @@
 # Home: 3 variations from the brief and every client comment (11 Dec)
 
 Figma: page 03, section "Orange / Home, 3 variations from brief + all comments (11 Dec)" (617:2231).
-Frames: V1 Calm cards (617:2232), V2 Swipe and arc (619:2231), V3 Full photo (621:2231).
+Frames: V1 Calm cards (617:2232), V2 Swipe and arc (619:2231), V3 Open score (621:2231).
 Screenshots: design/screenshots/500, 501, 502.
 
 ## Why this round
@@ -30,9 +30,9 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - Removed vs the old Home: tip row, "Craving something?" row, This week ring card, shopping summary (comment 35).
 
 ## How they differ
-| | V1 Calm cards | V2 Swipe and arc | V3 Full photo |
+| | V1 Calm cards | V2 Swipe and arc | V3 Open score |
 |---|---|---|---|
-| Up next | Photo card, splash photo left, text and Start cooking right | Swipeable photo cards, page dots, next card (a suggestion) peeks | Edge-to-edge top-down photo with three pinned labels, glass panel at the bottom |
+| Up next | Swipeable photo cards (same in all three) | Same | Same |
 | Score | Soft orange card, big number, track, three small value cards | Lifesum-style arc gauge with values under it | Open layout, very large number, track, three columns split by hairlines |
 | Meals | Compact summary row (same in all three) | Compact summary row | Compact summary row |
 | Feature tiles | Same three icon tiles after the score | Same | Same |
@@ -51,7 +51,9 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 | 39 | Images and icons | Vivid food photo with pinned glass labels, glass icon tiles |
 
 ## Rohit's picks so far (11 Dec)
-- Up next: V2's swipeable photo card (steaming pot photo, lab line pinned at the top, glass panel with time, name, Fits all 4 and a white button, next suggestion peeking on the right).
+- Up next: V2's swipeable photo card (steaming pot photo, lab line pinned at the top, glass panel with time, name, Fits all 4 and a white button, next suggestion peeking on the right). Now used in all three variations.
+- Up next card height reduced to 300 px (was 380); photo cropped lower so the food shows above a compact 104 px glass panel.
+- Today's meals row uses yogurt, vegetables and orange photos in all three, so no dish repeats the oats suggestion card.
 
 ## People colours
 - V1 uses the original strong colours Rohit likes (A #BF1760, J #2E4FC4, M #8E3BAA, R #B8741A, white initials, badge #D2521C), on the header and the "Fits all 4" row.
