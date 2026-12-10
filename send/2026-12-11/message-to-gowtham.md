@@ -2,17 +2,17 @@
 
 Figma file: https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp
 
-Everything for this send is in one board, "Orange / Onboarding / A. Entry" (rows: entry, onboarding questions, Home 3 options, Profile and family):
+Everything for this send is in one board, "Orange / Onboarding / A. Entry" laid out by user flow. Row 1, new user: 01 Get started, 02-06 questions, 07 Building your plan, 08 Create account, 09 Home (3 options). Row 2, other paths: returning user sign in, invited member, sample family, family from Profile:
 https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=269-1066
 Overview image: all-screens-overview.png
 
 | What | Figma link | Image |
 |---|---|---|
-| Home, 3 options | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=617-2231 | home-option-1.png, home-option-2.png, home-option-3.png |
-| Onboarding questions | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=270-1065 | onboarding-questions.png |
-| Profile and family | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=573-2094 | profile-family.png |
+| Home, 3 options | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=269-1066 | home-option-1.png, home-option-2.png, home-option-3.png |
+| Onboarding questions | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=269-1066 | onboarding-questions.png |
+| Profile and family | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=269-1066 | profile-family.png |
 
-Figma names: "Home option 1, arc and list", "Home option 2, bold cards", "Home option 3, soft white", in section "Orange / Home, 3 options (11 Dec)". Side-by-side image: home-3-options.png.
+Figma names: "Home option 1, arc and list", "Home option 2, bold cards", "Home option 3, soft white", in section "09 Home, 3 options" (end of row 1). Side-by-side image: home-3-options.png.
 
 ---
 
@@ -24,7 +24,7 @@ The new Home is ready in 3 options, plus the updated onboarding questions and th
 https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=269-1066
 
 Home (one screen after login):
-https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=617-2231
+https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=269-1066
 
 All 3 have the same content, only the look changes:
 - Greeting with the family switcher, bell and profile
@@ -49,11 +49,11 @@ Two things to check:
 - The orange dot on Health Connect in option 1 shows the "no device connected" state.
 
 Onboarding questions:
-https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=270-1065
+https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=269-1066
 All your earlier comments are applied (icon versions kept, privacy line removed, allergy checks removed from the loading screen, Apple and Google first on sign-in, wrong-password and signing-in states added).
 
 Family screens (now after login, from Profile, as you asked):
-https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=573-2094
+https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=269-1066
 Who's at your table, Add a person (by hand or invite by email), and Connect your health data.
 
 Food photos and the 3D icons are AI-generated placeholders for now.
