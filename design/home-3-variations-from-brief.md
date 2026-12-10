@@ -227,3 +227,5 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - Page dots beside the heading in V1, V3, V5 too (V1/V3 dots moved up from under the cards; cards now sit 20 px above the tab bar). V2 has no dots: its meals are a list, nothing to swipe.
 - Header icons (all 5): bell and profile redrawn with the same 1.5 px stroke and rounded ends as the tab bar icons (bell with a soft dome, clapper and small top stem; profile as a round head with curved shoulders). Notification badge has a 2 px white ring so it separates from the button. Close-up: design/screenshots/513-header-icons-3x.png
 - Score card padding (V5 and V4): 20 px on every side; label and big number share one left edge; progress bar (V5) sits on the bottom padding line; the three rings sit 20 px from the right with 12 px gaps and are centred vertically in the card.
+- Rohit removed V1 and V3 from Figma; V2, V4 and V5 remain.
+- Tab "Kitchen" renamed "Shop" with a shopping bag icon (1.5 px stroke) in V2, V4, V5. Tab bar is now Home, Meals, Scan, Ask, Shop. Shop still holds the shopping list and the stock at home (List / Stock tabs inside).
