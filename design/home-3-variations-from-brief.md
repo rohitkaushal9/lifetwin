@@ -108,3 +108,4 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
   - V2: glass card, 240 degree arc with 72 inside and "of 100", columns centred below the arc.
   - V3: no card, large 72, thin track, columns with hairlines.
 - Tiles: one grouped card with hairline dividers instead of three separate boxes (fewer boxes, Gowtham's "clumsy" comment). V1 and V3 use the photos as rounded thumbnails; V2 keeps the coloured icons in tinted circles.
+- Update (Rohit): week strip removed from all 3. Home shows only "Today, 10 Dec" with a chevron; tapping it opens the calendar sheet (week and month). Note: brief 6.2 lists a week strip on Home; Rohit chose the single date to keep Home calm, the week lives in the calendar sheet and the Plan tab.
