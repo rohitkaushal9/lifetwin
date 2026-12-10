@@ -220,3 +220,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - V4 feature icons: option C (white solid icons on pink, blue, indigo, orange gradient circles with a soft coloured shadow). V2 keeps option A.
 - "Your next meals" heading: 20 px Inter Semi Bold, -1% letter spacing, in all 5 (was 17 Medium). Sits between the greeting (24-30 px) and card titles (16-17 px), so the hierarchy stays clear.
 - Kitchen tab icon: basket replaced by a fridge (same 1.5 px stroke and colour) in all 5. The basket read as "Shop"; the fridge says "what we have at home", and the List tab inside Kitchen covers shopping.
+- Rohit did not like the fridge. Board "Kitchen icon options" next to the V4 card strip shows 4 options inside the real tab bar: A cooking pot, B chef hat, C grocery bag with leaf, D frying pan (design/screenshots/512-kitchen-icon-options.png). Fridge still in the screens until Rohit picks.
