@@ -251,3 +251,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 11 Dec: N5 photo version removed from the flow (Rohit: not needed), moved to Archive 571:2075. 06 Food allergies now shows only the colourful icon version.
 - 11 Dec: N3, N4, N5 selected state = white tile (no fill) with a 2 px border in that option's icon colour; badge keeps its soft tint. No more orange fill on selected options.
 - 11 Dec (correction): Rohit wants the fill kept. Selected state = soft tint of the icon colour (12%) + 1.5 px border in the icon colour + white badge. Applies to N3, N4, N5.
+- 11 Dec (final): selected option = white tile, 2 px border in the icon colour, icon circle keeps its colour tint (N3, N4, N5). D3 Reset password / email sent app icon now uses the same smiley mark as the other sign-in screens (was a small thin version).
