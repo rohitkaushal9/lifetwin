@@ -17,8 +17,9 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - Hierarchy. Primary: Up next (the next meal + Start cooking) and ticking meals as eaten.
   Secondary: today's score (Food, Activity, Sleep), whose view, date. Tertiary: feature tiles, bell, profile.
 - Order on screen (Rohit, 11 Dec): header, date, today's score, feature tiles, Up next, today's meals row, tab bar.
-- Feature tiles (Rohit, 11 Dec): four tiles right after the score, same in all three: Joyful Bites, Health Connect, Lab report, Meal Plan. Name only, no status line. Upgraded two-tone icons (light fill + orange accent + 1.5 px line) on a soft orange gradient disc with a white rim and inner shadow.
-- Today's meals row removed from Home; Meal Plan tile replaces it. Note: Meal Plan repeats the Plan tab (Rohit's call).
+- Feature tiles (Rohit, 11 Dec): three tiles right after the score, same in all three: Joyful Bites, Health Connect, Lab report (Meal Plan tile tried, then removed because it repeats the Plan tab). Name only, no status line. Upgraded two-tone icons (light fill + orange accent + 1.5 px line) on a soft orange gradient disc with a white rim and inner shadow.
+- Today's meals row removed from Home. Today's meals open from the Up next card or the Plan tab.
+- Footer (Rohit, 11 Dec): Home, Plan, Scan, Progress, Kitchen, plus Ask. Shop tab renamed Kitchen (basket icon); it covers the shopping list and the stock (pantry). Kitchen screen must open on two tabs at the top: List and Stock.
 
 ## Same in all three
 - Date: one compact line, "Today, 10 Dec" with a chevron, and a small ring per day showing how that day went. Tap opens the month view (comment 33).
