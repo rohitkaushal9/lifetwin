@@ -16,7 +16,7 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - Header kept exactly as Rohit approved (family row, bell with count, profile), only the colours moved to pastels.
 - Hierarchy. Primary: Up next (the next meal + Start cooking) and ticking meals as eaten.
   Secondary: today's score (Food, Activity, Sleep), whose view, date. Tertiary: feature tiles, bell, profile.
-- Order on screen: header, date, Up next, score, today's meals, feature tiles, tab bar.
+- Order on screen (Rohit, 11 Dec): header, date, today's score, Up next, today's meals, feature tiles, tab bar. Score sits right after the calendar.
 
 ## Same in all three
 - Date: one compact line, "Today, 10 Dec" with a chevron, and a small ring per day showing how that day went. Tap opens the month view (comment 33).
