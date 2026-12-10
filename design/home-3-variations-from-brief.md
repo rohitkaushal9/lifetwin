@@ -229,3 +229,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - Score card padding (V5 and V4): 20 px on every side; label and big number share one left edge; progress bar (V5) sits on the bottom padding line; the three rings sit 20 px from the right with 12 px gaps and are centred vertically in the card.
 - Rohit removed V1 and V3 from Figma; V2, V4 and V5 remain.
 - Tab "Kitchen" renamed "Shop" with a shopping bag icon (1.5 px stroke) in V2, V4, V5. Tab bar is now Home, Meals, Scan, Ask, Shop. Shop still holds the shopping list and the stock at home (List / Stock tabs inside).
+- 11 Dec: V2 score card now solid white (no glass), 24 px padding all round, 24 px gap arc to Food/Activity/Sleep row, columns centred in equal thirds.
