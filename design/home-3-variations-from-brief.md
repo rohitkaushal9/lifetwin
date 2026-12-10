@@ -206,3 +206,9 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
   - Icons redrawn as duotone, 28 px, 1.6 px stroke with a light colour fill: ice cream with a round scoop and waffle lines, watch with a pulse line, report with folded corner and lines, rising bars with an arrow.
   - Colours unchanged: pink Joyful Bites, blue Health Connect, indigo Lab report, orange Progress.
 - 3x close-up: design/screenshots/509-home-feature-icons-premium-3x.png
+- Rohit did not like the premium pass ("stroke is not same and it's basic"). V2 and V4 reverted to the earlier flat icons.
+- New board "Feature icon options" under V5 (design/screenshots/510-feature-icon-options.png). All icons drawn on one 24 grid, same size and same weight:
+  - A: even line icons, 1.6 px stroke on every icon.
+  - B: two-tone solid glyphs on the soft tint circles.
+  - C: white solid glyphs on a colour gradient circle with a soft coloured shadow.
+- Waiting for Rohit's pick before applying to V2 and V4.
