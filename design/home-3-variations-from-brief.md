@@ -121,3 +121,4 @@ Figma node 644:2242, next to V3. Screenshot design/screenshots/505-home-V4-bold-
 - V4 update (Rohit): feature circles now use the V4 orange theme instead of the cream photos: peach gradient disc, orange duotone line icon (ice cream cone, watch with pulse, report), same orange gradient ring.
 - V4 update (Rohit): feature circles use 3D frosted orange glass icons (ice cream cone, watch with pulse, clipboard with test tube) on peach. AI-generated with Figma AI (gpt-image-2.5-flare), saved in design/photos/gen-icon3d-*.png; disclose to the client with the other AI assets.
 - V4 update (Rohit): arrow buttons removed from the Up next cards; the whole card opens the meal.
+- V4 update (Rohit, "Browse by type" reference): features are now one white card with three small rounded-square tiles (64 px, radius 20, white inner edge, soft shadow) holding the 3D orange glass icons, small 12 px labels below. No heading added.
