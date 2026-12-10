@@ -949,3 +949,10 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - 10 Dec: Shop premium pass. All 204 product photos in the Shop section (lists, sheets, pantry, found list) swapped from grey-boxed photos to transparent cut-outs (design/photos/shop-cutout/*.png, made from shop/*.jpg with an edge flood fill; butter and cooked rice clipped to a soft ellipse). No grey base fill. Provenance added: Bananas row "6 for snacks, added by Jordan" (brief §6.4: items come from plan, scans or a family member). QA 454-456.
 
 - 10 Dec: S1 premium pass. List rows 64 -> 76 high, cut-outs 44 -> 56 with no box, text column moved to x 112, prices centred, section titles 20. Applied to S1, S1b, S5 (screens +156, now 1897) and behind the sheets on S3, S4, S4b, S7, S7b, S5b (fixed 844). Bananas cut-out cleaned; "2 cans, no salt, for stew and soup" -> "2 no-salt cans, stew and soup" so it clears the price. QA 457-459.
+
+### Onboarding entry after client comments (10 Dec)
+- Removed the splash (A0), all 6 welcome slides (A1 flat + cards) and the dark cinematic Get started. They are moved, not deleted, into section "Archive / removed after client review 10 Dec" (571:2075) on page 03.
+- The bright photo Get started (268:933) is now "A1 Get started (starting screen)", the first screen of the app.
+- The glass box around the buttons is removed (Anusha). The buttons sit on the image: orange Get started and a glass Sign in, both 358 x 56. The Privacy and Terms line comes from the old chosen screen.
+- The sample family is now "A2 See how it works / sample family" (284:596).
+- Open: the sample family has no entry point now, because "See how it works" was on the removed slides.
