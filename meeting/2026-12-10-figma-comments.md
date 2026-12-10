@@ -40,3 +40,26 @@ Shared by Rohit as screenshots. These come from Rohit's copy of the file, not fr
 | 15 | N3 What matters most (photos vs icons) | "the next screen with the icons is better than this" | Kept the icons version (renamed "N3 What matters most"). The photo version is in the Archive. |
 
 Note: N4 and N5 also have photo and icon versions. We are waiting for his comments on those before choosing.
+
+## Onboarding N3 to Sign in, Family, Health data (batch 3)
+
+| # | Screen | Who | Comment | Action (done 10 Dec) |
+|---|---|---|---|---|
+| 16 | N3 What matters most | Gowtham | "better but change the icons, colourful if possible" (sent a reference with a green look and coloured icons) | Each goal now has its own colour: a tinted badge with a duotone 1.5 px icon (amber, teal, rose, blue, green, violet, rust, pink). |
+| 17 | N4 photos vs icons | Gowtham | "the next screen with the icons is better" | Kept the icons version. The photo version is in the Archive. |
+| 18 | N4 icons | Gowtham | "change the icons, colourful; also give an option to add the preference" | Coloured icons as on N3, plus a dashed "Add your own" tile. |
+| 19 | C1 Building your plan | Gowtham | "no need to show the allergy checks" | Removed the allergy row and centred the content. |
+| 20 | C4 Plan taking longer | Gowtham | "the previous screen is better than this" | Moved to the Archive. Q3: the app still needs a state for when plan building fails. |
+| 21 | N6 Your plan is ready | Gowtham | "this screen is not needed here" | Moved to the Archive. The flow is now C1 Building, then D1 Create account. |
+| 22 | D1 Create account, D4 Check your email | Gowtham | "good to go" | No change. |
+| 23 | D2 Sign in | Gowtham | "logo looks different here" | Replaced it with the brand app icon from the splash (bold Smiling ü) on D2 and the D3 background. |
+| 24 | D2 Sign in | Gowtham | "no need to mention this week's plan" | Removed the subtitle on D2, D2 typing and the D3 background. |
+| 25 | D2 Sign in | Anusha | Apple and Google should come first | Apple and Google now sit at the top, then "or", then email and password. The order now matches D1. |
+| 26 | D3 Reset password, email sent | Gowtham | "good to go" | No change. |
+| 27 | D2 Sign in | Anusha | Add missing states: wrong password, "Signing in…" | New: "D2 Sign in / wrong password" (red field and inline message) and "D2 Sign in / signing in" (spinner, rest of the screen dimmed). |
+| 28 | F1 Who's at your table | Gowtham | Other profiles can be added after login; the next 3 screens belong in the profile section | F1, F2 and F3 moved to a new section "Orange / Profile / Family". Onboarding now ends at account creation. |
+| 29 | F1 foods and avoid | Gowtham | If these are for Alex, no need to show them again (they can be changed in the profile) | Follows from #28. When we redo Profile, F1 will only list people, not Alex's foods again. |
+| 30 | F2 Add a person | Anusha | Add a mockup for Invite by email | New: "F2 Add a person / invite by email (sheet)" with name, email, role and a "Send invite" button. |
+| 31 | H6 Health data | Anusha | Need a follow-up screen showing the uploaded records | New: "H7 Lab reports (uploaded)". The latest report shows each confirmed value and its range, followed by earlier reports. |
+
+Still open: N5 allergies has photo and icon versions but no comment yet. We expect icons, to match N3 and N4.
