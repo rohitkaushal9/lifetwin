@@ -222,3 +222,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - Kitchen tab icon: basket replaced by a fridge (same 1.5 px stroke and colour) in all 5. The basket read as "Shop"; the fridge says "what we have at home", and the List tab inside Kitchen covers shopping.
 - Rohit did not like the fridge. Board "Kitchen icon options" next to the V4 card strip shows 4 options inside the real tab bar: A cooking pot, B chef hat, C grocery bag with leaf, D frying pan (design/screenshots/512-kitchen-icon-options.png). Fridge still in the screens until Rohit picks.
 - Rohit picked B: Kitchen tab icon is the chef hat (1.5 px stroke, same colour) in all 5.
+- Tab "Plan" renamed "Meals" in all 5 (Rohit approved). Tab bar is now Home, Meals, Scan, Ask, Kitchen. Other screens and the dev notes should use "Meals" for this tab from now on.
