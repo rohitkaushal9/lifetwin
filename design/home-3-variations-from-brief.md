@@ -139,3 +139,9 @@ Figma node 650:2242 next to V4; its three Up next cards side by side in 651:2345
 - All 5 variations: feature row is now Joyful Bites, Health Connect, Lab report, Ask (4 columns). Header Ask button and floating Ask removed.
 - Ask icon matches each variation's style: ceramic photo (V1, V3), orange tinted circle + line icon (V2), orange glass 3D (V4), colourful 3D on white tile (V5).
 - Open: the brief wants Ask reachable from every screen. On Home it is the tile; other screens still need an entry (header ✦ or a small floating button) — to decide with Rohit.
+
+## Ask moved into the tab bar, Progress tab removed (11 Dec)
+- Rohit chose: tab bar is now Home, Plan, Scan (raised), Ask, Kitchen in all 5 variations. Ask has a sparkle icon in the same line style.
+- Ask tile removed from Home, so the feature row is back to 3 (Joyful Bites, Health Connect, Lab report), spread evenly.
+- Progress is reached by tapping the score card on Home.
+- To explain to Gowtham: the brief lists Progress as a main tab. We moved it behind the score card so Ask can be on every screen. If he wants Progress back as a tab, Ask needs another home.
