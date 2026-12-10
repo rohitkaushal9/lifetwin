@@ -87,3 +87,10 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - V1 and V3: one full-width photo card (tonight's stew) with a dark glass panel showing only "Tonight at 7:00 PM" and "Beef and pepper stew". Under it the list: Sautéed vegetables (Suggested for you, Add) and Oatmeal with orange (tomorrow 8:00 AM). 3 items in total, as the brief says.
 - V2: list only, now Tonight stew / Suggested vegetables with Add / Tomorrow oatmeal (yogurt row dropped to keep 3 items and show tonight's dinner, brief: "tonight's dinner 1 tap away").
 - Tapping the photo card or a row opens the meal detail, where Cook mode starts.
+
+## 11 Dec: Up next as swipe cards in V1 and V3 (Rohit)
+- Same photo card style for all 3 Up next items, swiped left to right: 1 Tonight at 7:00 PM, Beef and pepper stew; 2 Suggested for you, Sautéed vegetables, white Add button; 3 Tomorrow at 8:00 AM, Oatmeal with orange.
+- Cards 300 x 240, 12 px gap, the next card peeks in; page dots beside "Up next". The list under the card is gone.
+- Add only on the suggestion card (brief: "Suggested for you" ideas with an Add button). Dish name 19 px on every card so Add never touches it.
+- The three cards are also laid out side by side next to the screens ("Up next cards, swipe order") so the client can see cards 2 and 3.
+- V2 keeps the list.
