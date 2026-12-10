@@ -176,3 +176,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 ## V4 score: values inside the orange card (11 Dec)
 - Rohit: Food, Activity, Sleep moved from under the card into the orange card on the right, replacing the ring. Each is a label, value "80 / 100" and a thin white bar.
 - The white sheet around the card is gone; the score is now one orange card (358 x 146). Screen is 88 px shorter.
+- Then (Rohit): the bars became three small white rings like V5 (48 px, 5 px white stroke on a 30% white track, number inside, label below). Rohit likes the white stroke; keep it.
