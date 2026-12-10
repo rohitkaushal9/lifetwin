@@ -38,3 +38,23 @@ Each concept has an evening full scroll and a morning first screen. The morning 
 - Health data card: peach to apricot, orange heart icon.
 - Shop photo: regenerated on a warm apricot background (design/photos/gen-produce-splash-orange.png).
 Kept on purpose: green for "Fits everyone" and the eaten ticks (status), and the pastel person colours (each person needs their own colour).
+
+## Feedback check against every Home comment (10 Dec)
+
+| # | Client comment | A The plate | B Your day | C Cinematic |
+|---|---|---|---|---|
+| W1 | Very basic, not impressive | Product-shot bowl, dial, grain, one photo set | Colour field, big score, photo card | Full-bleed photo, sheet |
+| W3 | Use the references | Lifesum-style score ring, glass | Superpower-style big number, macro rings (green macros ref) | Food analyzer photos + glass |
+| 32 | Landing that shows every option | Tab bar (Home, Plan, Scan, Ask, Me) + Shop, Health data, Progress (This week card), Joyful Bites | Same, 2x2 grid | Same |
+| 33 | Calendar looks basic | Week strip with progress per day + calendar button | Week strip added (was missing) | Week card + calendar button |
+| 34 | Profile colours | Pastels | Pastels | Pastels |
+| 35 | Too clumsy | One focus: the plate | One focus: the score | One focus: the photo |
+| 36 | Lighter type, other ways to scroll and show values | Light numbers; dial and day bars | Swipe between people; rings | Sideways meal carousel; meal segments |
+| 37 | Transparent tab bar, better icons | Glass, orange active + dot | Same | Same |
+| 38 | Scores and trends (2 refs) | Dial + week bars | Big score + rings + trend line | Score + meal segments |
+| 39 | Fresh fruit photos, glass | Shop splash with glass label | Same | Same |
+| Rohit | No repeats | Dinner only in the hero | Dinner only in Up next | Dinner only in the hero |
+| Rohit | Orange-family gradients only | Yes | Yes | Yes |
+
+Not Home, still open: 16/18 icon recheck, 29 Profile foods, 31 H7 restyle, W2 own visual per module, and every screen after Home. These follow once Rohit picks a concept.
+Waiting on answers: 5a video or still, 6a "See how it works" link, 18a N5 allergies, Q3 plan-failure state, what the score measures.

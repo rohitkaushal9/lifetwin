@@ -15,7 +15,7 @@ Status key:
 |---|---|---|---|
 | W1 | "Looks very basic", "not very impressive" | Open | Applies to everything. Home v2 was rejected by Rohit. |
 | W2 | After screen 37 every screen looks the same and feels AI-made | Open | Each module needs its own main visual element. |
-| W3 | The references were not used | Open | Every new screen must show which reference it uses. |
+| W3 | The references were not used | Open | Every new screen must show which reference it uses. Home round 3 mapping: design/home-concepts-round3-premium.md. |
 | W4 | "Don't be in a rush" | Ongoing | Fewer screens, each with more depth. |
 | W5 | Make it better than the team's earlier apps | Open | Quality bar. |
 | W6 | Open to a call | Waiting | Use the call after the new Home direction is ready. |
@@ -76,13 +76,13 @@ Status key:
 | # | Comment | Status | Notes |
 |---|---|---|---|
 | 32 | A landing screen after login that shows every option (green hub reference) | Redo | v2 was rejected. Round 3 premium: 3 concepts, waiting for Rohit to pick (design/home-concepts-round3-premium.md). |
-| 33 | The calendar and date picker look fixed and basic, on Home and later screens | Redo | Round 3: week strip with day progress plus calendar button (A), week card (C). Still to do on Plan, Pick a day, Shop. |
+| 33 | The calendar and date picker look fixed and basic, on Home and later screens | Redo | Round 3: week strip with day progress plus calendar button (A and B), week card (C). Still to do on Plan, Pick a day, Shop. |
 | 34 | The four profile colours look odd | Redo | Pastels chosen. Must apply across the app. |
 | 35 | Overall too clumsy | Redo | |
 | 36 | Everything after Home is not good. Use the pastel reference for font style and size. Try other ways to scroll, go next and show values | Open | App-wide. Font decided: clean sans, lighter. |
 | 37 | Tab bar: transparent, with better icons | Redo | Round 3: light glass, orange active tab with dot, no black block. |
 | 38 | Spacing, scores and trends: 2 references (blue score, green macros) | Redo | Round 3: labelled score with See why, nutrient rings (B), week bars (A), meal segments (C). |
-| 39 | Images and icons: food analyzer reference (fresh fruit photos, glass) | Open | v2 used none of this. |
+| 39 | Images and icons: food analyzer reference (fresh fruit photos, glass) | Redo | Round 3: fresh produce photo on warm orange with a glass label on Shop; one top-down food photo set. |
 
 ## G. Not commented yet
 - Screens after Home (Plan and cook, Shop, Scan, Ask, Progress, Profile): he said "after this screen, all the rest are not good". They will be redone in the new direction after Home is approved.
