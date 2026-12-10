@@ -68,7 +68,7 @@ Status key:
 | # | Screen | Comment | Status | Notes |
 |---|---|---|---|---|
 | 28 | F1 to F3 | Other profiles get added after login; move to the profile section | Done | Moved to "Profile / Family". |
-| 29 | F1 | Don't show Alex's foods and allergies again | Open | Do this when Profile is redesigned. |
+| 29 | F1 | Don't show Alex's foods and allergies again | Done | 11 Dec: removed from F1 and from behind both Add a person sheets. |
 | 30 | F2 (Anusha) | Add an Invite by email mockup | Done | New sheet. |
 | 31 | H6 (Anusha) | Need a screen showing uploaded records | Done | New H7 Lab reports. Restyle with the new direction. |
 
