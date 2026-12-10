@@ -100,3 +100,11 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - V1 and V3: page dots moved under the cards, centred.
 - Note: Week opens the same place as the Plan tab; kept because Rohit asked for it.
 - Update: "Week >" removed again (Rohit agreed). It repeated the Plan tab and the brief does not ask for it.
+
+## 11 Dec: premium pass on date, score and tiles (all 3, same content)
+- Week strip: one frosted strip, full width. Each day shows its letter and date (7 to 13 Dec); past days have a thin progress ring, today is a filled orange circle, future days are quiet. Replaces the tiny loose rings.
+- Score, no nested boxes and no slider knob (the knob looked draggable):
+  - V1: soft peach card, 72 / 100, one thin gradient track, Food / Activity / Sleep as three columns with hairline dividers.
+  - V2: glass card, 240 degree arc with 72 inside and "of 100", columns centred below the arc.
+  - V3: no card, large 72, thin track, columns with hairlines.
+- Tiles: one grouped card with hairline dividers instead of three separate boxes (fewer boxes, Gowtham's "clumsy" comment). V1 and V3 use the photos as rounded thumbnails; V2 keeps the coloured icons in tinted circles.
