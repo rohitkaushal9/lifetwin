@@ -278,3 +278,9 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 11 Dec: option 4 switcher made compact (Rohit: "too much space"): white capsule 172x48 with four 34 px faces in 40 px tap areas, Alex selected with a 2.5 px orange ring, no name text; greeting "Good evening, Alex" above the date. Screenshot 525.
 - 11 Dec: option 4 greeting "Good evening, Alex" -> "Hi Alex" (my pick, Rohit asked what to write). Rule: own view "Hi Alex"; when another person is selected in the switcher the line reads "Viewing Maya". Options 1-3 still say "Good evening, Alex". Screenshot 525.
 - 11 Dec: option 4 greeting set to "On track, Alex" (3 words, Rohit). Rule for developers (copy to confirm with Gowtham): score 80+ "Great day, Alex"; 60-79 "On track, Alex"; below 60 "Keep going, Alex"; viewing someone else "Viewing Maya's day". Screenshot 525.
+- 11 Dec: score line on every Home option, 3 words, different wording per option (Rohit). Shown at score 72 / rule for 80+, 60-79, below 60:
+  - Option 1: "Looking great, Alex" / "Doing well, Alex" / "Small steps, Alex"
+  - Option 2: "Strong day, Alex" / "Nice progress, Alex" / "One step, Alex"
+  - Option 3: "Brilliant day, Alex" / "Steady day, Alex" / "Gentle start, Alex"
+  - Option 4: "Great day, Alex" / "On track, Alex" / "Keep going, Alex"
+  - Any option, viewing someone else: "Viewing Maya's day". Copy to confirm with Gowtham. Screenshot 503.
