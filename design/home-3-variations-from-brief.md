@@ -20,7 +20,7 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - Feature tiles (Rohit, 11 Dec): three tiles right after the score, same in all three: Joyful Bites, Health Connect, Lab report (Meal Plan tile tried, then removed because it repeats the Plan tab). Name only, no status line.
 - Tile images (Rohit, 11 Dec): V1 and V3 use real product photos on cream tiles (ice cream cone, smartwatch, lab report clipboard; AI-generated, files in design/photos/gen-tile-*.png). V2 uses Gowtham's favourite icon style from the N4 eating screen: light tinted circle with a darker line icon in the same colour (Joyful Bites pink #FCE7F3/#DB2777, Health Connect blue #DEE8FD/#2563EB, Lab report indigo #E5E4FC/#4F46E5).
 - Today's meals row removed from Home. Today's meals open from the Up next card or the Plan tab.
-- Footer (Rohit, 11 Dec): Home, Plan, Scan, Progress, Kitchen, plus Ask. Shop tab renamed Kitchen (basket icon); it covers the shopping list and the stock (pantry). Kitchen screen must open on two tabs at the top: List and Stock.
+- Footer (Rohit, 11 Dec): full-width glass bar with Home, Plan, raised Scan, Progress, Kitchen; Ask is a dark round button floating above the bar on the right (the layout Rohit liked from the first Home). Shop tab renamed Kitchen (basket icon); it covers the shopping list and the stock (pantry). Kitchen screen must open on two tabs at the top: List and Stock.
 
 ## Same in all three
 - Date: one compact line, "Today, 10 Dec" with a chevron, and a small ring per day showing how that day went. Tap opens the month view (comment 33).
