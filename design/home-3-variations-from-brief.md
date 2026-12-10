@@ -16,7 +16,8 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - Header kept exactly as Rohit approved (family row, bell with count, profile), only the colours moved to pastels.
 - Hierarchy. Primary: Up next (the next meal + Start cooking) and ticking meals as eaten.
   Secondary: today's score (Food, Activity, Sleep), whose view, date. Tertiary: feature tiles, bell, profile.
-- Order on screen (Rohit, 11 Dec): header, date, today's score, Up next, today's meals, feature tiles, tab bar. Score sits right after the calendar.
+- Order on screen (Rohit, 11 Dec): header, date, today's score, feature tiles, Up next, today's meals row, tab bar.
+- Feature tiles (Rohit, 11 Dec): Joyful Bites, Health Connect, Lab report sit right after the score, same in all three. Short content: a larger orange icon in a soft circle and the name on one line, no status line.
 
 ## Same in all three
 - Date: one compact line, "Today, 10 Dec" with a chevron, and a small ring per day showing how that day went. Tap opens the month view (comment 33).
@@ -34,7 +35,7 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 | Up next | Photo card, splash photo left, text and Start cooking right | Swipeable photo cards, page dots, next card (a suggestion) peeks | Edge-to-edge top-down photo with three pinned labels, glass panel at the bottom |
 | Score | Soft orange card, big number, track, three small value cards | Lifesum-style arc gauge with values under it | Open layout, very large number, track, three columns split by hairlines |
 | Meals | Compact summary row (same in all three) | Compact summary row | Compact summary row |
-| Feature tiles | Three glass tiles | One glass list with chevrons | Swipe row of glass tiles |
+| Feature tiles | Same three icon tiles after the score | Same | Same |
 | Feels | Calmest, closest to a classic app | Most interactive, best answer to "different ways to scroll" | Most premium, food-first, closest to the analyzer reference |
 
 ## Comment coverage (Home, 32 to 39)
@@ -54,8 +55,7 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - V2 and V3 use the pastels (Gowtham's comment 34 said the strong ones look odd). Show both so the client can choose.
 
 ## Placeholders to confirm
-72, 80, 64, 70, Protein 32 g, 2 veg servings, 40 min, "Healthier swaps", "Connected" / "Apple Health connected",
-"Confirmed 2 Dec", the lab line, "Overnight oats with orange" (V2 suggestion). What the score measures is still not decided.
+72, 80, 64, 70, Protein 32 g, 2 veg servings, 40 min, the lab line, "Overnight oats with orange" (V2 suggestion). What the score measures is still not decided.
 
 ## Still open
 - Family values per person (brief "family cards"): left out to keep the approved header as is. Options: thin progress ring on each header avatar, or a row in Progress.
