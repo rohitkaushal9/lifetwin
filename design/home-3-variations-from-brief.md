@@ -70,3 +70,9 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 ## Still open
 - Family values per person (brief "family cards"): left out to keep the approved header as is. Options: thin progress ring on each header avatar, or a row in Progress.
 - Morning version, month view sheet, child view (Maya: no calorie numbers, kid wording), first-day and no-lab states: after Rohit picks a variation.
+
+## 11 Dec: V2 Up next carousel removed (Rohit)
+- V2 no longer has the photo carousel (tonight's stew card and the peeking oats card). Up next is now only the list card: Oatmeal with orange (tomorrow 8:00 AM), Sautéed vegetables (suggested, Add), Yogurt with raspberries (tomorrow 3:30 PM).
+- This also clears the oats repeat between the carousel and the list.
+- Open: tonight's dinner (7:00 PM stew) is no longer on V2's Home. Option: add it as the first list row.
+- V1 and V3 keep the carousel.
