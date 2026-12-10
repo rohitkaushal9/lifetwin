@@ -219,3 +219,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - "Up next" renamed "Your next meals" in all 5 variations (Rohit asked for a three-word line). Plain and accurate: covers tonight, the suggestion and tomorrow. Alternatives offered: "Coming up next", "On your plate".
 - V4 feature icons: option C (white solid icons on pink, blue, indigo, orange gradient circles with a soft coloured shadow). V2 keeps option A.
 - "Your next meals" heading: 20 px Inter Semi Bold, -1% letter spacing, in all 5 (was 17 Medium). Sits between the greeting (24-30 px) and card titles (16-17 px), so the hierarchy stays clear.
+- Kitchen tab icon: basket replaced by a fridge (same 1.5 px stroke and colour) in all 5. The basket read as "Shop"; the fridge says "what we have at home", and the List tab inside Kitchen covers shopping.
