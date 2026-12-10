@@ -63,3 +63,18 @@ Note: N4 and N5 also have photo and icon versions. We are waiting for his commen
 | 31 | H6 Health data | Anusha | Need a follow-up screen showing the uploaded records | New: "H7 Lab reports (uploaded)". The latest report shows each confirmed value and its range, followed by earlier reports. |
 
 Still open: N5 allergies has photo and icon versions but no comment yet. We expect icons, to match N3 and N4.
+
+## Home (H1 Home / Alex, H2 first day), batch 4. Biggest change so far
+
+| # | Where | Comment (Gowtham) | What it means |
+|---|---|---|---|
+| 32 | H1, top | After login we need a landing screen that shows every option the app has. Reference: a green app with a greeting, a hero food image with a score ring (59), a tip, a metric row, then a grid of feature tiles (Meal plan, Stock and shop, Scan, Health connect, Progress, Joyful Bites). | Home becomes a hub: today's score, then one tile per module. |
+| 33 | H1 week strip | The calendar and date picker here and on later screens are fixed and look very basic. | Replace the 7-day pill strip everywhere with a better date control. |
+| 34 | Your table today | The four profile colours are too odd. | New person palette for Alex, Jordan, Maya and Ray. |
+| 35 | H1 and H2 | The overall screen looks too clumsy. | Too many cards and sizes, so it needs a calmer hierarchy. |
+| 36 | H1 bottom | Everything after this screen is not good. Use the reference (soft pastel gradient, "Sync your device", "Choose your perfect session") for font style and size across the app. Consider different ways to scroll, go next and show values. | App-wide type change: lighter and smaller. Use carousels, sliders and segmented values instead of stacked cards. |
+| 37 | Tab bar | We asked for these to be transparent, and they need better icons. | Glass tab bar and a new icon set. |
+| 38 | Up next | For spacing, scores and trends, see 2 references: a blue gradient with a big "0 / 1000" score and small nutrient cards, and a green Lifesum-style screen with macro bars and meal rows with +. | Score and macro display patterns. |
+| 39 | Your table today | For images and icons, see the reference: "Your Smart Food Analyzer", with fresh fruit splash photos and glass panels. | Food photos as hero objects with glass UI on top. |
+
+Note: the client is now asking for a score and trends, which overrides our earlier "no dashboard stat cards" rule for this app. We still keep it calm: one hero score, not a wall of meters.
