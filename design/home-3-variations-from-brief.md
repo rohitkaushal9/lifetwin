@@ -169,3 +169,6 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 12 px from the "Up next" heading to its content; 12 px from cards to page dots.
 - 24 px from the last content to the tab bar.
 - For developers: use these as fixed tokens (space-8, space-12, space-16, space-20, space-24).
+
+## V5 avatars in the strong colours (11 Dec)
+- Rohit: V5 uses the same family colours as V1 (deep pink Alex with orange ring, blue Jordan, purple Maya, mustard Ray, white initials). V2, V3, V4 keep the pastel faces.
