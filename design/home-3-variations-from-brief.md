@@ -157,3 +157,6 @@ Figma node 650:2242 next to V4; its three Up next cards side by side in 651:2345
 
 ## Header avatars closer (11 Dec)
 - All 5 variations: family faces now sit 4 px apart (Alex 48 px with ring, others 40 px).
+
+## V4 score ring arrow removed (11 Dec)
+- The arrow in the ring came from the green reference (an "open" button). Progress now has its own tile, so the arrow repeated it. Removed the arrow and its centre disc; the ring stays as a plain 72% ring.
