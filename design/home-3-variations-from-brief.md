@@ -94,3 +94,8 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - Add only on the suggestion card (brief: "Suggested for you" ideas with an Add button). Dish name 19 px on every card so Add never touches it.
 - The three cards are also laid out side by side next to the screens ("Up next cards, swipe order") so the client can see cards 2 and 3.
 - V2 keeps the list.
+
+## 11 Dec: "Week >" link beside Up next (Rohit, from his old app)
+- All 3 variations: plain orange "Week" with a chevron at the right of the "Up next" heading. Opens the week view in Plan. No pill, no caps.
+- V1 and V3: page dots moved under the cards, centred.
+- Note: Week opens the same place as the Plan tab; kept because Rohit asked for it.
