@@ -150,3 +150,7 @@ Figma node 650:2242 next to V4; its three Up next cards side by side in 651:2345
 - Rohit: Progress goes in the feature row as the 4th tile. Row is now Joyful Bites, Health Connect, Lab report, Progress in all 5 variations.
 - Tab bar stays Home, Plan, Scan, Ask, Kitchen. So Progress is on Home (tile) and Ask is in the bar: each feature appears once.
 - Icon matches each variation: ceramic chart photo (V1, V3), orange tinted circle + line chart (V2), orange glass chart (V4), colourful 3D chart on white tile (V5).
+
+## V5 background from H1 Home (11 Dec)
+- Rohit: V5 uses the same background as the old H1 Home / Alex: cream base (#F6F1EA) with a soft peach glow top right and a light coral glow top left, fading to cream about a third of the way down.
+- Gradient copied from H1 and rescaled for V5's shorter frame (914 vs 1467 px), so the glow is the same size on screen.
