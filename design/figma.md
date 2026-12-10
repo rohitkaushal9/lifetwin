@@ -989,3 +989,4 @@ Section 608:2308 on page 03: O1 Family table 608:2309, O2 Day timeline 608:2419,
 - Section 617:2231 "Orange / Home, 3 variations from brief + all comments (11 Dec)": V1 Calm cards 617:2232, V2 Swipe and arc 619:2231, V3 Full photo 621:2231.
 - Uses existing photos only (no new AI images this round): stew splash, stew pot, stew top-down, oatmeal splash, oatmeal, vegetables, yogurt, produce splash. The splash and top-down images were AI-generated earlier and are listed above.
 - Superseded: 608:2308 (5 original concepts), 606:2253 (5 reference variations), 602:2232 (round 4 hub).
+- 11 Dec AI images (Figma AI, gpt-image): tile photos for Home: ice cream cone, smartwatch, lab report clipboard (design/photos/gen-tile-*.png). Disclose to the client with the other AI assets.
