@@ -74,7 +74,7 @@ Status key:
 
 ## F. Home and the visual system (applies to every screen)
 
-History: v2 (rejected by Rohit), round 2 (3 concepts), round 3 premium (rejected by Rohit: the old dashboard restyled, plus an invented tick dial). Round 4 is the approved direction: a one-screen hub built from the client's green hub reference. Details: design/home-round4-hub.md. Figma section "Orange / Home round 4, hub from client references" (602:2232): evening 602:2233, morning 603:413. Screenshots 480, 481.
+History: v2 (rejected by Rohit), round 2 (3 concepts), round 3 premium (rejected by Rohit: the old dashboard restyled, plus an invented tick dial). Round 4 is the approved direction: a one-screen hub built from the client's green hub reference. Details: design/home-round4-hub.md. Then 5 variations of the dashboard for Gowtham to pick from, each from one of his references (design/dashboard-5-variations.md, section 606:2253, screenshots 490-494). Figma section "Orange / Home round 4, hub from client references" (602:2232): evening 602:2233, morning 603:413. Screenshots 480, 481.
 
 | # | Comment | Status | How round 4 answers it |
 |---|---|---|---|

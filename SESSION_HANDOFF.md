@@ -115,8 +115,10 @@ Figma file qvH53SF8CMtOV3EklOPoGp, page "03 Screens, states and Play Store".
 
 **Client feedback:** every comment is in meeting/client-feedback-checklist.md with a status. Onboarding, account and family comments are done. Home round 4 is ready for the client (design/home-round4-hub.md, section 602:2232, screenshots 480-481).
 
+**Dashboard for the client:** 5 variations in section 606:2253 (design/dashboard-5-variations.md, screenshots 490-494).
+
 **Next:**
-1. Rohit confirms the placeholder numbers on the hub, copies the section to his Figma file and sends it to Gowtham.
+1. Rohit confirms the placeholder numbers, copies the 5 variations section to his Figma file and sends it to Gowtham to pick one.
 2. Design the calendar that the hub's calendar button opens (comment 33) and the score explanation.
 3. After Gowtham approves the hub: redo each module in the same way (one reference per module, its own main visual, comment W2): Meal plan, Shop, Scan, Ask, Progress, Profile. Then restyle H7 Lab reports and the invite sheet, apply pastel people app-wide, recheck N3/N4 icons.
 4. Waiting on answers: video or still on Get started (5a), "See how it works" link (6a), N5 allergies comment (18a), plan-failure state (Q3), what the score measures.
