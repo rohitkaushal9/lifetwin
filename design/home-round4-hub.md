@@ -21,3 +21,6 @@ Rohit: the client did not like the old dashboard because it looks AI-made, and r
 
 One screen, no scroll. No dial, no extra sections, no labels of my own.
 Placeholders to confirm: 72/100, 48 g, 21 g, 6.2k, 7.2 h, tile sub-lines.
+
+## Morning version (frame 603:413, screenshot 481)
+Same layout. Hero shows breakfast (oatmeal bursting out of the bowl), the ring shows 84/100 "Yesterday on plan", the glass row says Breakfast, 8:00 AM. Values show today so far: Protein 0 g, Fiber 0 g, Steps 0.4k, Sleep 7.2 h (last night). The Scan tile uses the yogurt photo so oatmeal is not shown twice.

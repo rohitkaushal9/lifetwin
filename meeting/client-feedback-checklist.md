@@ -75,7 +75,7 @@ Status key:
 
 | # | Comment | Status | Notes |
 |---|---|---|---|
-| 32 | A landing screen after login that shows every option (green hub reference) | Redo | v2 was rejected. Round 3 premium: 3 concepts, waiting for Rohit to pick (design/home-concepts-round3-premium.md). |
+| 32 | A landing screen after login that shows every option (green hub reference) | Redo | v2 was rejected. Round 3 rejected by Rohit (old dashboard restyled). Round 4: one-screen hub from the client's green hub reference, evening and morning, approved by Rohit for this direction (design/home-round4-hub.md). |
 | 33 | The calendar and date picker look fixed and basic, on Home and later screens | Redo | Round 3: week strip with day progress plus calendar button (A and B), week card (C). Still to do on Plan, Pick a day, Shop. |
 | 34 | The four profile colours look odd | Redo | Pastels chosen. Must apply across the app. |
 | 35 | Overall too clumsy | Redo | |
