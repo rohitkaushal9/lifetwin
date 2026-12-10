@@ -76,3 +76,8 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - This also clears the oats repeat between the carousel and the list.
 - Open: tonight's dinner (7:00 PM stew) is no longer on V2's Home. Option: add it as the first list row.
 - V1 and V3 keep the carousel.
+
+## 11 Dec: "See how it works" removed (Rohit)
+- The link was my addition (from the ZOE "How you earn points" idea); neither the brief nor Gowtham asked for it. Removed from V1, V2 and V3.
+- For the developers: the whole score card is tappable and opens Progress, where the Food / Activity / Sleep breakdown explains the number (brief gap #10, non-judgmental score).
+- V2 score card tightened by 25 px to close the gap the link left.
