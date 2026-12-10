@@ -981,3 +981,6 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 
 ### Dashboard, 5 variations for Gowtham (10 Dec)
 Section 606:2253 on page 03. V1 Hub 606:2254 (green hub ref), V2 Big score 606:2358 (blue score ref), V3 Macros and meals 606:2455 (Lifesum ref), V4 Food photo with glass 606:2588 (food analyzer ref), V5 Carousel 606:2675 (pastel font ref). Shared header, Home/Ask/Me glass bar, 6 modules on every screen, no repeats. QA fixes: V2 dish name clear of the button, V4 photo moved below the header with a fade, V5 peek card shows no cut text, module names written in full. Notes: design/dashboard-5-variations.md. Screenshots 490-494.
+
+### Dashboard, 5 original concepts (10 Dec)
+Section 608:2308 on page 03: O1 Family table 608:2309, O2 Day timeline 608:2419, O3 Module stack 608:2517, O4 The plate 608:2618, O5 Meal stories 608:2722. Rohit's own ideas that meet the client's needs; the reference-based set 606:2253 is the backup. QA fixes: O1 spacing under Maya's seat and a "Day on plan" label, O2 and O4 dish names clear of the button. Notes: design/dashboard-5-original-concepts.md. Screenshots 495-499.
