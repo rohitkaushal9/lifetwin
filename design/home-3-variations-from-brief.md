@@ -49,6 +49,10 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 | 38 | Spacing, scores, trends | ZOE/Lifesum score patterns, Lifesum meal rows, more air |
 | 39 | Images and icons | Vivid food photo with pinned glass labels, glass icon tiles |
 
+## People colours
+- V1 uses the original strong colours Rohit likes (A #BF1760, J #2E4FC4, M #8E3BAA, R #B8741A, white initials, badge #D2521C), on the header and the "Fits all 4" row.
+- V2 and V3 use the pastels (Gowtham's comment 34 said the strong ones look odd). Show both so the client can choose.
+
 ## Placeholders to confirm
 72, 80, 64, 70, Protein 32 g, 2 veg servings, 40 min, "Healthier swaps", "Connected" / "Apple Health connected",
 "Confirmed 2 Dec", the lab line, "Overnight oats with orange" (V2 suggestion). What the score measures is still not decided.
