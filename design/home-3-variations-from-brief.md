@@ -264,3 +264,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 11 Dec: option 3 white score card: same health texture in faint orange (heartbeat line along the bottom, spike between the progress bar and the Food ring, 22%; four pulse rings from the top-right, 12% to 4.5%). Layer "Texture" in 650:2272. Screenshot 524.
 - 11 Dec: heartbeat line on option 2 and 3 score cards now fades out at both ends (gradient stroke), so the rounded corners no longer cut it.
 - 11 Dec: pulse rings removed from the score card texture on options 2 and 3 (Rohit); only the heartbeat line stays.
+- 11 Dec: option 3 score card gets a 1.5 px inside stroke in brand orange #F26A21 at 45% (Rohit).
