@@ -47,7 +47,7 @@ Status key:
 | 16 | N3 | Change the icons, use colourful icons (green reference) | Redo | Coloured duotone made. Recheck against the reference once the new visual direction is set. |
 | 17 | N4 Way you like to eat | Icons version is better | Done | |
 | 18 | N4 | Colourful icons, plus an option to add your own | Redo | "Add your own" tile made. Icons need the same recheck as row 16. |
-| 18a | N5 Food allergies | Photo version passed by Rohit 11 Dec; icon version made colourful like N4 | Ready for client | Both versions kept for Gowtham to pick. Icons: own tint + duotone colour per allergen. |
+| 18a | N5 Food allergies | Icon version only (Rohit 11 Dec: photo version not needed) | Ready for client | Colourful duotone icons like N4. Photo version moved to the Archive. |
 | 19 | C1 Building your plan | Don't show the allergy checks | Done | |
 | 20 | C4 Plan taking longer | The previous screen is better | Done | Archived. Q3: we still need a state for when the plan fails. |
 | 21 | N6 Your plan is ready | Not needed here | Done | Archived. |
