@@ -132,3 +132,4 @@ Figma node 650:2242 next to V4; its three Up next cards side by side in 651:2345
 - Up next: tall white cards that scroll sideways. Time or "Suggested for you" on top, dish name in bold, a large round plate below; the suggestion card has an orange Add button.
 - Same header and footer as V2 (pastel faces, glass tab bar, floating Ask).
 - V5 update: feature tiles spread evenly across the width (72 px, labels centred). Left-aligned looked unfinished with only 3 items.
+- V5 update (Rohit): tiles now match the reference: white rounded-square tiles with small colourful 3D icons inside (two-scoop ice cream cone, coral smartwatch with heart and pulse, clipboard with chart and blood tube). Figma AI images, files design/photos/gen-icon3d-colour-*.png.
