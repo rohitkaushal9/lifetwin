@@ -224,3 +224,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - Rohit picked B: Kitchen tab icon is the chef hat (1.5 px stroke, same colour) in all 5.
 - Tab "Plan" renamed "Meals" in all 5 (Rohit approved). Tab bar is now Home, Meals, Scan, Ask, Kitchen. Other screens and the dev notes should use "Meals" for this tab from now on.
 - V4: page dots (active pill + 2 dots, 36 x 6) on the right of the "Your next meals" heading, vertically centred on it. They show there are 3 cards to swipe.
+- Page dots beside the heading in V1, V3, V5 too (V1/V3 dots moved up from under the cards; cards now sit 20 px above the tab bar). V2 has no dots: its meals are a list, nothing to swipe.
