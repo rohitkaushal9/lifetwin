@@ -178,3 +178,7 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - The white sheet around the card is gone; the score is now one orange card (358 x 146). Screen is 88 px shorter.
 - Then (Rohit): the bars became three small white rings like V5 (48 px, 5 px white stroke on a 30% white track, number inside, label below). Rohit likes the white stroke; keep it.
 - Then (Rohit): white sheet put back around the orange card (8 px padding, radius 32 outside / 26 inside). Rings stay inside the orange card.
+
+## V4 feature row from V2 (11 Dec)
+- Rohit: V4 now uses V2's feature row (white card, tinted circles with line icons: pink Joyful Bites, blue Health Connect, indigo Lab report, orange Progress; thin dividers). The orange glass 3D icons are no longer used in V4.
+- Labels set to 11 px in V2 and V4 so "Health Connect" no longer touches the dividers.
