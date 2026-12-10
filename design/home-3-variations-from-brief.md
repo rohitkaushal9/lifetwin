@@ -131,3 +131,4 @@ Figma node 650:2242 next to V4; its three Up next cards side by side in 651:2345
 - Features: three small rounded-square tiles with the 3D orange glass icons, sitting on the background (no card), labels below.
 - Up next: tall white cards that scroll sideways. Time or "Suggested for you" on top, dish name in bold, a large round plate below; the suggestion card has an orange Add button.
 - Same header and footer as V2 (pastel faces, glass tab bar, floating Ask).
+- V5 update: feature tiles spread evenly across the width (72 px, labels centred). Left-aligned looked unfinished with only 3 items.
