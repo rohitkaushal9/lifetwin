@@ -249,3 +249,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 11 Dec: A1 logo lockup fixed. Mark was small (15x17 visible), thin (1.5 stroke vs bold wordmark) and sat ~3 px above the text. Now scaled 1.3x, smile stroke 2.4, mark sits on the wordmark baseline, 8 px gap, lockup centred. Logo frame auto layout turned off to hold the baseline alignment.
 - 11 Dec: N5 photo version passed (Rohit). N5 icons version now colourful duotone like N4: Peanuts amber, Tree nuts brown, Shellfish rose, Fish blue, Dairy teal, Gluten wheat, Eggs violet, Soy green, Sesame lime, No food allergies slate.
 - 11 Dec: N5 photo version removed from the flow (Rohit: not needed), moved to Archive 571:2075. 06 Food allergies now shows only the colourful icon version.
+- 11 Dec: N3, N4, N5 selected state = white tile (no fill) with a 2 px border in that option's icon colour; badge keeps its soft tint. No more orange fill on selected options.
