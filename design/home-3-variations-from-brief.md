@@ -172,3 +172,7 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 
 ## V5 avatars in the strong colours (11 Dec)
 - Rohit: V5 uses the same family colours as V1 (deep pink Alex with orange ring, blue Jordan, purple Maya, mustard Ray, white initials). V2, V3, V4 keep the pastel faces.
+
+## V4 score: values inside the orange card (11 Dec)
+- Rohit: Food, Activity, Sleep moved from under the card into the orange card on the right, replacing the ring. Each is a label, value "80 / 100" and a thin white bar.
+- The white sheet around the card is gone; the score is now one orange card (358 x 146). Screen is 88 px shorter.
