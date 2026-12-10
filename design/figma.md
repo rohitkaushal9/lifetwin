@@ -1001,3 +1001,4 @@ Section 608:2308 on page 03: O1 Family table 608:2309, O2 Day timeline 608:2419,
 
 ### AI images, Progress icons (11 Dec)
 - 3 Figma AI images for the Progress tile: colourful 3D chart (design/photos/gen-icon3d-colour-progress.png, node 662:412), orange glass (gen-icon3d-glass-progress.png, 662:413), orange ceramic (gen-icon3d-ceramic-progress.png, 662:414). Disclose to client as AI-generated.
+- gen-icon3d-colour-lab-v2.png, gen-icon3d-colour-progress-v2.png (11 Dec, Figma AI) - V5 Lab report and Progress tiles. Disclose to client.
