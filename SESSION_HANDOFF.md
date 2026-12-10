@@ -2,6 +2,13 @@
 
 Read this first in a new session. Last updated: 10 Dec 2026 (night). Start with "Pick up here (10 Dec, night)" at the end.
 
+## Pick up here (11 Dec)
+- Home main set is now 3 variations built from the brief + every Home comment: Figma 617:2231, notes design/home-3-variations-from-brief.md, screenshots 500-502.
+- Rule from Rohit: Gowtham's green "Howdy, Gowtham" screen is his old app. It only means "Home must reach every feature". Never copy its layout or look. Follow the brief, then the comments, then use references for style.
+- Rohit approved: header as is (pastel colours), every feature once (tab bar Home/Plan/Scan/Progress/Shop, Ask beside, tiles Joyful Bites/Health Connect/Lab report), Up next primary, score secondary.
+- Next: Rohit picks V1, V2 or V3; then morning version, month view, child view, first-day and no-lab states. Open: family values per person.
+- Rohit wants to go step by step and give input before each build.
+
 ## How to start the next session
 Paste this into Claude Code:
 

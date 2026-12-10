@@ -94,3 +94,7 @@ Placeholders to confirm before sending: 72/100, 84/100, 48 g, 21 g, 6.2k, 7.2 h,
 
 ## G. Not commented yet
 - Screens after Home (Plan and cook, Shop, Scan, Ask, Progress, Profile): he said "after this screen, all the rest are not good". They will be redone in the new direction after Home is approved.
+
+
+## Update 11 Dec: Home rebuilt from the brief
+Rohit rejected the earlier rounds for following Gowtham's old app. New main set: 3 variations built from the brief and every Home comment, see design/home-3-variations-from-brief.md (Figma 617:2231). Comments 32 to 39 are answered there; status stays Ready for client once Rohit picks one. The 5 original concepts (608:2308) and 5 reference variations (606:2253) are superseded.

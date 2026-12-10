@@ -1,0 +1,58 @@
+# Home: 3 variations from the brief and every client comment (11 Dec)
+
+Figma: page 03, section "Orange / Home, 3 variations from brief + all comments (11 Dec)" (617:2231).
+Frames: V1 Calm cards (617:2232), V2 Swipe and arc (619:2231), V3 Full photo (621:2231).
+Screenshots: design/screenshots/500, 501, 502.
+
+## Why this round
+Rohit: earlier rounds followed Gowtham's old app (the green "Howdy, Gowtham" screen). That screenshot only tells us
+Home must reach every feature. It is not a look or layout to copy. This round follows the brief (section 6.2 Daily loop,
+section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for style.
+
+## Agreed with Rohit before designing
+- Every feature is reachable, and each appears once on the screen.
+  Tab bar: Home, Plan, Scan, Progress, Shop. Ask: glass button beside the bar.
+  Home tiles: Joyful Bites, Health Connect, Lab report. Family: header switcher.
+- Header kept exactly as Rohit approved (family row, bell with count, profile), only the colours moved to pastels.
+- Hierarchy. Primary: Up next (the next meal + Start cooking) and ticking meals as eaten.
+  Secondary: today's score (Food, Activity, Sleep), whose view, date. Tertiary: feature tiles, bell, profile.
+- Order on screen: header, date, Up next, score, today's meals, feature tiles, tab bar.
+
+## Same in all three
+- Date: one compact line, "Today, 10 Dec" with a chevron, and a small ring per day showing how that day went. Tap opens the month view (comment 33).
+- Up next: tonight's meal photo with glass labels pinned to the food, including the lab reason
+  ("Less salt for Ray, from the 2 Dec lab report") so the brief's lab link is visible (brief 6.9, comment 39).
+- Score: 72 / 100 with Food, Activity and Sleep, plus "See how it works" (brief 6.2 and gap 10, comment 38).
+- Today's meals: Lifesum-style rows with a tick for eaten and + to mark eaten. Tonight's meal is not listed again. No calories anywhere.
+- Glass tab bar with one new line-icon set, filled orange icon for the active tab, slimmer Scan circle inside the bar (comment 37).
+- Inter, lighter and smaller type (comment 36). Soft orange wash only. Pastel people (comment 34).
+- Removed vs the old Home: tip row, "Craving something?" row, This week ring card, shopping summary (comment 35).
+
+## How they differ
+| | V1 Calm cards | V2 Swipe and arc | V3 Full photo |
+|---|---|---|---|
+| Up next | Photo card, splash photo left, text and Start cooking right | Swipeable photo cards, page dots, next card (a suggestion) peeks | Edge-to-edge top-down photo with three pinned labels, glass panel at the bottom |
+| Score | Soft orange card, big number, track, three small value cards | Lifesum-style arc gauge with values under it | Open layout, very large number, track, three columns split by hairlines |
+| Meals | One card with hairline rows | Separate cards per meal | Rows on the page, no card |
+| Feature tiles | Three glass tiles | One glass list with chevrons | Swipe row of glass tiles |
+| Feels | Calmest, closest to a classic app | Most interactive, best answer to "different ways to scroll" | Most premium, food-first, closest to the analyzer reference |
+
+## Comment coverage (Home, 32 to 39)
+| # | Comment | Answer in all three |
+|---|---|---|
+| 32 | Landing screen shows every option | Tab bar + Ask + 3 tiles + family switcher = every feature, none twice |
+| 33 | Calendar is fixed and basic | Compact date line with day rings, opens a month view |
+| 34 | Profile colours odd | Pastel circles with dark initials |
+| 35 | Too clumsy | One hero, fewer boxes, extras removed |
+| 36 | Font style and size, ways to scroll | Inter light/regular/medium, smaller; carousel (V2), swipe tiles (V3), tracks and arcs |
+| 37 | Transparent tab bar, better icons | Glass bar and Ask, one icon set |
+| 38 | Spacing, scores, trends | ZOE/Lifesum score patterns, Lifesum meal rows, more air |
+| 39 | Images and icons | Vivid food photo with pinned glass labels, glass icon tiles |
+
+## Placeholders to confirm
+72, 80, 64, 70, Protein 32 g, 2 veg servings, 40 min, "Healthier swaps", "Connected" / "Apple Health connected",
+"Confirmed 2 Dec", the lab line, "Overnight oats with orange" (V2 suggestion). What the score measures is still not decided.
+
+## Still open
+- Family values per person (brief "family cards"): left out to keep the approved header as is. Options: thin progress ring on each header avatar, or a row in Progress.
+- Morning version, month view sheet, child view (Maya: no calorie numbers, kid wording), first-day and no-lab states: after Rohit picks a variation.

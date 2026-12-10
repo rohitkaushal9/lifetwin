@@ -41,3 +41,4 @@
 | 10 Dec | Home: v2 and round 3 rejected by Rohit (old dashboard restyled). Round 4 one-screen hub from the client's hub reference, evening + morning, approved by Rohit (design/home-round4-hub.md). | Ready for client |
 | 10 Dec | Dashboard: 5 variations built from Gowtham's 4 references (design/dashboard-5-variations.md) | Ready for client |
 | 10 Dec | Dashboard: 5 original concepts (Family table, Day timeline, Module stack, The plate, Meal stories) as the main set; reference-based set kept as backup | Ready for client |
+| 11 Dec | Home: 3 variations from the brief and all Home comments (V1 calm cards, V2 swipe and arc, V3 full photo) | Figma 617:2231, design/home-3-variations-from-brief.md |

@@ -984,3 +984,8 @@ Section 606:2253 on page 03. V1 Hub 606:2254 (green hub ref), V2 Big score 606:2
 
 ### Dashboard, 5 original concepts (10 Dec)
 Section 608:2308 on page 03: O1 Family table 608:2309, O2 Day timeline 608:2419, O3 Module stack 608:2517, O4 The plate 608:2618, O5 Meal stories 608:2722. Rohit's own ideas that meet the client's needs; the reference-based set 606:2253 is the backup. QA fixes: O1 spacing under Maya's seat and a "Day on plan" label, O2 and O4 dish names clear of the button. Notes: design/dashboard-5-original-concepts.md. Screenshots 495-499.
+
+### Home, 3 variations from the brief (11 Dec)
+- Section 617:2231 "Orange / Home, 3 variations from brief + all comments (11 Dec)": V1 Calm cards 617:2232, V2 Swipe and arc 619:2231, V3 Full photo 621:2231.
+- Uses existing photos only (no new AI images this round): stew splash, stew pot, stew top-down, oatmeal splash, oatmeal, vegetables, yogurt, produce splash. The splash and top-down images were AI-generated earlier and are listed above.
+- Superseded: 608:2308 (5 original concepts), 606:2253 (5 reference variations), 602:2232 (round 4 hub).
