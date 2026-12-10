@@ -50,6 +50,9 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 | 38 | Spacing, scores, trends | ZOE/Lifesum score patterns, Lifesum meal rows, more air |
 | 39 | Images and icons | Vivid food photo with pinned glass labels, glass icon tiles |
 
+## Rohit's picks so far (11 Dec)
+- Up next: V2's swipeable photo card (steaming pot photo, lab line pinned at the top, glass panel with time, name, Fits all 4 and a white button, next suggestion peeking on the right).
+
 ## People colours
 - V1 uses the original strong colours Rohit likes (A #BF1760, J #2E4FC4, M #8E3BAA, R #B8741A, white initials, badge #D2521C), on the header and the "Fits all 4" row.
 - V2 and V3 use the pastels (Gowtham's comment 34 said the strong ones look odd). Show both so the client can choose.
