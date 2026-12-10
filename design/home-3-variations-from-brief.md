@@ -118,3 +118,4 @@ Figma node 644:2242, next to V3. Screenshot design/screenshots/505-home-V4-bold-
   - Features: round photo circles with an orange gradient ring, like a stories row.
   - Up next: stacked cards that overlap as you scroll (orange tonight, peach suggestion with orange Add, white tomorrow). Each has a round plate photo cropped from our top-down meal photos and a round arrow button that opens the meal.
 - No new AI images; reuses existing photos.
+- V4 update (Rohit): feature circles now use the V4 orange theme instead of the cream photos: peach gradient disc, orange duotone line icon (ice cream cone, watch with pulse, report), same orange gradient ring.
