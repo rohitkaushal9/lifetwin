@@ -284,3 +284,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
   - Option 3: "Brilliant day, Alex" / "Steady day, Alex" / "Gentle start, Alex"
   - Option 4: "Great day, Alex" / "On track, Alex" / "Keep going, Alex"
   - Any option, viewing someone else: "Viewing Maya's day". Copy to confirm with Gowtham. Screenshot 503.
+- 11 Dec: option 4 meal cards made identical and shorter (Rohit): all three 120 px, label 13 px, title one line 19 px, 150 px plate bleeding right, Add bottom-left on the suggested card. Screen 965 px. Screenshot 525.
