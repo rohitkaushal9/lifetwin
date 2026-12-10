@@ -75,13 +75,13 @@ Status key:
 
 | # | Comment | Status | Notes |
 |---|---|---|---|
-| 32 | A landing screen after login that shows every option (green hub reference) | Redo | v2 was rejected. |
-| 33 | The calendar and date picker look fixed and basic, on Home and later screens | Redo | Also on Plan, Pick a day, Shop. |
+| 32 | A landing screen after login that shows every option (green hub reference) | Redo | v2 was rejected. Round 3 premium: 3 concepts, waiting for Rohit to pick (design/home-concepts-round3-premium.md). |
+| 33 | The calendar and date picker look fixed and basic, on Home and later screens | Redo | Round 3: week strip with day progress plus calendar button (A), week card (C). Still to do on Plan, Pick a day, Shop. |
 | 34 | The four profile colours look odd | Redo | Pastels chosen. Must apply across the app. |
 | 35 | Overall too clumsy | Redo | |
 | 36 | Everything after Home is not good. Use the pastel reference for font style and size. Try other ways to scroll, go next and show values | Open | App-wide. Font decided: clean sans, lighter. |
-| 37 | Tab bar: transparent, with better icons | Redo | |
-| 38 | Spacing, scores and trends: 2 references (blue score, green macros) | Redo | |
+| 37 | Tab bar: transparent, with better icons | Redo | Round 3: light glass, orange active tab with dot, no black block. |
+| 38 | Spacing, scores and trends: 2 references (blue score, green macros) | Redo | Round 3: labelled score with See why, nutrient rings (B), week bars (A), meal segments (C). |
 | 39 | Images and icons: food analyzer reference (fresh fruit photos, glass) | Open | v2 used none of this. |
 
 ## G. Not commented yet
