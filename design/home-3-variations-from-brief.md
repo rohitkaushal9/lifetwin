@@ -213,3 +213,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
   - C: white solid glyphs on a colour gradient circle with a soft coloured shadow.
 - Waiting for Rohit's pick before applying to V2 and V4.
 - Rohit showed the uneven reverted icons. Applied option A to V2 and V4: one grid, same stroke on all four, same optical size (28 px). B and C stay on the board as alternatives.
+- Feature row balance (V2, V4): 20 px top and bottom padding, 12 px circle to label, icons 30 px, dividers 44 px centred on the circles. Card is 117 px tall.
