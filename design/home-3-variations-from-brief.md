@@ -52,6 +52,7 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 
 ## Rohit's picks so far (11 Dec)
 - Up next: V2's swipeable photo card (steaming pot photo, lab line pinned at the top, glass panel with time, name, Fits all 4 and a white button, next suggestion peeking on the right). Now used in all three variations.
+- Lab label ("Less salt for Ray, from the 2 Dec lab report") removed from the Up next card (Rohit, 11 Dec). The lab link now needs another place, e.g. the meal detail's "why this meal".
 - Up next card height reduced to 300 px (was 380); photo cropped lower so the food shows above a compact 104 px glass panel.
 - Today's meals row uses yogurt, vegetables and orange photos in all three, so no dish repeats the oats suggestion card.
 
