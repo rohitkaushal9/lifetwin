@@ -7,7 +7,7 @@ Figma file: https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp
 | Home, 3 options | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=617-2231 | home-option-1.png, home-option-2.png, home-option-3.png |
 | Onboarding questions | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=270-1065 | onboarding-questions.png |
 
-Option 1 = Figma "V2 Swipe and arc", option 2 = "V4 Bold cards", option 3 = "V5 Soft white".
+Figma names: "Home option 1, arc and list", "Home option 2, bold cards", "Home option 3, soft white", in section "Orange / Home, 3 options (11 Dec)". Side-by-side image: home-3-options.png.
 
 ---
 
