@@ -232,3 +232,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 11 Dec: V2 score card now solid white (no glass), 24 px padding all round, 24 px gap arc to Food/Activity/Sleep row, columns centred in equal thirds.
 - 11 Dec: V2 score card padding reduced to 16 px all round, arc-to-row gap 16 px (card 235 px tall).
 - 11 Dec: V2 avatars now use the strong colours from V5 (pink A with orange ring, blue J, purple M, mustard R, white initials); badge orange matched.
+- 11 Dec: board "Score card background options" (under the screens) with 4 soft-orange backgrounds for the V2 score card: A soft peach gradient, B warm glow inside the arc, C pale peach tint, D cream with corner glows. Awaiting pick.
