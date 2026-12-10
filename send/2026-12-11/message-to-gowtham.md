@@ -1,4 +1,4 @@
-# Send pack, 11 Dec: Home options + onboarding questions
+# Send pack, 11 Dec: Home options, onboarding questions, profile and family
 
 Figma file: https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp
 
@@ -6,6 +6,7 @@ Figma file: https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp
 |---|---|---|
 | Home, 3 options | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=617-2231 | home-option-1.png, home-option-2.png, home-option-3.png |
 | Onboarding questions | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=270-1065 | onboarding-questions.png |
+| Profile and family | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=573-2094 | profile-family.png |
 
 Figma names: "Home option 1, arc and list", "Home option 2, bold cards", "Home option 3, soft white", in section "Orange / Home, 3 options (11 Dec)". Side-by-side image: home-3-options.png.
 
@@ -15,7 +16,7 @@ Figma names: "Home option 1, arc and list", "Home option 2, bold cards", "Home o
 
 Hi Gowtham,
 
-The new Home is ready in 3 options, plus the updated onboarding questions.
+The new Home is ready in 3 options, plus the updated onboarding questions and the family screens.
 
 Home (one screen after login):
 https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=617-2231
@@ -46,6 +47,10 @@ Onboarding questions:
 https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=270-1065
 All your earlier comments are applied (icon versions kept, privacy line removed, allergy checks removed from the loading screen, Apple and Google first on sign-in, wrong-password and signing-in states added).
 
+Family screens (now after login, from Profile, as you asked):
+https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=573-2094
+Who's at your table, Add a person (by hand or invite by email), and Connect your health data.
+
 Food photos and the 3D icons are AI-generated placeholders for now.
 
 Which Home option do you like? Once you pick one, we'll redo the other modules in the same style.
@@ -56,4 +61,5 @@ Which Home option do you like? Once you pick one, we'll redo the other modules i
 - Calendar sheet that the date / calendar button opens (comment #33).
 - Home empty and loading states: new family with no plan, no lab report yet, score before enough data (brief gaps 7, 8).
 - Onboarding: N3 and N4 colourful icons to recheck against his reference (rows 16, 18); N5 allergies icons (row 18a); a state for when plan building fails (row 20, Q3).
+- Family screens still carry onboarding parts (Skip, step dashes, "See my plan") and F1 repeats Alex's foods and allergies (row 29). Fix when Profile is redesigned, or before sending if Rohit wants.
 - Every module after Home to redo in the chosen style (#36).
