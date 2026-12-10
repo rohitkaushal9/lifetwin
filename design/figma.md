@@ -995,3 +995,6 @@ Section 608:2308 on page 03: O1 Family table 608:2309, O2 Day timeline 608:2419,
 - 3D frosted orange glass icons: Joyful Bites, Health Connect, Lab report (Figma AI, gpt-image-2.5-flare). Files: design/photos/gen-icon3d-*.png. Parked in section 617:2231 as "Asset / 3D icon ...".
 - 11 Dec: 6 more 3D icons (orange ceramic set, white glass set), Figma AI. Files design/photos/gen-icon3d-ceramic-*.png and gen-icon3d-whiteglass-*.png. Board "V4 icon options" (647:418) under V4.
 - 11 Dec: 3 colourful 3D icons on white for V5 (Figma AI). Files design/photos/gen-icon3d-colour-*.png.
+
+### AI images, Ask icons (11 Dec)
+- 3 Figma AI images for the Ask tile: colourful 3D speech bubble (design/photos/gen-icon3d-colour-ask.png, node 656:437), orange glass (gen-icon3d-glass-ask.png, 656:438), orange ceramic photo (gen-icon3d-ceramic-ask.png, 656:439). Disclose to client as AI-generated.

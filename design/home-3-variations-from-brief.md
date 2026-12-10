@@ -133,3 +133,9 @@ Figma node 650:2242 next to V4; its three Up next cards side by side in 651:2345
 - Same header and footer as V2 (pastel faces, glass tab bar, floating Ask).
 - V5 update: feature tiles spread evenly across the width (72 px, labels centred). Left-aligned looked unfinished with only 3 items.
 - V5 update (Rohit): tiles now match the reference: white rounded-square tiles with small colourful 3D icons inside (two-scoop ice cream cone, coral smartwatch with heart and pulse, clipboard with chart and blood tube). Figma AI images, files design/photos/gen-icon3d-colour-*.png.
+
+## Ask moved into the feature row (11 Dec)
+- Rohit: Ask goes next to Lab report as a 4th tile, not in the header or tab bar.
+- All 5 variations: feature row is now Joyful Bites, Health Connect, Lab report, Ask (4 columns). Header Ask button and floating Ask removed.
+- Ask icon matches each variation's style: ceramic photo (V1, V3), orange tinted circle + line icon (V2), orange glass 3D (V4), colourful 3D on white tile (V5).
+- Open: the brief wants Ask reachable from every screen. On Home it is the tile; other screens still need an entry (header ✦ or a small floating button) — to decide with Rohit.
