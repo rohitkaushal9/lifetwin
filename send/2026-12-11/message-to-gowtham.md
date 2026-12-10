@@ -50,11 +50,13 @@ Two things to check:
 
 Onboarding questions:
 https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=269-1066
-All your earlier comments are applied (icon versions kept, privacy line removed, allergy checks removed from the loading screen, Apple and Google first on sign-in, wrong-password and signing-in states added).
+All your earlier comments are applied: colourful icon versions kept (photo version of allergies removed), privacy line removed, new food images and no allergy checks on the loading screen, Apple and Google first on sign-in, wrong-password and signing-in states added.
 
 Family screens (now after login, from Profile, as you asked):
 https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=269-1066
-Who's at your table, Add a person (by hand or invite by email), and Connect your health data.
+Family list with the family budget, Add a person (by hand or invite by email), Edit a person, and Connect your health data. Alex's foods and allergies are no longer asked again here.
+
+Also new: a "See how it works" link on the first screen opens the sample family, so people can look around before signing up.
 
 Food photos and the 3D icons are AI-generated placeholders for now.
 
@@ -65,6 +67,8 @@ Which Home option do you like? Once you pick one, we'll redo the other modules i
 ## Still open (not in this send, keep for the call)
 - Calendar sheet that the date / calendar button opens (comment #33).
 - Home empty and loading states: new family with no plan, no lab report yet, score before enough data (brief gaps 7, 8).
-- Onboarding: N3 and N4 colourful icons to recheck against his reference (rows 16, 18); N5 allergies icons (row 18a); a state for when plan building fails (row 20, Q3).
-- Family screens still carry onboarding parts (Skip, step dashes, "See my plan") and F1 repeats Alex's foods and allergies (row 29). Fix when Profile is redesigned, or before sending if Rohit wants.
+- A state for when plan building fails (row 20, Q3).
+- Sample family: Home in sample mode (what "Explore the sample" opens) is not designed; the Carters use the same names as the user's family (Alex, Jordan, Maya, Ray).
+- Family: "Dad" for Ray is a placeholder relationship; the arrow opens a short edit sheet, the brief's full member profile (35 fields, per-section editing, sharing toggles, invited/joined status) is not designed yet.
+- Cuisines ("Foods you love") are no longer asked anywhere since quick setup moved to Profile.
 - Every module after Home to redo in the chosen style (#36).
