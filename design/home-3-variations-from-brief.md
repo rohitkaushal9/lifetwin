@@ -23,7 +23,7 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - Up next: tonight's meal photo with glass labels pinned to the food, including the lab reason
   ("Less salt for Ray, from the 2 Dec lab report") so the brief's lab link is visible (brief 6.9, comment 39).
 - Score: 72 / 100 with Food, Activity and Sleep, plus "See how it works" (brief 6.2 and gap 10, comment 38).
-- Today's meals: Lifesum-style rows with a tick for eaten and + to mark eaten. Tonight's meal is not listed again. No calories anywhere.
+- Today's meals (Rohit, 11 Dec): Home does not show the full meal list. One compact row: "Today's meals, 2 of 4 eaten", four small meal circles (eaten ones carry a green tick, the snack is faded as not yet eaten, dinner is an empty dashed circle because it is Up next), and a chevron. Tapping opens the full day on the next screen, where meals are ticked. No calories anywhere.
 - Glass tab bar with one new line-icon set, filled orange icon for the active tab, slimmer Scan circle inside the bar (comment 37).
 - Inter, lighter and smaller type (comment 36). Soft orange wash only. Pastel people (comment 34).
 - Removed vs the old Home: tip row, "Craving something?" row, This week ring card, shopping summary (comment 35).
@@ -33,7 +33,7 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 |---|---|---|---|
 | Up next | Photo card, splash photo left, text and Start cooking right | Swipeable photo cards, page dots, next card (a suggestion) peeks | Edge-to-edge top-down photo with three pinned labels, glass panel at the bottom |
 | Score | Soft orange card, big number, track, three small value cards | Lifesum-style arc gauge with values under it | Open layout, very large number, track, three columns split by hairlines |
-| Meals | One card with hairline rows | Separate cards per meal | Rows on the page, no card |
+| Meals | Compact summary row (same in all three) | Compact summary row | Compact summary row |
 | Feature tiles | Three glass tiles | One glass list with chevrons | Swipe row of glass tiles |
 | Feels | Calmest, closest to a classic app | Most interactive, best answer to "different ways to scroll" | Most premium, food-first, closest to the analyzer reference |
 
