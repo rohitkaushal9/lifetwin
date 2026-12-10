@@ -154,3 +154,6 @@ Figma node 650:2242 next to V4; its three Up next cards side by side in 651:2345
 ## V5 background from H1 Home (11 Dec)
 - Rohit: V5 uses the same background as the old H1 Home / Alex: cream base (#F6F1EA) with a soft peach glow top right and a light coral glow top left, fading to cream about a third of the way down.
 - Gradient copied from H1 and rescaled for V5's shorter frame (914 vs 1467 px), so the glow is the same size on screen.
+
+## Header avatars closer (11 Dec)
+- All 5 variations: family faces now sit 4 px apart (Alex 48 px with ring, others 40 px).
