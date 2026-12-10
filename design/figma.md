@@ -956,3 +956,10 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - The glass box around the buttons is removed (Anusha). The buttons sit on the image: orange Get started and a glass Sign in, both 358 x 56. The Privacy and Terms line comes from the old chosen screen.
 - The sample family is now "A2 See how it works / sample family" (284:596).
 - Open: the sample family has no entry point now, because "See how it works" was on the removed slides.
+
+### Home v2 for client review (10 Dec)
+- Section "Orange / Home v2 (for client review)" (577:2121), frame "H1 Home / Alex (v2)" (577:2122), 390 x 1788 scroll. Screenshot: design/screenshots/461-H1-home-v2-hub.png.
+- New system on this screen only: Inter (Light 52 score, Semi Bold 20 to 22 titles, Regular 12 to 15 body), a pastel peach-to-lilac background with soft glows, white glass cards (60% fill, 24 blur), and pastel people (Alex peach, Jordan sky, Maya lilac, Ray mint) with dark initials.
+- Order: greeting with a view switcher, notifications and Ask; date control (Today, arrows, calendar); Tonight photo hero with a glass panel; Today's score 72/100 with protein, fiber and veg bars; 6 module tiles (Meal plan, Shop, Scan, Health data, Progress, Joyful Bites); Your table today as a sideways carousel; Up next rows with photos and a + to add; glass tab bar with new outline icons, active tab tinted.
+- New content to confirm: what the score measures, "6 more than Monday", fiber 21 of 38 g, and the tile status lines.
+- Open: the tiles repeat Plan, Scan, Progress and Shop from the tab bar.
