@@ -109,3 +109,12 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
   - V3: no card, large 72, thin track, columns with hairlines.
 - Tiles: one grouped card with hairline dividers instead of three separate boxes (fewer boxes, Gowtham's "clumsy" comment). V1 and V3 use the photos as rounded thumbnails; V2 keeps the coloured icons in tinted circles.
 - Update (Rohit): week strip removed from all 3. Home shows only "Today, 10 Dec" with a chevron; tapping it opens the calendar sheet (week and month). Note: brief 6.2 lists a week strip on Home; Rohit chose the single date to keep Home calm, the week lives in the calendar sheet and the Plan tab.
+
+## 11 Dec: V4 Bold cards (UI from Rohit's green food-app reference, content unchanged)
+Figma node 644:2242, next to V3. Screenshot design/screenshots/505-home-V4-bold-cards.png.
+- Same content as V1 to V3: header, greeting, single date line, score with Food / Activity / Sleep, Joyful Bites / Health Connect / Lab report, Up next with 3 items, footer with floating Ask.
+- Taken from the reference as style only (orange instead of its green, our own photos and layout):
+  - Score: bold orange card inside a white sheet, 72 / 100 on the left, white progress ring on the right with a round arrow in the centre (tap opens Progress). Food / Activity / Sleep below with "/ 100" and thin bars in three orange tones.
+  - Features: round photo circles with an orange gradient ring, like a stories row.
+  - Up next: stacked cards that overlap as you scroll (orange tonight, peach suggestion with orange Add, white tomorrow). Each has a round plate photo cropped from our top-down meal photos and a round arrow button that opens the meal.
+- No new AI images; reuses existing photos.
