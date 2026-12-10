@@ -1,0 +1,59 @@
+# Send pack, 11 Dec: Home options + onboarding questions
+
+Figma file: https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp
+
+| What | Figma link | Image |
+|---|---|---|
+| Home, 3 options | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=617-2231 | home-option-1.png, home-option-2.png, home-option-3.png |
+| Onboarding questions | https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=270-1065 | onboarding-questions.png |
+
+Option 1 = Figma "V2 Swipe and arc", option 2 = "V4 Bold cards", option 3 = "V5 Soft white".
+
+---
+
+## Message (WhatsApp)
+
+Hi Gowtham,
+
+The new Home is ready in 3 options, plus the updated onboarding questions.
+
+Home (one screen after login):
+https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=617-2231
+
+All 3 have the same content, only the look changes:
+- Greeting with the family switcher, bell and profile
+- Today's score with Food, Activity and Sleep
+- Joyful Bites, Health Connect, Lab report and Progress
+- Your next meals: tonight's dinner first, then a suggestion you can add, then tomorrow
+- New transparent tab bar: Home, Meals, Scan, Ask, Shop
+
+Option 1: score arc, meals as a short list
+Option 2: bold orange score card, week strip with daily progress, swipe meal cards
+Option 3: soft white cards, colourful 3D icons, swipe meal cards
+
+From your comments:
+- One landing screen that shows every option
+- Calmer layout with one spacing system, less clutter
+- Lighter, smaller type
+- Transparent tab bar with new icons
+- Food photos as hero objects, score and values from your references
+
+Two things to check:
+- Profile colours: options 1 and 3 use stronger colours, option 2 uses soft pastels. Please tell us which you prefer.
+- The orange dot on Health Connect in option 1 shows the "no device connected" state.
+
+Onboarding questions:
+https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp?node-id=270-1065
+All your earlier comments are applied (icon versions kept, privacy line removed, allergy checks removed from the loading screen, Apple and Google first on sign-in, wrong-password and signing-in states added).
+
+Food photos and the 3D icons are AI-generated placeholders for now.
+
+Which Home option do you like? Once you pick one, we'll redo the other modules in the same style.
+
+---
+
+## Still open (not in this send, keep for the call)
+- Calendar sheet that the date / calendar button opens (comment #33).
+- Home empty and loading states: new family with no plan, no lab report yet, score before enough data (brief gaps 7, 8).
+- Onboarding: N3 and N4 colourful icons to recheck against his reference (rows 16, 18); N5 allergies icons (row 18a); a state for when plan building fails (row 20, Q3).
+- Every module after Home to redo in the chosen style (#36).
