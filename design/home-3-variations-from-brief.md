@@ -190,3 +190,12 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - V4 Up next: the stacked cards are replaced by V5-style tall swipe cards (224 x 270, round plate) in V4's colours: tonight orange with white text, suggested peach with orange Add, tomorrow white. Order tonight, suggested, tomorrow. V4 is now 966 px tall.
 - Review strip of the three V4 cards sits under V4 (screenshot 508-home-V4-up-next-cards.png).
 - Then (Rohit): V4 Up next cards are white (dark text, orange Add), like V5. The orange score card is now the only orange block on V4.
+
+## Tighter spacing, all 5 variations (11 Dec)
+- Rohit: section gaps were too big. New system:
+  - 16 px between date, score card and feature row.
+  - 20 px from the feature row to the "Up next" heading; 12 px from the heading to the cards; 12 px to page dots.
+  - 20 px from the last content to the tab bar.
+  - Greeting 20 px below the header row, date 8 px below the greeting (unchanged). Side margins 16 px.
+- Feature-row dividers now stop 10 px above the labels, so "Health Connect" and "Joyful Bites" never touch them (V1 to V4).
+- V4 review strip reordered: tonight, suggested, tomorrow.
