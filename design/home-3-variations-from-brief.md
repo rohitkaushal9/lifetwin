@@ -272,3 +272,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 11 Dec: option 4 feature row replaced with option 2's (gradient circles with white icons in a white card with dividers), per Rohit. Screenshot 525.
 - 11 Dec: option 4: tab bar no longer covers the oatmeal card (bar 20 px below the last card); profile button restored next to the bell (Rohit: "profile missing"). Screenshot 525.
 - 11 Dec: option 4 tonight card 236 -> 180 px, plate 200 px bleeding bottom-right; screen 56 px shorter (Rohit). Screenshot 525.
+- 11 Dec: option 4 family switcher back (Rohit): A, J, M, R avatars as on options 1-3; greeting is one line "Good evening, Alex" above the big date. Tab bar now shows Scan orange and Home outlined (changed in Figma by Rohit, kept). Screenshot 525.
