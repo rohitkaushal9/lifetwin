@@ -217,3 +217,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 
 ## Heading copy (11 Dec)
 - "Up next" renamed "Your next meals" in all 5 variations (Rohit asked for a three-word line). Plain and accurate: covers tonight, the suggestion and tomorrow. Alternatives offered: "Coming up next", "On your plate".
+- V4 feature icons: option C (white solid icons on pink, blue, indigo, orange gradient circles with a soft coloured shadow). V2 keeps option A.
