@@ -160,3 +160,12 @@ Figma node 650:2242 next to V4; its three Up next cards side by side in 651:2345
 
 ## V4 score ring arrow removed (11 Dec)
 - The arrow in the ring came from the green reference (an "open" button). Progress now has its own tile, so the arrow repeated it. Removed the arrow and its centre disc; the ring stays as a plain 72% ring.
+
+## Spacing system, all 5 variations (11 Dec)
+Answers Gowtham's "too clumsy" comment: every variation now uses the same spacing.
+- Side margins 16 px.
+- Greeting 20 px below the header row; date 8 px below the greeting.
+- 24 px between every section (date, score, feature row, Up next).
+- 12 px from the "Up next" heading to its content; 12 px from cards to page dots.
+- 24 px from the last content to the tab bar.
+- For developers: use these as fixed tokens (space-8, space-12, space-16, space-20, space-24).
