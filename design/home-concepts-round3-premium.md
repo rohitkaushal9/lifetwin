@@ -1,3 +1,5 @@
+> Superseded on 10 Dec by Home round 4 (design/home-round4-hub.md). Kept for reference only.
+
 # Home concepts, round 3 (premium), 10 Dec
 
 Figma: page 03, section "Orange / Home concepts round 3, premium (for Rohit)" (591:2173).

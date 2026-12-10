@@ -54,3 +54,12 @@ The visual size stays as designed. Each of these needs a 44 × 44 tap area:
 - "Share lab details" is off by default for every adult. Children have no lab sharing and never show calorie numbers.
 - Invite: email invite shows "invited, not joined yet" with Resend until accepted; right after sending, the row says "Invite sent just now" and Resend becomes Undo, which cancels the invite.
 - Allergies set here feed the same allergy check used in plans, Scan and Joyful Bites.
+
+## Home hub, round 4 (10 Dec). Replaces the stacked Home above
+- One screen, no scroll on a 390 x 844 phone. On smaller phones the tile grid may scroll; the hero and values stay as they are.
+- Hero card: swipe left or right for other days (3 dots, today in the middle). The calendar button top right opens the month view (still to design). Tapping the score ring opens an explanation of the day score (still to design; what the score measures is not decided yet).
+- The glass row on the hero shows the next meal of the day: breakfast in the morning, dinner in the evening. Start cooking opens Cook mode for that meal.
+- Value boxes (Protein, Fiber, Steps, Sleep): each box is a 44 pt tap target and opens Progress at that metric. Bars are 3 px; the value is always shown as text too.
+- Tiles are the app's navigation: Meal plan, Shop, Scan, Health data, Progress, Joyful Bites. Each tile is one tap target (166 x 78). The sub-line is live data.
+- The bottom bar holds only Home, Ask, Me, so no destination appears twice. Other modules use a back button to return to Home.
+- A photo never appears twice on the screen: the Scan tile shows yogurt in the morning because the hero shows oatmeal.

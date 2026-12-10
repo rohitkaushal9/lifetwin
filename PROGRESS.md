@@ -37,3 +37,5 @@
 | 8 Dec | Plan and cook completed: P11-P16 (planning loading, swap AI-off, your pick adjusted, your pick allergy block, cook done, empty day); glow/flat backgrounds set for the module. Next: Shop. |
 | 8 Dec | Plan and cook closed: grouped in rows like Home, P5b Your pick limit, P8 "Add to shopping list", handoff-notes-plan.md. Next: Shop. |
 | 8 Dec | Shop built: S1-S8 (list, empty, item, add with allergy check, in cart, done + savings, send to Instacart/share, pantry), handoff-notes-shop.md. Premium stew photo app-wide. Next: Scan. |
+| 10 Dec | Client feedback (WhatsApp "very basic", 39 Figma comments from Gowtham and Anusha) logged in meeting/client-feedback-checklist.md. Onboarding, account and family comments applied and checked. | Done |
+| 10 Dec | Home: v2 and round 3 rejected by Rohit (old dashboard restyled). Round 4 one-screen hub from the client's hub reference, evening + morning, approved by Rohit (design/home-round4-hub.md). | Ready for client |

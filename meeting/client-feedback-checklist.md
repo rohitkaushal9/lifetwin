@@ -8,14 +8,15 @@ Status key:
 - **Redo**: the change was made, but Rohit rejected the result.
 - **Waiting**: needs an answer from Rohit or the client.
 - **Open**: not started.
+- **Ready for client**: built and approved by Rohit, waiting for the client's review.
 
 ## A. Overall (WhatsApp, 10 Dec)
 
 | # | Comment | Status | Notes |
 |---|---|---|---|
-| W1 | "Looks very basic", "not very impressive" | Open | Applies to everything. Home v2 was rejected by Rohit. |
+| W1 | "Looks very basic", "not very impressive" | Open | Home answered by round 4 (ready for client). Every other module still to redo in the same way. |
 | W2 | After screen 37 every screen looks the same and feels AI-made | Open | Each module needs its own main visual element. |
-| W3 | The references were not used | Open | Every new screen must show which reference it uses. Home round 3 mapping: design/home-concepts-round3-premium.md. |
+| W3 | The references were not used | Open | Every new screen must show which reference it uses. Home round 4 maps each block to a reference: design/home-round4-hub.md. |
 | W4 | "Don't be in a rush" | Ongoing | Fewer screens, each with more depth. |
 | W5 | Make it better than the team's earlier apps | Open | Quality bar. |
 | W6 | Open to a call | Waiting | Use the call after the new Home direction is ready. |
@@ -73,16 +74,23 @@ Status key:
 
 ## F. Home and the visual system (applies to every screen)
 
-| # | Comment | Status | Notes |
+History: v2 (rejected by Rohit), round 2 (3 concepts), round 3 premium (rejected by Rohit: the old dashboard restyled, plus an invented tick dial). Round 4 is the approved direction: a one-screen hub built from the client's green hub reference. Details: design/home-round4-hub.md. Figma section "Orange / Home round 4, hub from client references" (602:2232): evening 602:2233, morning 603:413. Screenshots 480, 481.
+
+| # | Comment | Status | How round 4 answers it |
 |---|---|---|---|
-| 32 | A landing screen after login that shows every option (green hub reference) | Redo | v2 was rejected. Round 3 rejected by Rohit (old dashboard restyled). Round 4: one-screen hub from the client's green hub reference, evening and morning, approved by Rohit for this direction (design/home-round4-hub.md). |
-| 33 | The calendar and date picker look fixed and basic, on Home and later screens | Redo | Round 3: week strip with day progress plus calendar button (A and B), week card (C). Still to do on Plan, Pick a day, Shop. |
-| 34 | The four profile colours look odd | Redo | Pastels chosen. Must apply across the app. |
-| 35 | Overall too clumsy | Redo | |
-| 36 | Everything after Home is not good. Use the pastel reference for font style and size. Try other ways to scroll, go next and show values | Open | App-wide. Font decided: clean sans, lighter. |
-| 37 | Tab bar: transparent, with better icons | Redo | Round 3: light glass, orange active tab with dot, no black block. |
-| 38 | Spacing, scores and trends: 2 references (blue score, green macros) | Redo | Round 3: labelled score with See why, nutrient rings (B), week bars (A), meal segments (C). |
-| 39 | Images and icons: food analyzer reference (fresh fruit photos, glass) | Redo | Round 3: fresh produce photo on warm orange with a glass label on Shop; one top-down food photo set. |
+| 32 | A landing screen after login that shows every option (green hub reference) | Ready for client | One screen, no scroll: hero food + score ring, a value row, 6 module tiles (Meal plan, Shop, Scan, Health data, Progress, Joyful Bites). |
+| 33 | The calendar and date picker look fixed and basic, on Home and later screens | Open | Home: the 7-day strip is gone; swipe the hero for other days, calendar button top right. Still to design: the calendar that the button opens, and the date control on Plan, Pick a day and Shop. |
+| 34 | The four profile colours look odd | Redo | Pastels chosen (peach, sky, lilac, mint). Only Alex's avatar is on the hub; apply across the app with the module redo. |
+| 35 | Overall too clumsy | Ready for client | 4 blocks only (header, hero, values, tiles), one card style, no stacked sections. |
+| 36 | Everything after Home is not good. Use the pastel reference for font style and size. Try other ways to scroll, go next and show values | Open | Home: Inter, lighter and smaller; hero swipes between days. Every module after Home still to redo. |
+| 37 | Tab bar: transparent, with better icons | Ready for client | Small glass bar with Home, Ask, Me (1.5 px outline icons, active in orange). The tiles are the navigation, so nothing repeats. |
+| 38 | Spacing, scores and trends: 2 references (blue score, green macros) | Ready for client | Score ring 72/100 "Day on plan"; Protein, Fiber, Steps, Sleep values with thin bars. |
+| 39 | Images and icons: food analyzer reference (fresh fruit photos, glass) | Ready for client | Hero food bursting out of the bowl (evening stew, morning oatmeal), glass row on the hero, real food photos in the tiles. |
+| R1 | Rohit: no repeated actions on a screen | Done | Checked: no tile repeats the bar; each photo shown once per screen. |
+| R2 | Rohit: orange-family gradients only, soft not hard | Done | Pale peach to cream background and hero. |
+| R3 | Rohit: no decorations of my own (the tick dial) | Done | Only devices from the client's references. |
+
+Placeholders to confirm before sending: 72/100, 84/100, 48 g, 21 g, 6.2k, 7.2 h, 0.4k and the tile sub-lines.
 
 ## G. Not commented yet
 - Screens after Home (Plan and cook, Shop, Scan, Ask, Progress, Profile): he said "after this screen, all the rest are not good". They will be redone in the new direction after Home is approved.

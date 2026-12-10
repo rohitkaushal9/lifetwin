@@ -1,3 +1,5 @@
+> Superseded on 10 Dec by Home round 4 (design/home-round4-hub.md). Kept for reference only.
+
 # Home concepts, round 2 (10 Dec)
 
 Home v2 (one hub with 7 card sections) was rejected by Rohit: it read as a template.

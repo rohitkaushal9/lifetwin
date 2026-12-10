@@ -1,6 +1,6 @@
 # LifeTwin: session handoff
 
-Read this first in a new session. Last updated: 4 Dec 2026 (evening).
+Read this first in a new session. Last updated: 10 Dec 2026 (night). Start with "Pick up here (10 Dec, night)" at the end.
 
 ## How to start the next session
 Paste this into Claude Code:
@@ -102,13 +102,24 @@ Working order agreed 4 Dec: (1) brand from the new Smiling ü logo, (2) client s
 - Loading lines say what is being checked, with the item and the people.
 - No "·" separators, no uppercase or monospace labels, sentence case everywhere.
 
-## Pick up here (end of 10 Dec)
-Figma file qvH53SF8CMtOV3EklOPoGp, page "03 Screens, states and Play Store", section "Orange / Shop" (487:412). Shop is 17 screens; change log in design/figma.md, decisions in design/handoff-notes-shop.md, QA shots up to design/screenshots/459.
-- Done today: summary cards removed (pinned bar holds total + action), lean header, transparent product cut-outs (design/photos/shop-cutout/), 76 px rows with 56 px cut-outs, "added by Jordan" provenance, S8d/S8e pantry add flows.
-- To do:
-  1. Swap the Greek yogurt photo (white tub on white row is faint); Magnific free limit resets 00:00 UTC.
-  2. Decide S1b: drop it and show "Prices are off right now" as a variant of the S1 bar (recommended).
-  3. List loading state, with the other AI loading screens.
-  4. Ask the client: "Your impact" screen, tablet/desktop layouts in v1 or not.
-  5. Client (Gowtham, 10 Dec: "looks very basic") will leave comments in Figma: read them first.
+## Pick up here (10 Dec, night)
+Figma file qvH53SF8CMtOV3EklOPoGp, page "03 Screens, states and Play Store".
+
+**Current direction (overrides older rules above where they differ):**
+- Font Inter in Figma (SF Pro blocked until the Apple licence is accepted), lighter and smaller type.
+- Orange brand; gradients only in the orange family (peach, apricot, coral, cream) and soft, never pink, lilac or blue.
+- People colours are pastels: Alex peach, Jordan sky, Maya lilac, Ray mint, dark initials.
+- Glass is allowed where the client asked for it (tab bar, panels over photos).
+- Build the structure of the client's reference for each screen. No decorations of my own, no restyling of an old rejected layout.
+- No repeated actions or photos on a screen.
+
+**Client feedback:** every comment is in meeting/client-feedback-checklist.md with a status. Onboarding, account and family comments are done. Home round 4 is ready for the client (design/home-round4-hub.md, section 602:2232, screenshots 480-481).
+
+**Next:**
+1. Rohit confirms the placeholder numbers on the hub, copies the section to his Figma file and sends it to Gowtham.
+2. Design the calendar that the hub's calendar button opens (comment 33) and the score explanation.
+3. After Gowtham approves the hub: redo each module in the same way (one reference per module, its own main visual, comment W2): Meal plan, Shop, Scan, Ask, Progress, Profile. Then restyle H7 Lab reports and the invite sheet, apply pastel people app-wide, recheck N3/N4 icons.
+4. Waiting on answers: video or still on Get started (5a), "See how it works" link (6a), N5 allergies comment (18a), plan-failure state (Q3), what the score measures.
+
+**Older to-dos still open (Shop, 10 Dec morning):** Greek yogurt photo swap, S1b decision, list loading state, ask about "Your impact" and tablet layouts. Shop will be redone in the new direction anyway, so re-check these then.
 - Rohit re-copies changed sections into his free Figma file before sending.

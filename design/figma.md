@@ -963,3 +963,18 @@ Same layout as "Orange / Onboarding / B. Questions": numbered sub-sections in on
 - Order: greeting with a view switcher, notifications and Ask; date control (Today, arrows, calendar); Tonight photo hero with a glass panel; Today's score 72/100 with protein, fiber and veg bars; 6 module tiles (Meal plan, Shop, Scan, Health data, Progress, Joyful Bites); Your table today as a sideways carousel; Up next rows with photos and a + to add; glass tab bar with new outline icons, active tab tinted.
 - New content to confirm: what the score measures, "6 more than Monday", fiber 21 of 38 g, and the tile status lines.
 - Open: the tiles repeat Plan, Scan, Progress and Shop from the tab bar.
+
+### Onboarding questions, account, family after client comments (10 Dec)
+- N1b background sheet: description removed. N2 activity icon: footprints (1.5 px) on Your body, height picker, typing weight.
+- "Your answers stay on this phone until you create an account." removed from all 13 onboarding screens.
+- N3 and N4: icons versions kept (photo versions archived), colourful duotone icons; N4 has an "Add your own" tile (573:2085).
+- C1 Building your plan: allergy row removed, content centred. C4 Plan taking longer and N6 Your plan is ready archived.
+- D2 Sign in: brand Smiling ü icon, subtitle removed on 3 screens, Apple and Google first. New states: wrong password (575:2075), signing in (575:2123).
+- F1 to F3 moved to new section "Profile / Family" (573:2094); new invite-by-email sheet (575:2173). New H7 Lab reports (575:2331) in "8 Health connect".
+
+### Home rounds 2 to 4 (10 Dec)
+- Round 2 (583:2134): concepts A The plate, B Your day, C Cinematic. Module links that repeated the tab bar removed. Superseded.
+- Round 3 premium (591:2173): the 3 concepts rebuilt with one top-down photo set, morning and evening versions, orange-only soft gradients. Rejected by Rohit: it kept the old dashboard's structure and added an invented tick dial. Kept for reference only.
+- Round 4 (602:2232), approved direction: one-screen hub built from the client's green hub reference. Evening 602:2233, morning 603:413. Inter. Header (avatar, "Hi, Alex", date, calendar button); hero card 342 x 236 with a food-burst photo (design/photos/gen-stew-splash-hero.png, gen-oatmeal-splash-hero.png), score ring 72/100 "Day on plan" (morning 84/100 "Yesterday on plan") and a glass row with the next meal and Start cooking; day dots (swipe the hero for other days); value row Protein, Fiber, Steps, Sleep; 2 x 3 tiles Meal plan, Shop, Scan, Health data, Progress, Joyful Bites; small glass bar Home, Ask, Me. Screenshots 480, 481.
+- SF Pro is blocked in Figma until the Apple font licence is accepted; Inter is used in its place.
+- Figma AI images made on 10 Dec: stew bowl, produce splash (lilac, then orange), oatmeal, yogurt, ice cream, vegetables, stew pot, morning oatmeal, stew splash hero, oatmeal splash hero. All saved in design/photos/gen-*.png. Contract 9.4 / 6.6: disclose these as AI-generated assets.
