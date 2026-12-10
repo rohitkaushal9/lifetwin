@@ -99,3 +99,4 @@ section 5 navigation, gap list 1, 2, 5, 10) and uses the references only for sty
 - All 3 variations: plain orange "Week" with a chevron at the right of the "Up next" heading. Opens the week view in Plan. No pill, no caps.
 - V1 and V3: page dots moved under the cards, centred.
 - Note: Week opens the same place as the Plan tab; kept because Rohit asked for it.
+- Update: "Week >" removed again (Rohit agreed). It repeated the Plan tab and the brief does not ask for it.
