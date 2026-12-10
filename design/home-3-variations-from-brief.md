@@ -233,3 +233,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 11 Dec: V2 score card padding reduced to 16 px all round, arc-to-row gap 16 px (card 235 px tall).
 - 11 Dec: V2 avatars now use the strong colours from V5 (pink A with orange ring, blue J, purple M, mustard R, white initials); badge orange matched.
 - 11 Dec: board "Score card background options" (under the screens) with 4 soft-orange backgrounds for the V2 score card: A soft peach gradient, B warm glow inside the arc, C pale peach tint, D cream with corner glows. Awaiting pick.
+- 11 Dec: V4 date line replaced by a week strip (Rohit ref): M-S letters, progress bar per day (Mon-Wed full orange, Thu 10 today half and bold, Fri-Sun grey track), dates below, round white calendar button on the right. 16 px below the greeting. Note: earlier Rohit asked for a single date; this is a V4-only change on his request.
