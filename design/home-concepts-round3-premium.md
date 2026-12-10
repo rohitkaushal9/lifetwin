@@ -30,3 +30,11 @@ Each concept has an evening full scroll and a morning first screen. The morning 
 
 ## Placeholders to confirm before the client sees them
 72%, 84% yesterday, protein 48 of 90 g, fiber 21 of 38 g, veg 3 of 5 cups, LDL 128 mg/dL, 2 of 2 days, avg steps 6.2k, avg sleep 7.2 h, 12 items on the list.
+
+## Orange-only colour pass (Rohit, 10 Dec)
+"Use the orange matching gradients, don't go totally different." Every gradient now stays in the orange family (peach, apricot, coral, amber, cream):
+- B hero field: peach, apricot and coral (evening), honey and cream (morning). No pink, lilac or blue.
+- Nutrient rings: Protein orange, Fiber amber, Veg coral.
+- Health data card: peach to apricot, orange heart icon.
+- Shop photo: regenerated on a warm apricot background (design/photos/gen-produce-splash-orange.png).
+Kept on purpose: green for "Fits everyone" and the eaten ticks (status), and the pastel person colours (each person needs their own colour).
