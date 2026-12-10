@@ -186,3 +186,6 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 ## V5 Up next cards in V4 colours (11 Dec)
 - Rohit: V5 keeps its tall swipe cards but uses V4's card colours: tonight = orange gradient with white text, suggested = peach gradient with dark text and orange Add, tomorrow = white.
 - Order now tonight, suggested, tomorrow (same as V4 and the brief: tonight first).
+- Correction (Rohit): the colour change was meant for V4, not V5. V5 cards are back to white with their previous order (suggested first).
+- V4 Up next: the stacked cards are replaced by V5-style tall swipe cards (224 x 270, round plate) in V4's colours: tonight orange with white text, suggested peach with orange Add, tomorrow white. Order tonight, suggested, tomorrow. V4 is now 966 px tall.
+- Review strip of the three V4 cards sits under V4 (screenshot 508-home-V4-up-next-cards.png).
