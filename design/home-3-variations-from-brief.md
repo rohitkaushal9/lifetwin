@@ -231,3 +231,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - Tab "Kitchen" renamed "Shop" with a shopping bag icon (1.5 px stroke) in V2, V4, V5. Tab bar is now Home, Meals, Scan, Ask, Shop. Shop still holds the shopping list and the stock at home (List / Stock tabs inside).
 - 11 Dec: V2 score card now solid white (no glass), 24 px padding all round, 24 px gap arc to Food/Activity/Sleep row, columns centred in equal thirds.
 - 11 Dec: V2 score card padding reduced to 16 px all round, arc-to-row gap 16 px (card 235 px tall).
+- 11 Dec: V2 avatars now use the strong colours from V5 (pink A with orange ring, blue J, purple M, mustard R, white initials); badge orange matched.
