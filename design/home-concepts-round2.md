@@ -32,6 +32,9 @@ References used: Superpower, the food analyzer (fresh produce photo), ZOE (photo
 | 38 | Score and trends | Score ring with a bubble | Large score, trend line, nutrient rings | Compact score with bars |
 | 39 | Images and icons | Top-down bowl, photo cards | Food thumbnails | Full-screen photo, produce splash |
 
+## No repeats (Rohit, 10 Dec)
+The tab bar is Home, Plan, Scan, Ask and Me, so Home never shows Plan or Scan as a module link. Home only links to Shop, Health data, Progress and Joyful Bites.
+Shop and Joyful Bites use photo cards. Health data and Progress use data cards that show a live value: LDL 128 mg/dL, and 2/2 days with a trend line.
+
 ## Open in all three
-- The tab bar repeats Plan and Scan from the module links. After the pick: keep the tab bar to Home, Scan, Ask and Me, or keep the full set.
 - The score values (72, "6 more than Monday", fiber 21 of 38 g) are placeholders until we define what the score measures.
