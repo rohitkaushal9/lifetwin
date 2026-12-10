@@ -25,3 +25,18 @@ Shared by Rohit as screenshots. These come from Rohit's copy of the file, not fr
 
 ## New team member
 - Anusha is now commenting alongside Gowtham.
+
+## Onboarding, B. Questions (N1 to N3)
+
+| # | Screen | Comment | Action (done 10 Dec) |
+|---|---|---|---|
+| 8 | N1 About you | "good to go" | No change. |
+| 9 | N1b Your background (sheet) | "good to go but remove the description under the main heading" | Removed "Some health risks differ..." and tightened the sheet by 48 px. |
+| 10 | N1 birthday picker | "good to go" | No change. |
+| 11 | N2 Your body | "change this icon but the rest is good to go" | Replaced the runner with an outline footprints icon, 1.5 px, matching the N3 icons. |
+| 12 | N2 Your body | "we can remove this line" (the line "Your answers stay on this phone until you create an account.") | Removed it from all 13 onboarding screens that had it, including C1, to stay consistent. |
+| 13 | N2 height picker | "good to go" | Footprints icon here too. |
+| 14 | N2 typing weight | "change the icon" | Footprints icon. |
+| 15 | N3 What matters most (photos vs icons) | "the next screen with the icons is better than this" | Kept the icons version (renamed "N3 What matters most"). The photo version is in the Archive. |
+
+Note: N4 and N5 also have photo and icon versions. We are waiting for his comments on those before choosing.
