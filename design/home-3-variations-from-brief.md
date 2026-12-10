@@ -182,3 +182,7 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 ## V4 feature row from V2 (11 Dec)
 - Rohit: V4 now uses V2's feature row (white card, tinted circles with line icons: pink Joyful Bites, blue Health Connect, indigo Lab report, orange Progress; thin dividers). The orange glass 3D icons are no longer used in V4.
 - Labels set to 11 px in V2 and V4 so "Health Connect" no longer touches the dividers.
+
+## V5 Up next cards in V4 colours (11 Dec)
+- Rohit: V5 keeps its tall swipe cards but uses V4's card colours: tonight = orange gradient with white text, suggested = peach gradient with dark text and orange Add, tomorrow = white.
+- Order now tonight, suggested, tomorrow (same as V4 and the brief: tonight first).
