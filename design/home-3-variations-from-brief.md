@@ -122,3 +122,12 @@ Figma node 644:2242, next to V3. Screenshot design/screenshots/505-home-V4-bold-
 - V4 update (Rohit): feature circles use 3D frosted orange glass icons (ice cream cone, watch with pulse, clipboard with test tube) on peach. AI-generated with Figma AI (gpt-image-2.5-flare), saved in design/photos/gen-icon3d-*.png; disclose to the client with the other AI assets.
 - V4 update (Rohit): arrow buttons removed from the Up next cards; the whole card opens the meal.
 - V4 update (Rohit, "Browse by type" reference): features are now one white card with three small rounded-square tiles (64 px, radius 20, white inner edge, soft shadow) holding the 3D orange glass icons, small 12 px labels below. No heading added.
+
+## 11 Dec: V5 Soft white (UI from Rohit's "craving" food-app reference, content unchanged)
+Figma node 650:2242 next to V4; its three Up next cards side by side in 651:2345. Screenshots 507 and 508.
+- Same content as V1 to V4. Not taken from the reference: its search bar, "Browse by type" heading and kcal line (not in our content).
+- Big bold greeting (30 px Semi Bold), date line under it.
+- Score: white card, 72 / 100 in bold with a short orange bar on the left; Food 80, Activity 64, Sleep 70 as three small rings with the number inside on the right.
+- Features: three small rounded-square tiles with the 3D orange glass icons, sitting on the background (no card), labels below.
+- Up next: tall white cards that scroll sideways. Time or "Suggested for you" on top, dish name in bold, a large round plate below; the suggestion card has an orange Add button.
+- Same header and footer as V2 (pastel faces, glass tab bar, floating Ask).
