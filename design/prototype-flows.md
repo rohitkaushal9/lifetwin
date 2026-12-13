@@ -46,3 +46,4 @@ Section "Meals options: date picker (D1 to D4)" (775:652), to the right:
 Placeholders by me: breakfast/lunch/snack dishes and their why lines, "Up next" (C), "Pumpkin salad".
 - 14 Dec: Rohit picked option B (photo strip + card, Eaten main, Swap/Replace round icon buttons) and date picker D2 (meal dots, selected day as orange tile). Applied to M1; D2 applied to M1-M4 (M2/M3 Sunday unplanned = no dots, M4 Sunday planned = 4 dots). Prototype: tap 13 on M1 -> M2; tap 10 on M2-M4 -> M1. Option sections A-C and D1-D4 kept for reference.
 - 14 Dec: M1 dinner card back to the old swipe look (330 wide, centred) with peek cards: left = snack (lilac), right = tomorrow breakfast (butter).
+- 14 Dec: M1 spacing tightened (plate 140, card 424 -> 355, gaps 12-16, rows 8 apart); screen 1074 -> 968.
