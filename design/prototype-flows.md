@@ -44,3 +44,4 @@ Section "Meals options: date picker (D1 to D4)" (775:652), to the right:
 - D3 Day stepper: previous / next buttons, "Thursday / Dec 10", small bars for the week below.
 - D4 Month calendar sheet: opens from "Dec 7 - 13"; month grid, this week highlighted, planned days dotted, today filled (brief: pick any day, back 120 days).
 Placeholders by me: breakfast/lunch/snack dishes and their why lines, "Up next" (C), "Pumpkin salad".
+- 14 Dec: Rohit picked option B (photo strip + card, Eaten main, Swap/Replace round icon buttons) and date picker D2 (meal dots, selected day as orange tile). Applied to M1; D2 applied to M1-M4 (M2/M3 Sunday unplanned = no dots, M4 Sunday planned = 4 dots). Prototype: tap 13 on M1 -> M2; tap 10 on M2-M4 -> M1. Option sections A-C and D1-D4 kept for reference.
