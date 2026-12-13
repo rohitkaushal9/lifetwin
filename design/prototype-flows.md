@@ -28,3 +28,4 @@ Section "Meals (Plan week), from the Meals tab" (763:412), right of the Home sec
 - Links: M1 week "13" -> M2; Plan this day -> M3; M3 moves on by itself after 2 s -> M4.
 - Not included from the old app (waiting for Rohit): "Plan this week" button, "Familiar foods" line, "Tap Log" tip, "+ Log" buttons.
 - Sample dishes and the M2 helper line are placeholders.
+- 14 Dec: M1 now also has the "My meals" row under Weekend meal prep (same as M2 and the old app).
