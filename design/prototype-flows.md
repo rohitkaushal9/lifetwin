@@ -18,3 +18,13 @@ Not linked yet (no screen exists): Home tab bar items, Joyful Bites, Lab report,
 - Row 1, left to right, every flow in order: "1 New user" sections (Get started, the questions, Building your plan, Create account), then "2 Returning user: sign in", "3 Try first: sample family", "4 Invited member", "5 After login, from Profile: Family".
 - Row 2: "Home (dashboard), after sign-up or sign-in", under the first section. Every flow ends there.
 - 14 Dec: profile menu (side drawer from the profile icon) placed over Home option 4 in the Home section; linked: profile icon -> drawer, Close/scrim -> Home, Family & sharing -> F1 Family, Health data -> F3 Connect your health data.
+
+## Meals (Plan week), 14 Dec
+Section "Meals (Plan week), from the Meals tab" (763:412), right of the Home section.
+- M1 Plan week (today): week row, today's meal as a swipe card (why-this-meal, portions, Swap / Replace / Eaten), meal selector, Weekend meal prep.
+- M2 Sunday, nothing planned: Plan this day button, Weekend meal prep, My meals (as in the old app).
+- M3 Planning Sunday: loading with skeleton cards.
+- M4 Sunday planned: 4 meals in Home's card style, each with "Groceries needed" (as in the old app).
+- Links: M1 week "13" -> M2; Plan this day -> M3; M3 moves on by itself after 2 s -> M4.
+- Not included from the old app (waiting for Rohit): "Plan this week" button, "Familiar foods" line, "Tap Log" tip, "+ Log" buttons.
+- Sample dishes and the M2 helper line are placeholders.
