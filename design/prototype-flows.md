@@ -62,3 +62,4 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - Links: M1 Swap -> M5 -> Chicken curry -> M6 -> Undo -> M1; M1 Replace -> M7 -> Close -> M1; M1 Eaten -> M8 -> Undo -> M1; Weekend meal prep row (M1, M2) -> M9; My meals row (M1, M2) -> M10; Back on M9/M10 goes back.
 - Mine: dish names and their one-line reasons, "Not eaten yet", the M10 layout (old app only has the row "What you ate, by day or week").
 - 14 Dec: M9 Order of work: rail moved to the left with an orange dot per step; times and steps beside it, nothing crosses.
+- 14 Dec: stew photo recut (design/photos/cutouts/stew-bowl-peppers.png): round cutout at the bowl rim, no cream background. Applied to Home option 4, drawer, M1, M5, M7, M8, M10 and the option boards.
