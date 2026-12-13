@@ -69,3 +69,4 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - 14 Dec, Rohit: M2 empty card keeps the calendar icon and the line "Breakfast, lunch, dinner and a snack, built from what's in your kitchen."
 - 14 Dec: dinner photo on M1, M6, M8 is 120 px (was 140) so both rows end above the raised Scan button at 844.
 - 14 Dec: My meals icon changed from plate to a food diary (book with fork) on M1, M2, M6, M8.
+- 14 Dec: M10 My meals (day) rebuilt from the client app line "What you ate, by day or week": back, title, Day/Week switch, the Meals week strip (Thu selected), Thursday Dec 10 with the 3 eaten meals (breakfast, lunch, snack; dinner not eaten yet so not listed). Opened from the My meals row on M1, M2, M6, M8; Back returns. Week view not built yet.
