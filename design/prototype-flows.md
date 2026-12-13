@@ -94,3 +94,8 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - 14 Dec: Gowtham #33 (basic 7-day strip). Rohit picked option C: one white capsule, the selected day opens into an orange tile (Thu 10 + "Today"; on M7-M9 "Sun 13"), today in orange text when not selected, orange dot under planned days. Applied to M1, M3-M9; tap links kept (13 -> M7, 10 -> M1); content moved up 20 px; options board deleted. "Dec 7 - 13" dropdown stays for older weeks (120 days).
 - 14 Dec: "Dec 7 - 13 v" removed from M1, M3-M9 (it repeated the week). Replaced by a 40 px round white calendar button on the title line; it will open the month calendar for older days (up to 120 days). Calendar sheet still to design.
 - 14 Dec: Rohit prefers "Dec 7 - 13 v" over the calendar button; restored on M1, M3-M9. It opens the older-weeks picker (up to 120 days), still to design.
+
+## Cook mode (14 Dec)
+- Brief: "Meal detail -> ... -> Cook mode (step-by-step)"; meal status planned/cooked/skipped. Section "Meals 5: Cook mode" (819:478): C1-C3 Step 1/2/3 of 3. Close, dish name, 3-part progress, same stew bowl as Today/Meal detail, step text copied word for word from Meal detail Method, Back / Next step / Finish cooking. No tab bar while cooking.
+- Links: Meal detail Start cooking -> C1; Next -> next step; Back -> previous; Close -> Meal detail; Finish cooking -> M1 Today.
+- Left out (old app only, not in brief): per-step ingredients, step timers, per-step tips, All steps sheet, "Dinner is ready" screen. Open: how Today shows the dinner as cooked after Finish.
