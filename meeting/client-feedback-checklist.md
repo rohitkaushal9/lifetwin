@@ -104,7 +104,7 @@ Rohit rejected the earlier rounds for following Gowtham's old app. New main set:
 |---|---|---|---|
 | G1 | Home: go with option 4 | Options 1-3 moved to Archive; section 09 holds only option 4 | Done |
 | G2 / A5 | Profiles too big; mark the logged-in user | Smaller J/M/R faces, Alex 40 px with orange ring and "You" under it | Done |
-| G3 | Icons bigger / change | 3D feature icons on white 76 px tiles | Done |
+| G3 | Icons bigger / change | Gradient circles with white icons in one white card (Rohit's pick, fixed) | Done |
 | G4 | Meal cards too big | All three 100 px tall, 124 px plates | Done |
 | G5 / A6 | Dark tab bar → light | Light glass tab bar with labels (Home, Meals, Scan, Ask, Shop) | Done |
 | A1 | Food allergies: add your own | "Add your own" dashed tile on N5 | Done |
