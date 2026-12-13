@@ -49,3 +49,15 @@ Placeholders by me: breakfast/lunch/snack dishes and their why lines, "Up next" 
 - 14 Dec: M1 spacing tightened (plate 140, card 424 -> 355, gaps 12-16, rows 8 apart); screen 1074 -> 968.
 - 14 Dec: M1 photo strip aligned to the 16 px margins with equal gaps; labels 6 px under the photos.
 - 14 Dec: M1 meal photo row removed (not in the brief); cards moved up under Today. Screen 968 -> 870.
+
+## Meals actions (14 Dec)
+Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), right of the Meals section. Content reused from the reviewed Plan and cook screens (P3, P4, P5, P8), restyled to the Meals look.
+- M5 Swap sheet: "Swap tonight's dinner", 3 alternatives (Chicken curry with rice, Grilled chicken salad, Lentil soup), Show 3 more.
+- M6 Swapped (Undo): card says "Swapped in for dinner at 7:00 PM", Swap button becomes Undo.
+- M7 Replace sheet: search, From our recipes, Your own ("We check it for allergies first"), Your pick note.
+- M8 Eaten (Undo): card says "Eaten, dinner at 7:00 PM", buttons become one Undo; Thursday shows 4 of 4 dots.
+- M9 Weekend meal prep: lunches, dinners, order of work, 14 items you don't have yet, Add to shopping list.
+- M10 My meals: Day / Week, day stepper, today's meals with Eaten / Not eaten yet.
+- My meals icon changed to a bowl with spoon (meal icon) on every Meals screen.
+- Links: M1 Swap -> M5 -> Chicken curry -> M6 -> Undo -> M1; M1 Replace -> M7 -> Close -> M1; M1 Eaten -> M8 -> Undo -> M1; Weekend meal prep row (M1, M2) -> M9; My meals row (M1, M2) -> M10; Back on M9/M10 goes back.
+- Mine: dish names and their one-line reasons, "Not eaten yet", the M10 layout (old app only has the row "What you ate, by day or week").
