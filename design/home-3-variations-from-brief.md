@@ -292,3 +292,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 14 Dec: correction: D5 keeps the mail icon (Rohit only wanted the envelope drawn whole, not cut by the badge). Full envelope now on D3 email sent, D4, D5, D6.
 - 14 Dec: dark theme parked by Rohit. Night section removed from the flow board; the 3 drafts sit in Archive named "Later (night mode): ...".
 - 14 Dec: "Add your own" tap flow on N4 and N5: sheet (title "Add your own", field "Way of eating"/"Allergy", Add button, keyboard) then the screen with the new item as a selected tile placed before "Add your own". Copy and the sample values Paleo/Kiwi are placeholders for Gowtham to confirm.
+- 14 Dec: added tiles get line icons like the rest (kiwi slice, drumstick for Paleo) instead of a letter.
