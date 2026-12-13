@@ -103,3 +103,4 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - 14 Dec: Rohit: erase what the brief does not mention. Removed step timers, All steps button and the C4 All steps sheet. Tips moved under the ingredients. Next: Dinner is ready (portions, storage, Mark as eaten) is in the brief.
 - 14 Dec: C4 Dinner is ready (824:412): All 3 steps done, same stew bowl, Portions per person, leftovers line, Later / Mark as eaten. Links: Finish cooking -> C4, Mark as eaten -> M6 Eaten, Later and Close -> M1 Today.
 - 14 Dec: Rohit asked to keep the step timer (good UX). Added back on C1-C3: 10:00 Start, 18:42 running Pause, 5:00 Start. All steps sheet stays removed. C4 leftovers line broken to avoid an orphan word.
+- 14 Dec: C4 photo: cropping box removed, whole bowl (156) on a soft peach circle (180).
