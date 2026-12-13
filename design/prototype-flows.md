@@ -112,3 +112,4 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - New photos: design/photos/my-meals/chicken-tacos, lemon-chicken-potatoes, black-bean-soup, vegetable-omelette.
 - 14 Dec: Rohit: deleted Review 3 (Your pick), Review 5 (Suggestions), Review 6 (Stock & Shop). Not in the flow.
 - 14 Dec pre-send check: no TEMP nodes, no overlaps, nothing outside sections. M1c got M1's links. Taller frames: Meal detail 1765 and My meals 1055 (scroll), Home option 4 929. Message: send/2026-12-14/message-short.md.
+- 14 Dec: active tab icon is now filled on Meals screens too (bowl filled orange, steam as lines), matching the filled Home icon on Home. 12 screens.
