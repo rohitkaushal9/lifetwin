@@ -81,3 +81,9 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - Still open from the audit: Meal detail / recipe -> Cook mode (brief 6.3) not designed; M4 meals show no reason or portions until Meal detail exists; client app promises picking meals and timers on meal prep, M9 has neither (ask Gowtham).
 - 14 Dec: M12 Meal detail (2075 tall, scrolls) built from P2: "Dinner today at 7:00 PM", why this meal + vs your usual + lab source, portions per person, ingredients (6 on your shopping list), Method (3 steps from Cook mode, brief "full method"), Tips: prep ahead, pair with, family twist (For Maya), Storage (brief). Start cooking pinned. Links: tap the Today dinner card -> M12; Back; Start cooking -> P7 Cook mode step 1 (old screen, not restyled yet).
 - 14 Dec, Rohit: M12 keeps only brief items. Removed "45 min, serves 4, easy" and the Ingredients section (with "6 on your shopping list"). M12 now 1825 tall.
+- 14 Dec, Rohit: Meals restructured in flow order (row 2, after Home), screens renumbered:
+  - Meals 1: Today and meal detail: M1 Today, M2 Meal detail (was M12)
+  - Meals 2: Swap, Replace, Eaten: M3 Swap sheet (was M5), M4 Swapped (was M6), M5 Replace sheet (was M7), M6 Eaten (was M8)
+  - Meals 3: Plan another day: M7 Sunday nothing planned (was M2), M8 Planning (was M3), M9 Sunday planned (was M4)
+  - Meals 4: Weekend meal prep and My meals: M10 Weekend meal prep (was M9), M11 My meals (was M10)
+- 14 Dec, Rohit: Meal detail hero now shows the same stew bowl as the Today card, on peach; status bar dark.
