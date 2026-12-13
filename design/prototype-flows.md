@@ -48,3 +48,4 @@ Placeholders by me: breakfast/lunch/snack dishes and their why lines, "Up next" 
 - 14 Dec: M1 dinner card back to the old swipe look (330 wide, centred) with peek cards: left = snack (lilac), right = tomorrow breakfast (butter).
 - 14 Dec: M1 spacing tightened (plate 140, card 424 -> 355, gaps 12-16, rows 8 apart); screen 1074 -> 968.
 - 14 Dec: M1 photo strip aligned to the 16 px margins with equal gaps; labels 6 px under the photos.
+- 14 Dec: M1 meal photo row removed (not in the brief); cards moved up under Today. Screen 968 -> 870.
