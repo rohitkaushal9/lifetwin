@@ -17,3 +17,4 @@ Not linked yet (no screen exists): Home tab bar items, Joyful Bites, Lab report,
 ## Board layout (14 Dec, updated)
 - Row 1, left to right, every flow in order: "1 New user" sections (Get started, the questions, Building your plan, Create account), then "2 Returning user: sign in", "3 Try first: sample family", "4 Invited member", "5 After login, from Profile: Family".
 - Row 2: "Home (dashboard), after sign-up or sign-in", under the first section. Every flow ends there.
+- 14 Dec: profile menu (side drawer from the profile icon) placed over Home option 4 in the Home section; linked: profile icon -> drawer, Close/scrim -> Home, Family & sharing -> F1 Family, Health data -> F3 Connect your health data.
