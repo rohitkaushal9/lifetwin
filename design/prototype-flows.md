@@ -73,3 +73,4 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - 14 Dec, Rohit: "Groceries needed" (from the client app) under the dish name on M4 four cards and the dinner card on M1 and M6; not on M8 (meal already eaten). Dinner photo 104 px so rows stay above the Scan button.
 - 14 Dec, Rohit picked option 4: My meals icon is a fork and spoon on M1, M2, M6, M8; options board deleted.
 - 14 Dec: dinner card redesign options board (799:412) next to M4: A plate off the top-right corner (288 h), B white card with peach photo band (356 h), C plate off the left edge (288 h). Same content in all three. Waiting for Rohit to pick.
+- 14 Dec, Rohit picked A: dinner card on M1, M6, M8 has a 176 px plate off the top-right corner, title beside it; card 288 tall (was 334). Options board deleted.
