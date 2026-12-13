@@ -111,3 +111,4 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - Still in the review row, waiting on Rohit: Review 3 Your pick (Sunday, dinner = Chicken tacos as Your pick, lunch and snack "Changed to balance your pick"), Review 5 Suggested for you (3 ideas with Add), Review 6 Stock & Shop (need - have, by category, quantity, use note, price, check-off, Share / Send to Instacart). Review 6 vanished once and was rebuilt.
 - New photos: design/photos/my-meals/chicken-tacos, lemon-chicken-potatoes, black-bean-soup, vegetable-omelette.
 - 14 Dec: Rohit: deleted Review 3 (Your pick), Review 5 (Suggestions), Review 6 (Stock & Shop). Not in the flow.
+- 14 Dec pre-send check: no TEMP nodes, no overlaps, nothing outside sections. M1c got M1's links. Taller frames: Meal detail 1765 and My meals 1055 (scroll), Home option 4 929. Message: send/2026-12-14/message-short.md.
