@@ -98,3 +98,17 @@ Placeholders to confirm before sending: 72/100, 84/100, 48 g, 21 g, 6.2k, 7.2 h,
 
 ## Update 11 Dec: Home rebuilt from the brief
 Rohit rejected the earlier rounds for following Gowtham's old app. New main set: 3 variations built from the brief and every Home comment, see design/home-3-variations-from-brief.md (Figma 617:2231). Comments 32 to 39 are answered there; status stays Ready for client once Rohit picks one. The 5 original concepts (608:2308) and 5 reference variations (606:2253) are superseded.
+
+## 13-14 Dec feedback (Gowtham WhatsApp + Anusha Figma comments), all done 14 Dec
+| # | Feedback | What we did | Status |
+|---|---|---|---|
+| G1 | Home: go with option 4 | Options 1-3 moved to Archive; section 09 holds only option 4 | Done |
+| G2 / A5 | Profiles too big; mark the logged-in user | Smaller J/M/R faces, Alex 40 px with orange ring and "You" under it | Done |
+| G3 | Icons bigger / change | 3D feature icons on white 76 px tiles | Done |
+| G4 | Meal cards too big | All three 100 px tall, 124 px plates | Done |
+| G5 / A6 | Dark tab bar → light | Light glass tab bar with labels (Home, Meals, Scan, Ask, Shop) | Done |
+| A1 | Food allergies: add your own | "Add your own" dashed tile on N5 | Done |
+| A2 | Email confirmation screens | D5 "Confirming your email…" (logo in progress ring) + D6 "This link has expired" with "Send a new link" (copy is a placeholder, confirm with Gowtham) | Done |
+| A3 | Floating labels in sign-in fields | "Email" / "Password" small labels inside filled fields (typing, wrong password, signing in) | Done |
+| A4 | Signing in fades the page | Page stays bright; only the button shows spinner + "Signing in…" | Done |
+| A7 | Night mode mockups | New section "Night mode (dark theme preview)": Home option 4, Sign in, N4 Way you like to eat | Done |
