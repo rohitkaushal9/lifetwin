@@ -87,3 +87,4 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
   - Meals 3: Plan another day: M7 Sunday nothing planned (was M2), M8 Planning (was M3), M9 Sunday planned (was M4)
   - Meals 4: Weekend meal prep and My meals: M10 Weekend meal prep (was M9), M11 My meals (was M10)
 - 14 Dec, Rohit: Meal detail hero now shows the same stew bowl as the Today card, on peach; status bar dark.
+- 14 Dec, Rohit: Order of work back on M10 Weekend meal prep (it is the "prep plan with timers" from the client app row): time column, thin line with orange dots, 4 steps. Screen 885 tall (scrolls), Stock & Shop pinned at the bottom.
