@@ -32,3 +32,15 @@ Section "Meals (Plan week), from the Meals tab" (763:412), right of the Home sec
 - 14 Dec: plate icon (My meals rows on M1/M2, empty-day card on M2) redrawn: full plate, fork and knife, centred, nothing clipped.
 - 14 Dec: plate icon replaced. My meals rows (M1, M2) = meal-log clipboard with ticks; empty-day card (M2) = calendar with plus.
 - 14 Dec: M2, M3, M4 set to the standard phone height 844 (tab bar pinned to the bottom), not shortened to fit content. M1 stays 996 because its content is longer (scrolling screen).
+
+## Meals options for Rohit to choose (14 Dec)
+Section "Meals options: Today screen (A, B, C)" (774:577), under the Meals section:
+- A Day timeline: meals on a rail by time; eaten ones are short rows with a tick; the next meal is open with why, named portions, Eaten (main) + Swap / Replace (text).
+- B Photo strip and card: four round meal photos with ticks replace the text row; card with named portions; Eaten main, Swap and Replace as round icon buttons.
+- C Simple list: four colour cards (like Sunday planned) with the why line and Eaten / Up next.
+Section "Meals options: date picker (D1 to D4)" (775:652), to the right:
+- D1 Progress rings: each date in a ring; full = day eaten, 3/4 = today, grey = planned, dashed = not planned.
+- D2 Meal dots: four dots under each date (orange eaten, light planned, none = not planned); selected day is a filled orange tile.
+- D3 Day stepper: previous / next buttons, "Thursday / Dec 10", small bars for the week below.
+- D4 Month calendar sheet: opens from "Dec 7 - 13"; month grid, this week highlighted, planned days dotted, today filled (brief: pick any day, back 120 days).
+Placeholders by me: breakfast/lunch/snack dishes and their why lines, "Up next" (C), "Pumpkin salad".
