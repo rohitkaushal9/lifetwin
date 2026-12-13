@@ -105,3 +105,8 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - 14 Dec: Rohit asked to keep the step timer (good UX). Added back on C1-C3: 10:00 Start, 18:42 running Pause, 5:00 Start. All steps sheet stays removed. C4 leftovers line broken to avoid an orphan word.
 - 14 Dec: C4 photo: cropping box removed, whole bowl (156) on a soft peach circle (180).
 - 14 Dec: Error state (brief: "designed empty, loading and error states"): M9b Couldn't plan Sunday (827:412) in Meals 3 after M9. Same card as the empty day: alert icon, "We couldn’t plan Sunday", "Check your connection and try again.", Try again -> M8 loading. Meals 4 and 5 sections shifted right 430.
+
+## 14 Dec: 6 pending items built for review
+- Approved and moved into the flow: M1b Pick a day (older weeks) sheet in Meals 1 (Dec 7 - 13 on M1 -> M1b, scrim -> M1); M1c Today (no lab report yet) in Meals 1 (reason falls back to profiles and goals, white "Upload a lab report" row); M5b Replacing (loading) in Meals 2 after the Replace sheet (auto 2 s -> M4).
+- Still in the review row, waiting on Rohit: Review 3 Your pick (Sunday, dinner = Chicken tacos as Your pick, lunch and snack "Changed to balance your pick"), Review 5 Suggested for you (3 ideas with Add), Review 6 Stock & Shop (need - have, by category, quantity, use note, price, check-off, Share / Send to Instacart). Review 6 vanished once and was rebuilt.
+- New photos: design/photos/my-meals/chicken-tacos, lemon-chicken-potatoes, black-bean-soup, vegetable-omelette.
