@@ -92,3 +92,4 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - 14 Dec, Rohit: Order of work deleted again from M10 (not in the document). Back to 844 with Stock & Shop pinned.
 
 - 14 Dec: Gowtham #33 (basic 7-day strip). Rohit picked option C: one white capsule, the selected day opens into an orange tile (Thu 10 + "Today"; on M7-M9 "Sun 13"), today in orange text when not selected, orange dot under planned days. Applied to M1, M3-M9; tap links kept (13 -> M7, 10 -> M1); content moved up 20 px; options board deleted. "Dec 7 - 13" dropdown stays for older weeks (120 days).
+- 14 Dec: "Dec 7 - 13 v" removed from M1, M3-M9 (it repeated the week). Replaced by a 40 px round white calendar button on the title line; it will open the month calendar for older days (up to 120 days). Calendar sheet still to design.
