@@ -68,3 +68,4 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - 14 Dec, Rohit: My meals stays (it is in the client's current app, "What you ate, by day or week"). Row back on M1, M2, M6, M8 under Weekend meal prep as one grouped list, plate with fork and knife icon. It has no screen to open yet.
 - 14 Dec, Rohit: M2 empty card keeps the calendar icon and the line "Breakfast, lunch, dinner and a snack, built from what's in your kitchen."
 - 14 Dec: dinner photo on M1, M6, M8 is 120 px (was 140) so both rows end above the raised Scan button at 844.
+- 14 Dec: My meals icon changed from plate to a food diary (book with fork) on M1, M2, M6, M8.
