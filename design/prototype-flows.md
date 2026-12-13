@@ -61,3 +61,4 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - My meals icon changed to a bowl with spoon (meal icon) on every Meals screen.
 - Links: M1 Swap -> M5 -> Chicken curry -> M6 -> Undo -> M1; M1 Replace -> M7 -> Close -> M1; M1 Eaten -> M8 -> Undo -> M1; Weekend meal prep row (M1, M2) -> M9; My meals row (M1, M2) -> M10; Back on M9/M10 goes back.
 - Mine: dish names and their one-line reasons, "Not eaten yet", the M10 layout (old app only has the row "What you ate, by day or week").
+- 14 Dec: M9 Order of work: rail moved to the left with an orange dot per step; times and steps beside it, nothing crosses.
