@@ -63,3 +63,8 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - Mine: dish names and their one-line reasons, "Not eaten yet", the M10 layout (old app only has the row "What you ate, by day or week").
 - 14 Dec: M9 Order of work: rail moved to the left with an orange dot per step; times and steps beside it, nothing crosses.
 - 14 Dec: stew photo recut (design/photos/cutouts/stew-bowl-peppers.png): round cutout at the bowl rim, no cream background. Applied to Home option 4, drawer, M1, M5, M7, M8, M10 and the option boards.
+
+- 14 Dec, brief-only pass on Meals M1-M9: removed eaten dots (now one dot per planned day), side peek cards, M3 loading text and spinner, M4 "Groceries needed", M5 subtitle / reason lines / Show 3 more, M6 extra line, M7 allergy and reason lines, M8 Undo (Eaten shows as done), M9 "About 2 hours", Order of work and item count. M9 button renamed "Stock & Shop" (brief name). M10 My meals screen and the icon options board deleted.
+- 14 Dec, Rohit: My meals stays (it is in the client's current app, "What you ate, by day or week"). Row back on M1, M2, M6, M8 under Weekend meal prep as one grouped list, plate with fork and knife icon. It has no screen to open yet.
+- 14 Dec, Rohit: M2 empty card keeps the calendar icon and the line "Breakfast, lunch, dinner and a snack, built from what's in your kitchen."
+- 14 Dec: dinner photo on M1, M6, M8 is 120 px (was 140) so both rows end above the raised Scan button at 844.
