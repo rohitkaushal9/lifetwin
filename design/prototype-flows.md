@@ -90,3 +90,5 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - 14 Dec, Rohit: Order of work back on M10 Weekend meal prep (it is the "prep plan with timers" from the client app row): time column, thin line with orange dots, 4 steps. Screen 885 tall (scrolls), Stock & Shop pinned at the bottom.
 - 14 Dec, Rohit: M2 Meal detail spacing tightened: 24 px from each card to the next section title, 20 px from the Tips card to Start cooking; bottom bar fade removed so it does not cover the card. Screen 1765 tall.
 - 14 Dec, Rohit: Order of work deleted again from M10 (not in the document). Back to 844 with Stock & Shop pinned.
+
+- 14 Dec: Gowtham #33 (basic 7-day strip). Rohit picked option C: one white capsule, the selected day opens into an orange tile (Thu 10 + "Today"; on M7-M9 "Sun 13"), today in orange text when not selected, orange dot under planned days. Applied to M1, M3-M9; tap links kept (13 -> M7, 10 -> M1); content moved up 20 px; options board deleted. "Dec 7 - 13" dropdown stays for older weeks (120 days).
