@@ -29,3 +29,4 @@ Section "Meals (Plan week), from the Meals tab" (763:412), right of the Home sec
 - Not included from the old app (waiting for Rohit): "Plan this week" button, "Familiar foods" line, "Tap Log" tip, "+ Log" buttons.
 - Sample dishes and the M2 helper line are placeholders.
 - 14 Dec: M1 now also has the "My meals" row under Weekend meal prep (same as M2 and the old app).
+- 14 Dec: plate icon (My meals rows on M1/M2, empty-day card on M2) redrawn: full plate, fork and knife, centred, nothing clipped.
