@@ -289,3 +289,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 14 Dec: Rohit fixed the Home feature icons: gradient circles with white line icons in one white card (from old option 2). Option 4 and its night copy use them; do not change again.
 - 14 Dec: meal card corner radius 32 -> 20 px on option 4 and its night copy (Rohit).
 - 14 Dec: D5 Confirming your email: mail icon replaced by the app logo inside the progress ring (Anusha sample; Rohit asked why the mail icon).
+- 14 Dec: correction: D5 keeps the mail icon (Rohit only wanted the envelope drawn whole, not cut by the badge). Full envelope now on D3 email sent, D4, D5, D6.
