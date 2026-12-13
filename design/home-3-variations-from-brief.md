@@ -287,3 +287,4 @@ Answers Gowtham's "too clumsy" comment: every variation now uses the same spacin
 - 11 Dec: option 4 meal cards made identical and shorter (Rohit): all three 120 px, label 13 px, title one line 19 px, 150 px plate bleeding right, Add bottom-left on the suggested card. Screen 965 px. Screenshot 525.
 - 14 Dec: Gowtham/Anusha round applied. Home option 4 only (1-3 archived), smaller faces + "You", larger 3D icons, 100 px meal cards, light glass tab bar. New D5/D6, sign-in floating labels, bright signing-in state, N5 Add your own, night mode section. Screens 526-529.
 - 14 Dec: Rohit fixed the Home feature icons: gradient circles with white line icons in one white card (from old option 2). Option 4 and its night copy use them; do not change again.
+- 14 Dec: meal card corner radius 32 -> 20 px on option 4 and its night copy (Rohit).
