@@ -14,10 +14,6 @@ Open Prototype mode (Play) and pick a flow from the list on the left.
 Also linked: every Back (goes back), every Skip (next question), Apple/Google on Create account (→ Confirming), Link has expired → Send a new link (→ Check your email), Home profile button → Family, Home Health Connect → Connect your health data.
 Not linked yet (no screen exists): Home tab bar items, Joyful Bites, Lab report, Progress, meal cards.
 
-## Board layout (14 Dec)
-One row per flow, same numbers as the prototype flows:
-1. Row 1, "1 New user: 01 Get started" … "1 New user: 09 Home" (left to right).
-2. Row 2, "2 Returning user: sign in": Sign in → typing → signing in → wrong password → reset password → email sent.
-3. Row 3, "3 Try first: sample family".
-4. Row 4, "4 Invited member: join a household".
-5. Row 5, "5 After login, from Profile: Family": Family → Add a person → invite by email → Edit person → Connect your health data.
+## Board layout (14 Dec, updated)
+- Row 1, left to right, every flow in order: "1 New user" sections (Get started, the questions, Building your plan, Create account), then "2 Returning user: sign in", "3 Try first: sample family", "4 Invited member", "5 After login, from Profile: Family".
+- Row 2: "Home (dashboard), after sign-up or sign-in", under the first section. Every flow ends there.
