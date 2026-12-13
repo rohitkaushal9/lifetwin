@@ -111,4 +111,4 @@ Rohit rejected the earlier rounds for following Gowtham's old app. New main set:
 | A2 | Email confirmation screens | D5 "Confirming your email…" (logo in progress ring) + D6 "This link has expired" with "Send a new link" (copy is a placeholder, confirm with Gowtham) | Done |
 | A3 | Floating labels in sign-in fields | "Email" / "Password" small labels inside filled fields (typing, wrong password, signing in) | Done |
 | A4 | Signing in fades the page | Page stays bright; only the button shows spinner + "Signing in…" | Done |
-| A7 | Night mode mockups | New section "Night mode (dark theme preview)": Home option 4, Sign in, N4 Way you like to eat | Done |
+| A7 | Night mode mockups | Parked by Rohit 14 Dec ("design after some time"). First drafts kept in Archive as "Later (night mode)" | Later |
