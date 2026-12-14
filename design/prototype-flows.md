@@ -150,3 +150,4 @@ Rohit picked A (deal receipt card) with an orange Send to Instacart button and n
 - Links to S1 (848:413): Stock & Shop on M10; "Groceries needed" text on M1, M1b, M1c, M3, M4, M5, M5c, M9 (text only, meal cards keep their own links: M1/M1c card -> Meal detail); Shop tab on 15 tab bars in Home and Meals sections.
 Screenshot 576.
 - 2026-12-15: Rohit liked the older bar, so the bottom is now a white bar: "About $19" (sum of items to buy), "Within budget, $1.50 saved" (budget = weekly spend from Food style setup), orange "Send your list" button (opens Instacart or share sheet, as in the older S7 Send your list sheet). Screenshot 577.
+- 2026-12-15: Rohit liked the older "Add an item" row (peach + circle, white pill). Cloned it under "Estimated Kroger prices"; header + button removed, Share moved to the right edge. Row not linked yet (Add item screen is next). Screenshot 578.
