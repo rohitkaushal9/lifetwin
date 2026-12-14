@@ -115,3 +115,10 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
 - 14 Dec: active tab icon is now filled on Meals screens too (bowl filled orange, steam as lines), matching the filled Home icon on Home. 12 screens.
 - 14 Dec QA before sending: straight apostrophes made curly on 7 texts (Today’s score, Swap tonight’s dinner, Replace tonight’s dinner, Ray’s lab report, what’s in your kitchen, We’re…). Replace sheet: Use “vegetable soup” curly quotes. Bug fixed: Replacing went to the Swapped (curry) screen; new M5c Replaced (836:412) shows Chickpea and vegetable soup with Swap button; links soup option -> M5b -> M5c. Temp colour board deleted; dinner card colour not changed yet.
 - 14 Dec UX writing pass: reason lines "Iron for Jordan and less salt for Ray, based on Ray’s Nov 12 lab." (no ambiguous "his", no extra comma) on Today/Eaten/Swapped/Replaced; no-lab line matched; My meals row "What you ate each day" (11 screens); error helper "Check your internet connection."; Cook step 3 "Next: Serve each person’s portion."
+
+## Shop module (14 Dec)
+- Brief 6.4: need - have (pantry) = buy; grouped by category; quantity, estimated price, use note, check-off, bought state; from plan, scans or manual; Send to Instacart or share sheet; Kroger prices and deals; savings tracking; pantry fed by fridge scans.
+- Section "Shop 1: Shopping list (3 options)" (839:412) after Cook mode. Same data in all three (this week's stew items, 6 to buy, 1 bought, about $12, Kroger deal on beef, saved $12.40, olive oil and smoked paprika in pantry). Share and Add item buttons top right; Shop tab active (filled bag).
+  A calm: summary card (to buy / you have / estimated), savings row, grouped list, pantry row, sticky Send to Instacart.
+  B orange total: orange card with total, progress and Send to Instacart; photo rows; savings; pantry list with photos.
+  C tabs: To buy / In your pantry tabs, photo rows, sticky total bar with Send to Instacart.
