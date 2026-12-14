@@ -139,3 +139,6 @@ Question for Gowtham when this module is sent: "The brief has no Pantry screen, 
 
 ## 2026-12-15 Shopping list: savings + Send, 3 options
 Rohit: bottom looks basic. Section "Shop 1b: Savings and Send (3 options)": A deal receipt card (big $12.40, perforation, notches) + dark Send to Instacart with cart and arrow; B one dock (peach savings strip + orange Send button); C peach savings banner + Send to Instacart with round Share button in the bar (header Share removed). Brief items only: savings tracking, Kroger deals, Instacart, share sheet. Screenshot 574.
+
+## 2026-12-15 Shopping list: option A applied
+Rohit picked A (deal receipt card) with an orange Send to Instacart button and no icons on the button. A replaced S1 in "Shop 1: Shopping list" (node 848:413); options section and B/C deleted. Screenshot 575.
