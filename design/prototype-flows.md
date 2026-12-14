@@ -132,3 +132,7 @@ Rohit shared the old app's Stock & Shop screens (Inventory / Shopping list) and 
 
 ## 2026-12-15 Stock & Shop: brief-only pass
 Rohit: "remove the extra things, we are going on the document basis". Removed: plan card + progress bar, "already in your pantry" note, "about $12" total and "6 to buy" (bar is now only Send to Instacart), tab counts, Meal ideas button, "Last scan" line, pantry categories and pantry quantities. No quantity stepper (brief shows quantities, doesn't say they can be changed). Screenshot 572.
+
+## 2026-12-15 Shop: Pantry tab removed
+The brief's screen inventory has Shopping list and Scan result, no Pantry screen. Removed S2 Pantry and the Shopping list / Pantry tabs; S1 is now "Shopping list" (section "Shop 1: Shopping list"). Pantry shows on the fridge Scan result (list of what you have, add to pantry, meal ideas) and as "Need X, have Y" on list rows.
+Question for Gowtham when this module is sent: "The brief has no Pantry screen, so the pantry shows only on the fridge scan result. Do you want a screen to view and edit pantry items?" Screenshot 573.
