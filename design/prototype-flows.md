@@ -136,3 +136,6 @@ Rohit: "remove the extra things, we are going on the document basis". Removed: p
 ## 2026-12-15 Shop: Pantry tab removed
 The brief's screen inventory has Shopping list and Scan result, no Pantry screen. Removed S2 Pantry and the Shopping list / Pantry tabs; S1 is now "Shopping list" (section "Shop 1: Shopping list"). Pantry shows on the fridge Scan result (list of what you have, add to pantry, meal ideas) and as "Need X, have Y" on list rows.
 Question for Gowtham when this module is sent: "The brief has no Pantry screen, so the pantry shows only on the fridge scan result. Do you want a screen to view and edit pantry items?" Screenshot 573.
+
+## 2026-12-15 Shopping list: savings + Send, 3 options
+Rohit: bottom looks basic. Section "Shop 1b: Savings and Send (3 options)": A deal receipt card (big $12.40, perforation, notches) + dark Send to Instacart with cart and arrow; B one dock (peach savings strip + orange Send button); C peach savings banner + Send to Instacart with round Share button in the bar (header Share removed). Brief items only: savings tracking, Kroger deals, Instacart, share sheet. Screenshot 574.
