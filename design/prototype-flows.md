@@ -143,3 +143,9 @@ Rohit: bottom looks basic. Section "Shop 1b: Savings and Send (3 options)": A de
 ## 2026-12-15 Shopping list: option A applied
 Rohit picked A (deal receipt card) with an orange Send to Instacart button and no icons on the button. A replaced S1 in "Shop 1: Shopping list" (node 848:413); options section and B/C deleted. Screenshot 575.
 - 2026-12-15: removed the leftover white bar behind Send to Instacart (it held the old total). Button now stands alone, 358x52. Checked the page: no other single-button white wrappers.
+
+## 2026-12-15 Shopping list: brief gaps filled
+- "Estimated Kroger prices" under the title (brief: estimated prices, Kroger store prices).
+- Bananas in Produce, "Added by you" (manual); Plain Greek yogurt in new Dairy group, "From your scan" (scans). Plan items keep "For the stew".
+- Links to S1 (848:413): Stock & Shop on M10; "Groceries needed" text on M1, M1b, M1c, M3, M4, M5, M5c, M9 (text only, meal cards keep their own links: M1/M1c card -> Meal detail); Shop tab on 15 tab bars in Home and Meals sections.
+Screenshot 576.
