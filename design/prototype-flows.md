@@ -153,3 +153,12 @@ Screenshot 576.
 - 2026-12-15: Rohit liked the older "Add an item" row (peach + circle, white pill). Cloned it under "Estimated Kroger prices"; header + button removed, Share moved to the right edge. Row not linked yet (Add item screen is next). Screenshot 578.
 - 2026-12-15: category headings (Produce, Meat, Dairy, Pantry) changed from Medium 13 grey to Inter Semi Bold 17 ink, matching Meals headings (Today, Lunches, Dinners); spacing reflowed. Audit: no other small grey headings on Home/Meals/Shop screens ("Dec 7 – 13" is the week label, kept). Screenshot 579.
 - 2026-12-15: removed the receipt savings card (one savings number on screen; monthly savings tracking moves to Shopping summary), removed header Share (Send your list covers Instacart + share sheet), bought items moved to a "Bought" group at the end (no duplicate "Bought" label). Screenshot 580 (taken before the label removal).
+
+## 2026-12-15 Shop module, full build from brief 6.4
+Rohit: "make the full module according to the document, no questions." Board 269:1066 widened to 17250.
+- Shop 1 (839:412): S1 list (848:413); S1b Item added, Lemons highlighted with Undo in place, total About $21; S1c Empty (still life, "Your list is empty", Plan meals -> M1); S1d Building your list from this week's plan (skeletons, auto -> S1); S1e Prices unavailable (Kroger prices error card + Try again, prices removed, bar "8 items / Prices unavailable").
+- Shop 2 (858:2238): S2 Add an item sheet (Item, Quantity, Category, Add to list -> S1b); S3 Item sheet for the beef (You need / You have / To buy = need minus have; Kroger price $6.99 -> $5.49, You save $1.50; Mark as bought; Remove from list).
+- Shop 3 (858:2509): S4 Send your list (Send to Instacart / Share the list); S5 Adding to Instacart (auto -> S6); S6 Your Instacart cart is ready; S6b Couldn't reach Instacart (Try again / Share the list instead); S7 Share sheet (Messages, Mail, Notes, More, Copy list).
+- Shop 4 (858:3142): S8 Shopping summary = savings tracking: $12.40 saved with Kroger deals (= 1.50+4.10+3.60+3.20), $50 weekly budget, 4 weeks with spend vs budget. Opened by tapping the total in the bar.
+- Not built here (brief puts them in Scan): fridge photo scan that fills the pantry.
+Screenshots 581-584.
