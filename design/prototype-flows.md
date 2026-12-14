@@ -151,3 +151,4 @@ Rohit picked A (deal receipt card) with an orange Send to Instacart button and n
 Screenshot 576.
 - 2026-12-15: Rohit liked the older bar, so the bottom is now a white bar: "About $19" (sum of items to buy), "Within budget, $1.50 saved" (budget = weekly spend from Food style setup), orange "Send your list" button (opens Instacart or share sheet, as in the older S7 Send your list sheet). Screenshot 577.
 - 2026-12-15: Rohit liked the older "Add an item" row (peach + circle, white pill). Cloned it under "Estimated Kroger prices"; header + button removed, Share moved to the right edge. Row not linked yet (Add item screen is next). Screenshot 578.
+- 2026-12-15: category headings (Produce, Meat, Dairy, Pantry) changed from Medium 13 grey to Inter Semi Bold 17 ink, matching Meals headings (Today, Lunches, Dinners); spacing reflowed. Audit: no other small grey headings on Home/Meals/Shop screens ("Dec 7 – 13" is the week label, kept). Screenshot 579.
