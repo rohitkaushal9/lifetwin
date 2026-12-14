@@ -122,3 +122,10 @@ Section "Meals: actions (Swap, Replace, Eaten, Meal prep, My meals)" (785:412), 
   A calm: summary card (to buy / you have / estimated), savings row, grouped list, pantry row, sticky Send to Instacart.
   B orange total: orange card with total, progress and Send to Instacart; photo rows; savings; pantry list with photos.
   C tabs: To buy / In your pantry tabs, photo rows, sticky total bar with Send to Instacart.
+
+## 2026-12-14 Shop: Stock & Shop (list + pantry)
+Rohit shared the old app's Stock & Shop screens (Inventory / Shopping list) and asked to follow them, brief only, no basic look. The 3 list options were replaced by two screens in section "Shop 1: Stock & Shop":
+- S1 Shopping list: plan card (stew, Dec 7 – 13, 1 of 7 bought, 7-step bar) + "Olive oil and paprika are already in your pantry, so they're not on the list" (need minus have); rows by category with "Need X, have Y", "For the stew", price, Kroger deal, bought state; savings line; total bar with Send to Instacart; Share + Add item.
+- S2 Pantry: Scan your fridge card (Scan fridge, Meal ideas, last scan), 9 items as cut-out tiles in Produce / Dairy and eggs / Oils, spices and grains.
+- Dropped from the old app (not in the brief): Receipt and Barcode adding, All/Fridge/Pantry filters, List/Fridge view, search, quantity stepper, Show more, Your impact / waste card.
+- Tabs link to each other. Screenshot 571.
