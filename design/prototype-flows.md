@@ -142,3 +142,4 @@ Rohit: bottom looks basic. Section "Shop 1b: Savings and Send (3 options)": A de
 
 ## 2026-12-15 Shopping list: option A applied
 Rohit picked A (deal receipt card) with an orange Send to Instacart button and no icons on the button. A replaced S1 in "Shop 1: Shopping list" (node 848:413); options section and B/C deleted. Screenshot 575.
+- 2026-12-15: removed the leftover white bar behind Send to Instacart (it held the old total). Button now stands alone, 358x52. Checked the page: no other single-button white wrappers.
