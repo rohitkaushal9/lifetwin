@@ -129,3 +129,6 @@ Rohit shared the old app's Stock & Shop screens (Inventory / Shopping list) and 
 - S2 Pantry: Scan your fridge card (Scan fridge, Meal ideas, last scan), 9 items as cut-out tiles in Produce / Dairy and eggs / Oils, spices and grains.
 - Dropped from the old app (not in the brief): Receipt and Barcode adding, All/Fridge/Pantry filters, List/Fridge view, search, quantity stepper, Show more, Your impact / waste card.
 - Tabs link to each other. Screenshot 571.
+
+## 2026-12-15 Stock & Shop: brief-only pass
+Rohit: "remove the extra things, we are going on the document basis". Removed: plan card + progress bar, "already in your pantry" note, "about $12" total and "6 to buy" (bar is now only Send to Instacart), tab counts, Meal ideas button, "Last scan" line, pantry categories and pantry quantities. No quantity stepper (brief shows quantities, doesn't say they can be changed). Screenshot 572.
