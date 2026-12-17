@@ -516,3 +516,10 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 - Checked: all copy vs brief, links, text near edges, icons. No other errors found.
 - Pending by function: entry screens for veg servings / weight / resting HR / glucose (PR2 rows have no target yet), a no-lab and day-1 state, PR7 has no entry point in the prototype (it is the save outcome for a very high reading).
 - Screenshot: design/screenshots/692-progress-audit.png
+
+### Progress module finished (18 Dec)
+- PR8 Log resting heart rate 989:633 (brief 119): one-number entry, same as PR3; the pattern for weight, resting heart rate and glucose. PR2 rows Weight / Resting heart rate / Glucose -> PR8. Save -> PR1.
+- PR9 Log veg servings (sheet) 989:690 (brief 119): "Veg servings today", "For Alex", - 2 of 3 +, Save. PR2 veg row and PR1 veg row -> PR9.
+- PR10 Day 1, no lab report (Jordan) 989:779 (brief 128, 165): Jordan selected in the switcher; veg card "Not logged yet / Log your first serving today"; lab card "No lab report yet / Meals follow Jordan's profile, goals and allergies for now." + Upload report (-> L1 945:2239); all three to-dos open; "Baseline ready on day 14, in 13 days". PR1 J avatar -> PR10, PR10 A avatar -> PR1.
+- Prototype flow starts added: "Progress" (PR1) and "Progress: urgent reading" (PR7).
+- Screenshots: design/screenshots/693-progress-complete.png, 694-pr10-jordan-day1.png
