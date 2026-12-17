@@ -174,3 +174,6 @@ Screenshots 581-584.
 8. Error copy "Check your internet connection." -> "Try again in a moment." on M9b, S1e, S6b.
 9. "You have everything" / "2 to buy ›" (link -> S1) on M9 planned Sunday and M10 Weekend meal prep. Not on My meals (past meals). No "Add to shopping list" button (plan items are already on the list).
 Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-588.
+
+## 2026-12-17 Shop moved to row 3
+- Shop 1-4 sections moved to a third row (y3289, from x80); board refit to 16310x4943. Screenshot 589.
