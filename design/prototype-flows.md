@@ -222,3 +222,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 Visible check boxes
 - Empty check boxes were #D9CBBF on white (~1.5:1, below the 3:1 needed for controls), so they looked missing. Now #9C8B7F, 1.75 px, on all 104 empty boxes in Shop. No other faint boxes found on the board. Screenshot 604.
+
+## 2026-12-17 Bought items no longer look unavailable
+- Bought rows (broth in Bought group, beef on S8) were faded grey with the name struck through, which reads as "not available". Now normal text colours, no strikethrough, full-opacity photo; the orange tick and the Bought group say it's bought. 14 rows. Screenshot 605.
