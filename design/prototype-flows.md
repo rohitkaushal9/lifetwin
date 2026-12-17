@@ -425,3 +425,7 @@ Section "Progress 1: Progress, log a reading, trends" (954:2320), row under Lab 
 Dashboard tiles now have one hotspot each (Joyful Bites, Health Connect, Lab report, Progress); the earlier Lab link sat on the whole row.
 Weekly assessment / Health Copilot is the next module (old app's Suggestions tab).
 - PR1 v2 (18 Dec, 958:2320, below the old row): Rohit rejected v1 (stacked same cards, no answer to "am I getting better", data without targets, weak icons). v2: "Day 6 of 60 / Alex's progress", one 60-tick plan timeline (baseline to day 14 = Trends open, day 30 veg goal, day 60 new lab report), slim LDL alert with See report, white panel: Your goals as Now -> Goal (2.1 -> 3 veg by day 30; 128 -> <100 LDL by day 60), Log today (weight done, blood pressure Log, veg 2 of 3 partial ring). Waiting for approval before redoing PR2-PR6.
+
+## Family switcher rule (18 Dec)
+Switcher only where the user chooses whose data to see: Home, Health connect, Lab reports (H7, L1, L7), Progress (PR1, PR4), Trends (PR5, PR6), Ask start/typing (A1, A2). Sheets over those keep it behind the scrim.
+Removed mid-task (switching there could save data to the wrong person): L3 "Reading Jordan's report", L4/L5 "Check Jordan's values", L6 "We couldn't read Jordan's report", PR3 "Alex's blood pressure". Ask A3-A6 show a fixed "For Maya" (avatar + name, not tappable).
