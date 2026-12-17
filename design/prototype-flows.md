@@ -506,3 +506,7 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 ### PR7 loose text fixed (18 Dec)
 - "Not a diagnosis." (brief 141) moved inside the reading card under the number. "Edit reading" became an orange "Edit" link at the card top right (-> PR3), replacing the gauge icon. Buttons sit at the bottom: Call 911, Call your clinician.
 - Screenshot: design/screenshots/690-pr7-clean.png
+
+### Solid progress bars (18 Dec)
+- LDL card bar now one orange (0.949,0.416,0.129), no gradient. Same for the veg bar (one green) and the top plan bar, so all bars match. Applied on PR1, PR2 and PR4. Bottom fade kept as a gradient.
+- Screenshot: design/screenshots/691-pr1-solid-bars.png
