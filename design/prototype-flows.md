@@ -216,3 +216,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - Send sheet and share sheet: "8 items, estimated $19.04" (brief: estimated prices).
 - Dead links fixed: Item added and Prices unavailable "Add an item"; Prices unavailable "Send your list".
 - Screenshots 601-603.
+
+## 2026-12-17 Shop loading screen removed
+- Deleted "Shopping list / Building (loading)" (Rohit: not wanted). Nothing linked to it. Shop renumbered S1-S15: S1 Shopping list, S2 Empty, S3 Prices unavailable, S4-S6 Add, S7-S8 Item, S9-S14 Send, S15 Summary.
