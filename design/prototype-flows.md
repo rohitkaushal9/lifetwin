@@ -510,3 +510,9 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 ### Solid progress bars (18 Dec)
 - LDL card bar now one orange (0.949,0.416,0.129), no gradient. Same for the veg bar (one green) and the top plan bar, so all bars match. Applied on PR1, PR2 and PR4. Bottom fade kept as a gradient.
 - Screenshot: design/screenshots/691-pr1-solid-bars.png
+
+### Progress audit (18 Dec)
+- Fixed: 6 buttons had clip content on (Log a reading, Save, Call 911, Call your clinician); now off.
+- Checked: all copy vs brief, links, text near edges, icons. No other errors found.
+- Pending by function: entry screens for veg servings / weight / resting HR / glucose (PR2 rows have no target yet), a no-lab and day-1 state, PR7 has no entry point in the prototype (it is the save outcome for a very high reading).
+- Screenshot: design/screenshots/692-progress-audit.png
