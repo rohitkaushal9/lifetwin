@@ -187,3 +187,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - Tab bar to brief on 30 current screens (Home option 4, drawer, Plan, Shop): Home · Plan · [Scan] · Progress · Shop. Ask moved out of the bar to a floating ✦ button bottom-right above the bar (above the total bar on Shop). "Meals" renamed "Plan" in headers, screen and section names.
 - Open: Home feature card still has a Progress tile, now duplicated by the Progress tab.
 - Screenshots 590-593.
+
+## 2026-12-17 Exact totals
+- "About $19" dropped: header already says "Estimated Kroger prices", so "About" repeated it. Totals now exact: $19.04, $20.51 (S1b), $13.55 (S1f), "8 items, $19.04" (S4, S7), "$19.04, this week" (S8). 13 texts.
+- S1b: the new item (Lemons) now sits first in Produce, so the floating Ask button no longer covers its Undo. Screenshots 594-595.
