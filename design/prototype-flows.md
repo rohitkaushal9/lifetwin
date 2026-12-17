@@ -362,3 +362,13 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - A4 Answer (927:2787), in the brief's order: allergy caution first; Portion; Best time; Pair with; What to do after; Evidence grade; "Based on" sources (incl. "Maya's labs, 2 Dec" per line 127); Helpful / Not for us.
 - A5 Simple answers (927:2848): rule-based fallback, labelled "Showing simple answers for now." (line 150).
 - Back on A3 to A5 returns to A1.
+
+## 17 Dec: Ask premium pass (same content)
+
+- Rebuilt A1-A5 (929:2238, 929:2299, 929:2367, 929:2404, 929:2475) with layered white cards and soft shadows.
+  - "Asking for" is a raised switcher. Greeting has a layered mark; suggested questions have icons.
+  - The input bar is raised, with a gradient voice button. The question bubble uses the orange gradient.
+- The Ask tab icon is now filled orange when Ask is active (matches the filled Shop icon).
+- A3 Thinking: skeleton of the answer card instead of a single line.
+- A4/A5: Portion, Best time, Pair with and What to do after shown as a 2x2 tile grid, in the brief's order. Evidence has a shield icon (green Strong, amber Moderate). Sources are white tags.
+- Photos in Ask: not in the brief (6.7 is text + voice), so not added. Photo input lives in Scan and lab upload.
