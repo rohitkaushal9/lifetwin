@@ -424,3 +424,4 @@ Section "Progress 1: Progress, log a reading, trends" (954:2320), row under Lab 
 - PR6 Trends / Last 4 weeks: 5 readings with sparklines
 Dashboard tiles now have one hotspot each (Joyful Bites, Health Connect, Lab report, Progress); the earlier Lab link sat on the whole row.
 Weekly assessment / Health Copilot is the next module (old app's Suggestions tab).
+- PR1 v2 (18 Dec, 958:2320, below the old row): Rohit rejected v1 (stacked same cards, no answer to "am I getting better", data without targets, weak icons). v2: "Day 6 of 60 / Alex's progress", one 60-tick plan timeline (baseline to day 14 = Trends open, day 30 veg goal, day 60 new lab report), slim LDL alert with See report, white panel: Your goals as Now -> Goal (2.1 -> 3 veg by day 30; 128 -> <100 LDL by day 60), Log today (weight done, blood pressure Log, veg 2 of 3 partial ring). Waiting for approval before redoing PR2-PR6.
