@@ -309,3 +309,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 Scan: Show requests to your server (brief 6.5 Restaurant output)
 - C11 (911:2240, 844, white for readability): close; "Requests for our table"; allergy first "Tree nut allergy / For Maya. No nuts at all, please."; big-type rows Chicken soup (Less salt), Chicken tacos (Mild salsa), Margherita pizza (No pesto); "Thank you!". Only requests, no health data shown to the waiter.
 - C10: actions now full-width "Log the meal" with text link "Show requests to your server" (brief wording) above it -> C11; C11 close -> C10. Screenshots 628-629.
+
+## 2026-12-17 C5 Product result: brief-only pass
+- Removed extras not in brief 6.5: the "Fair" verdict word and the per-person reason lines. Fit rows now name + fit score only (56 px). Frame 1076.
+- Kept (brief): allergen warning, quality score, front-of-pack Low/Med/High, per-family-member fit score, better alternatives. Kept (needed to work): product photo/name/size, Add on alternatives, Scan again (brief "scan-again"), Add to list (6.4 "items come from scans"). Screenshot 630.
