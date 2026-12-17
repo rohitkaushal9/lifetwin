@@ -458,3 +458,8 @@ Removed mid-task (switching there could save data to the wrong person): L3 "Read
 - Both goal cards: goal line 13 Medium muted (recedes); hero number 56 Semi Bold, -4% tracking; unit stacked beside it ("a day / now", "mg/dL / now"); status 15 Semi Bold in card colour; detail 13 muted, 18 line height. Same words, no new content.
 - LDL card now has a bar like the veg card: fill to 128 on a 0-160 scale with a dark tick at the goal (100), so you can see it is past the goal.
 - Screenshot: design/screenshots/683-pr1-v3-card-type.png
+
+### PR1 v3: card height kept (18 Dec)
+- LDL card back to 231 (no growth). Detail rewritten to one line: "Nov 12 test. Retest on day 60." (was "From your Nov 12 lab report. Next check on day 60.").
+- Tighter rhythm in both cards: bar y104, status y120, detail y141. Veg card stays 184.
+- Screenshot: design/screenshots/684-pr1-v3-card-height.png
