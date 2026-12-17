@@ -467,3 +467,15 @@ Removed mid-task (switching there could save data to the wrong person): L3 "Read
 ### PR1 v3: brief check (18 Dec)
 - Every line on PR1 v3 checked against the brief (lines 9, 68, 71, 118, 119, 123, 125, 127, 141, 152).
 - Removed "Retest on day 60" (the brief never says when to retest). The detail line is now "From your Nov 12 lab report." (line 127: show the report date).
+
+### Progress module rebuilt in PR1 v3 style (18 Dec)
+Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 moved to "Progress archive (old v1 and v2, not for review)" (976:2321).
+- PR1 Progress / Day 6 (Alex) 963:2320 (approved v3). Brief 118, 119, 123, 125-127, 141.
+- PR2 Log a reading (sheet) 976:2322: "For Alex"; veg servings, weight, resting heart rate, blood pressure, glucose (brief 119). Values shown only where PR1 already has them (2 of 3, 182 lb).
+- PR3 Log blood pressure 977:2320: top and bottom numbers (brief 119). Save -> PR4.
+- PR4 Reading saved 976:2424: blood pressure row ticked with 128/82 and a soft highlight on the row (no toast).
+- PR5 Trends / Not enough check-ins yet 977:2377 (brief 123): Day 6 of 14 bar, "Trends appear after about 14 days of check-ins."
+- PR6 Trends / After 4 weeks of check-ins 977:2464 (brief 57): five loggable measures with value, change and a sparkline. Later state, so numbers differ from day 6 on purpose.
+- PR7 Urgent reading 977:2582 (brief 144: dedicated Urgent screen, "Call 911 / your clinician"; 141 not a diagnosis). Edit reading goes back to PR3 for typos.
+- Links: PR1 Log a reading -> PR2; PR1 BP Log -> PR3; PR2 scrim -> PR1, BP row -> PR3; PR3 Save -> PR4; Trends row -> PR5; PR5/PR6 back -> PR1; PR7 close -> PR1. Dashboard Progress hotspot now opens PR1 v3.
+- Screenshot: design/screenshots/685-progress-module-v3.png
