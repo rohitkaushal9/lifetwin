@@ -272,3 +272,9 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 S15 copy
 - "Try again in a moment." -> "Your list is saved." (no repeat of the button label; reassures). Screenshot 618.
+
+## 2026-12-17 Scan module started (brief 6.5)
+- Section "Scan 1: Camera" (902:2241) after Shop 5 in row 3.
+- C3 Product camera (902:2242), C5 Fridge camera (902:2266), C8 Restaurant camera (902:2292). Structure borrowed from the old app (mode switch, camera window with corner brackets, headline + helper, Take photo / From photos); restyled in the current look.
+- Product fallback: one button "Type a barcode or name" (brief: type barcode, search by name). Restaurant: "Type dishes or a website instead" (brief: type dishes, restaurant website). Old app's search restaurants + ZIP dropped (not in brief).
+- Camera photos generated (design/photos/scan). Screenshot 619.
