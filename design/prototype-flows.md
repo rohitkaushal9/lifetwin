@@ -269,3 +269,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - Deleted the Kroger "prices not available" screen (Rohit) and the category picker sheet (too many screens).
 - Add sheet (S4) and Allergy check (S5): Category field removed; the app sorts the item and shows a plain line under the item name ("Goes in Produce" / "Goes in Dairy"). Sheets shortened by 68 px.
 - Shop back to S1-S18. Screenshots 616-617.
+
+## 2026-12-17 S15 copy
+- "Try again in a moment." -> "Your list is saved." (no repeat of the button label; reassures). Screenshot 618.
