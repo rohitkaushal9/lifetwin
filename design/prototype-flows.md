@@ -372,3 +372,5 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - A3 Thinking: skeleton of the answer card instead of a single line.
 - A4/A5: Portion, Best time, Pair with and What to do after shown as a 2x2 tile grid, in the brief's order. Evidence has a shield icon (green Strong, amber Moderate). Sources are white tags.
 - Photos in Ask: not in the brief (6.7 is text + voice), so not added. Photo input lives in Scan and lab upload.
+
+- 17 Dec: A1 Ask / Start and A2 Listening use the C1 Building your plan background gradient (fills copied from 267:866). A2 matches so the screen does not change colour when voice starts.
