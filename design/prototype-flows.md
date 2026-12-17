@@ -380,3 +380,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
   1. Verdict first: "Not for Maya" (bold) with the reason "Almond butter has tree nuts." (allergy caution first, brief 6.7).
   2. The alternative named as a dish: "Try instead" / "Sunflower seed butter toast", with the Portion / Best time / Pair with / What to do after tiles directly under it, so the details clearly belong to the swap.
   3. Trust footer: "Strong evidence" (Moderate on A5) with the "Based on" source tags.
+- 17 Dec: Icon clipping fix. Icon frames clipped their content, so round stroke ends were cut at the corners.
+  - Turned clipping off on every icon frame, icon background, button and tile in Ask (68 frames).
+  - Applied the same fix in Shop 1-6 and Scan (100 icon frames).
+  - A1/A2 suggestion icons redrawn and centred: fork and knife for "What should we eat today?", trend line for "Explain my health trends".
