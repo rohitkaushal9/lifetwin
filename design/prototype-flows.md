@@ -340,3 +340,15 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 C5 levels hierarchy
 - Percentage is now the big number (Semi Bold 22, ink), level word below in its colour (Medium 13); note 12 px lower. Frame 1126. Screenshot 641.
+
+## 17 Dec: Scan module restructure
+
+- Deleted the Allow camera and Camera off screens at Rohit's request. Brief 6.5 lists camera-permission states; the phone's own permission prompt covers them (mention to Gowtham if asked).
+- Renumbered Scan C1 to C12 in one row, ordered by flow. In each mode the main path comes first and the fallback last:
+  - Product: C1 camera, C2 result, C3 not found, C4 find a product.
+  - Fridge: C5 camera, C6 result, C7 from photos.
+  - Restaurant: C8 camera, C9 best picks, C10 requests for your server, C11 meal logged, C12 type dishes or a website.
+- Wired all 39 raised Scan tab buttons to C1. Also linked the mode tabs, Close (to Home), the C2 buttons (to S1 and C1) and restaurant From photos (to C9).
+- C3 and S15 error sheets: the last button now ends 34 px above the screen bottom (sheet 418 tall).
+- C3: camera glyph redrawn, centred, 2 px stroke like the cart glyph. The "!" badge on C3 and S15 redrawn as an even line and dot.
+- C9 and C11: "Show requests to your server" link moved to 20 px under the picks card.
