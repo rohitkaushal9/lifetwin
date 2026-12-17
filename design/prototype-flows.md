@@ -479,3 +479,12 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 - PR7 Urgent reading 977:2582 (brief 144: dedicated Urgent screen, "Call 911 / your clinician"; 141 not a diagnosis). Edit reading goes back to PR3 for typos.
 - Links: PR1 Log a reading -> PR2; PR1 BP Log -> PR3; PR2 scrim -> PR1, BP row -> PR3; PR3 Save -> PR4; Trends row -> PR5; PR5/PR6 back -> PR1; PR7 close -> PR1. Dashboard Progress hotspot now opens PR1 v3.
 - Screenshot: design/screenshots/685-progress-module-v3.png
+
+### Progress premium pass (18 Dec, Rohit's feedback)
+- One icon set for the module: 44px soft peach tile (gradient, white hairline), Lucide-style orange line glyph 22px at 1.8 stroke, never clipped. Carrot = veg servings, scale = weight, heart with pulse = resting heart rate, gauge = blood pressure, drop = glucose, phone = call, stethoscope = clinician.
+- PR2 sheet: icon tile on every row.
+- PR1, PR2 and PR4 goal cards: numbers 56 -> 40 (less shouting), unit stack re-aligned, card heights unchanged.
+- PR5 redone: "Not enough check-ins yet" card with a 14-day grid (days 1-6 filled, today ringed, 7-14 empty), "Today, day 6" / "Day 14"; second card lists the five measures (brief 119) with icons, "Ready on day 14" and empty bar placeholders. Less blank space.
+- PR6 redone: sparklines replaced by four weekly bars (latest orange, earlier pale), icon per measure, value 26.
+- PR7 redone: title + "Call 911 or your clinician now."; pale red reading card (Blood pressure, Today 9:41, 182/121 mmHg); actions near the thumb: red "Call 911" and white "Call your clinician" rows with icon tiles; "Not a diagnosis." and "Edit reading" (-> PR3).
+- Screenshot: design/screenshots/686-progress-premium-pass.png
