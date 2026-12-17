@@ -463,3 +463,7 @@ Removed mid-task (switching there could save data to the wrong person): L3 "Read
 - LDL card back to 231 (no growth). Detail rewritten to one line: "Nov 12 test. Retest on day 60." (was "From your Nov 12 lab report. Next check on day 60.").
 - Tighter rhythm in both cards: bar y104, status y120, detail y141. Veg card stays 184.
 - Screenshot: design/screenshots/684-pr1-v3-card-height.png
+
+### PR1 v3: brief check (18 Dec)
+- Every line on PR1 v3 checked against the brief (lines 9, 68, 71, 118, 119, 123, 125, 127, 141, 152).
+- Removed "Retest on day 60" (the brief never says when to retest). The detail line is now "From your Nov 12 lab report." (line 127: show the report date).
