@@ -488,3 +488,7 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 - PR6 redone: sparklines replaced by four weekly bars (latest orange, earlier pale), icon per measure, value 26.
 - PR7 redone: title + "Call 911 or your clinician now."; pale red reading card (Blood pressure, Today 9:41, 182/121 mmHg); actions near the thumb: red "Call 911" and white "Call your clinician" rows with icon tiles; "Not a diagnosis." and "Edit reading" (-> PR3).
 - Screenshot: design/screenshots/686-progress-premium-pass.png
+
+### PR5, PR6 without icons (18 Dec)
+- Rohit: icons not needed on PR5 and PR6. Icon tiles removed, text moved to the card edge, dividers full width. Icons stay on PR2 (log sheet) and PR7 (call actions).
+- Screenshot: design/screenshots/687-pr5-pr6-no-icons.png
