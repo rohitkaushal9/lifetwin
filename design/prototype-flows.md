@@ -498,3 +498,7 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 - PR6: weekly bars removed (Rohit could not read them). Each row: name, value + unit, and the change ("Down 3 lb") on the right, in line with the value. Rows 88.
 - PR5: placeholder bars removed too.
 - Screenshot: design/screenshots/688-pr6-pr7-standard.png
+
+### PR5 balanced rows (18 Dec)
+- Measures card: one-line rows (56), name on the left, "Ready on day 14" on the right, full-width dividers. Same pattern as PR6 (value left, change right).
+- Screenshot: design/screenshots/689-pr5-balanced-rows.png
