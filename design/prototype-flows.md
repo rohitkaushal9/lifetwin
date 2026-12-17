@@ -523,3 +523,7 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 - PR10 Day 1, no lab report (Jordan) 989:779 (brief 128, 165): Jordan selected in the switcher; veg card "Not logged yet / Log your first serving today"; lab card "No lab report yet / Meals follow Jordan's profile, goals and allergies for now." + Upload report (-> L1 945:2239); all three to-dos open; "Baseline ready on day 14, in 13 days". PR1 J avatar -> PR10, PR10 A avatar -> PR1.
 - Prototype flow starts added: "Progress" (PR1) and "Progress: urgent reading" (PR7).
 - Screenshots: design/screenshots/693-progress-complete.png, 694-pr10-jordan-day1.png
+
+### Upload report button padding (18 Dec)
+- PR10 "Upload report" kept the fixed 120px width of "See report", so the text ran to the right edge. All card pill buttons (See report x4, Upload report) now hug their text with 20px each side.
+- Screenshot: design/screenshots/695-upload-report-button.png
