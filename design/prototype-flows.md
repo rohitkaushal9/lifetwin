@@ -288,3 +288,8 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - C4 Find a product (sheet) 906:2238: one field for barcode or name ("granola"), hint, 3 results (first -> C5 result), "No barcode? Take a photo of the label". Product camera button -> C4.
 - C7 From photos (picker) 906:2302: Recents grid of real photos only (fridge, product, menu + home-cooking jpgs; no PNG cutouts). Fridge "From photos" -> C7; Cancel -> camera.
 - Order: C3 Product camera, C4 Find, C5 Product result, C6 Fridge camera, C7 From photos, C9 Restaurant camera. Screenshots 621-623.
+
+## 2026-12-17 Scan: Fridge result + Restaurant result
+- C8 Fridge result (907:2238, scroll 1058): your photo + "In your fridge, 8 items found"; "What you have" list (ticked, untick any mistakes) with item photos and quantities; "Meal ideas with what you have" (Pepper and spinach omelette, Quinoa veggie bowl, each "Safe for everyone"); Scan again + Add to pantry. Brief 6.5 Fridge: list of what you have, adds to pantry, meal ideas. Fridge Take photo and picker's fridge photo -> C8.
+- C10 Restaurant result (907:2385, 844): menu photo + "Best picks, from the menu you scanned"; allergy first "Pesto has tree nuts. Not for Maya"; one pick per diner with avatar, dish and request (Alex salmon, Jordan chicken soup less salt, Maya margherita skip pesto, Ray tacos mild); Show your server + Log the meal. Restaurant Take photo -> C10.
+- Order: C3 Product camera, C4 Find, C5 Product result, C6 Fridge camera, C7 From photos, C8 Fridge result, C9 Restaurant camera, C10 Restaurant result. Screenshot 624.
