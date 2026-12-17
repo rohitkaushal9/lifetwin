@@ -282,3 +282,9 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 Scan: Product result + new row
 - Scan section moved to its own row 4 (y 5103, x 80), per Rohit.
 - C4 Product result (904:2238, scroll 1230): Almond granola bars; allergy first ("Not for Maya, contains almonds (tree nuts)"); quality score 58/100 Fair with front-of-pack Sugar High / Salt Low / Saturated fat Medium; fit for each of you (Alex 9/10, Jordan 5/10, Maya Not safe, Ray 7/10); better choices (Seed granola no nuts, Plain rolled oats, Add); pinned Scan again + Add to list. Every item maps to brief 6.5 Product output. Screenshot 620.
+
+## 2026-12-17 Scan: find sheet, photo picker, result tweaks
+- Product result: allergy is one line "Not for Maya: tree nuts"; Scan again / Add to list sit 24 px under the last card (frame 1124).
+- C4 Find a product (sheet) 906:2238: one field for barcode or name ("granola"), hint, 3 results (first -> C5 result), "No barcode? Take a photo of the label". Product camera button -> C4.
+- C7 From photos (picker) 906:2302: Recents grid of real photos only (fridge, product, menu + home-cooking jpgs; no PNG cutouts). Fridge "From photos" -> C7; Cancel -> camera.
+- Order: C3 Product camera, C4 Find, C5 Product result, C6 Fridge camera, C7 From photos, C9 Restaurant camera. Screenshots 621-623.
