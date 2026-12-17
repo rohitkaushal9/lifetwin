@@ -439,3 +439,8 @@ Removed mid-task (switching there could save data to the wrong person): L3 "Read
 - LDL card: oat bowl replaced with a printed lab report sheet cut-out (150x174, tilted -6deg, bleeds right like the veg plate). Image made with Figma AI (generate_image) once, cut out locally.
 - Veg card progress bar changed from orange to green to match the green card.
 - Screenshot: design/screenshots/679-pr1-v3-report-image.png
+
+### PR1 v3: See report as a button (18 Dec)
+- "See report" text link turned into a white pill button (40px, dark text + chevron, soft shadow) so it reads as tappable; links to H7 Lab reports (575:2331).
+- LDL card grew 18px for bottom padding; content below shifted. Screen now 1184 tall.
+- Screenshot: design/screenshots/680-pr1-v3-see-report-button.png
