@@ -444,3 +444,8 @@ Removed mid-task (switching there could save data to the wrong person): L3 "Read
 - "See report" text link turned into a white pill button (40px, dark text + chevron, soft shadow) so it reads as tappable; links to H7 Lab reports (575:2331).
 - LDL card grew 18px for bottom padding; content below shifted. Screen now 1184 tall.
 - Screenshot: design/screenshots/680-pr1-v3-see-report-button.png
+
+### PR1 v3: richer report image, no arrow on button (18 Dec)
+- LDL card image: new photo of a lipid panel report with the LDL row highlighted in orange and a blood sample tube with an orange cap (Figma AI, one credit use). The LDL number in the image was edited from 118 to 128 to match the card. Cut-out: design/photos/cutouts/lab-report-tube-cutout.png
+- "See report" button: arrow removed, matching other buttons.
+- Screenshot: design/screenshots/681-pr1-v3-report-tube.png
