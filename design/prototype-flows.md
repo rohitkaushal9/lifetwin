@@ -219,3 +219,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 Shop loading screen removed
 - Deleted "Shopping list / Building (loading)" (Rohit: not wanted). Nothing linked to it. Shop renumbered S1-S15: S1 Shopping list, S2 Empty, S3 Prices unavailable, S4-S6 Add, S7-S8 Item, S9-S14 Send, S15 Summary.
+
+## 2026-12-17 Visible check boxes
+- Empty check boxes were #D9CBBF on white (~1.5:1, below the 3:1 needed for controls), so they looked missing. Now #9C8B7F, 1.75 px, on all 104 empty boxes in Shop. No other faint boxes found on the board. Screenshot 604.
