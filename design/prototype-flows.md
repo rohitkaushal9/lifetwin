@@ -246,3 +246,9 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 Status marks match onboarding
 - Rohit didn't like the custom layered marks. S12 Cart ready and S13 Couldn't send now reuse the approved "Check your email" / "Link has expired" mark exactly: peach halo 112, ring 84, white 60 circle with an orange line icon (cart instead of envelope), deep-orange 24 badge (tick for ready, "!" for couldn't send).
 - S14 share sheet: broken "Copy list" glyph replaced with a standard two-square copy icon. Screenshot 609.
+
+## 2026-12-17 Shop: 3 functionality-required states added (now S1-S18)
+- S7 Item added, not for Maya (893:2355): almond milk added at top of Dairy, "Added by you, not for Maya", Undo -> S1. S5 Add to list -> S7.
+- S10 Item removed (893:2238): Meat row replaced by "Lean beef stew meat removed" + Undo -> S1; total $13.55. S8 Remove from list -> S10.
+- S18 Shopping summary, no history yet (893:2479): reuses Meals empty-day card; "No savings yet", Back to your list -> S1.
+- Screens renumbered S1-S18 in flow order. Screenshots 610-612.
