@@ -413,3 +413,14 @@ Links: dashboard Lab report tile -> H7 Lab reports (Alex); H7 Jordan avatar -> L
 - Premium pass (18 Dec): L1/L2 circle mark replaced by stacked report sheets (one value line in orange); L6 by a blurred report inside orange scan corners; L4 card rebuilt (report thumbnail, value + unit, status dot, round edit button); L5 matches with focused input; removed non-brief extras (blurry "Please check" flag + hint, L3 step list). Video check: old app uploads labs from Health Connect via the Files picker; no confirm screen there, brief 6.9 drives the flow.
 - Gradient (18 Dec): A1 Ask background gradient applied to L1, L3, L6 (and L2, which is L1 under the sheet).
 - L7 (18 Dec): Undo removed; Confirm and save on L4 is already the deliberate step, brief has no undo. Saved line now one line.
+
+## Progress module (18 Dec)
+Section "Progress 1: Progress, log a reading, trends" (954:2320), row under Lab report. Brief 6.8 + old-app recording (Progress: Trends / Suggestions, "Not enough check-ins yet"). Inter, orange buttons, same switcher as Ask.
+- PR1 Progress / First 14 days (Alex): baseline (day 6 of 14), alert (LDL above range, from lab report), To do today checklist, 30/60-day plan, Trends row, not-a-diagnosis line, pinned Log a reading
+- PR2 Log a reading sheet: veg servings, weight, resting heart rate, blood pressure (top/bottom), glucose
+- PR3 Log blood pressure: Top/Bottom fields + keypad + Save
+- PR4 Reading saved: to-do ticked in place, "Done, 128/82 mmHg"
+- PR5 Trends / Not enough check-ins yet (gradient)
+- PR6 Trends / Last 4 weeks: 5 readings with sparklines
+Dashboard tiles now have one hotspot each (Joyful Bites, Health Connect, Lab report, Progress); the earlier Lab link sat on the whole row.
+Weekly assessment / Health Copilot is the next module (old app's Suggestions tab).
