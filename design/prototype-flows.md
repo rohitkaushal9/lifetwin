@@ -449,3 +449,7 @@ Removed mid-task (switching there could save data to the wrong person): L3 "Read
 - LDL card image: new photo of a lipid panel report with the LDL row highlighted in orange and a blood sample tube with an orange cap (Figma AI, one credit use). The LDL number in the image was edited from 118 to 128 to match the card. Cut-out: design/photos/cutouts/lab-report-tube-cutout.png
 - "See report" button: arrow removed, matching other buttons.
 - Screenshot: design/screenshots/681-pr1-v3-report-tube.png
+
+### PR1 v3: clean cut on report image (18 Dec)
+- Re-cut the lab report image along the paper outline only (paper found by its neutral colour, then traced); the beige background shadow band is gone. Added a soft warm drop shadow in Figma instead.
+- Screenshot: design/screenshots/682-pr1-v3-report-clean-cut.png
