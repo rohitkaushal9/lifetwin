@@ -235,3 +235,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - S15 Summary: Back -> S1. All sheets close on scrim tap. Tab bar on every Shop screen: Home -> dashboard, Meals -> Meals Today, Shop -> S1.
 - Entry from other modules unchanged: Shop tab, "Groceries needed", Stock & Shop.
 - 138 links set.
+
+## 2026-12-17 Shopping summary redesigned (S15)
+- Brief: line 87 "Also: Shopping summary" + 6.4 "savings tracking"; budget = weekly spend from Food style setup.
+- Layout: big "$12.40 saved with Kroger deals" headline; "Spending by week" bar chart (4 weeks, dashed $50 budget line, this week in orange, over-budget week labelled "$52.80 over" in text, values inside bars); "Saved each week" list. No extra data beyond the old screen. Screenshot 606.
