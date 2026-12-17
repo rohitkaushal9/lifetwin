@@ -252,3 +252,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - S10 Item removed (893:2238): Meat row replaced by "Lean beef stew meat removed" + Undo -> S1; total $13.55. S8 Remove from list -> S10.
 - S18 Shopping summary, no history yet (893:2479): reuses Meals empty-day card; "No savings yet", Back to your list -> S1.
 - Screens renumbered S1-S18 in flow order. Screenshots 610-612.
+
+## 2026-12-17 S18 Shopping summary, first week (redesigned)
+- Replaced the plain "No savings yet" card with the S17 layout using real first-week data: hero "$1.50 in Kroger deals on this week's list", the Spending by week chart with dashed ghost bars for past weeks + This week $19.04 + Budget $50 line, note "Past weeks show here after your first shop", and a "Deals on your list" row (Lean beef stew meat, You save $1.50, $5.49 / $6.99) that opens S1.
+- Meals M7 empty-day card left exactly as approved. Screenshot 613.
