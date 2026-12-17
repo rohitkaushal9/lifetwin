@@ -502,3 +502,7 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 ### PR5 balanced rows (18 Dec)
 - Measures card: one-line rows (56), name on the left, "Ready on day 14" on the right, full-width dividers. Same pattern as PR6 (value left, change right).
 - Screenshot: design/screenshots/689-pr5-balanced-rows.png
+
+### PR7 loose text fixed (18 Dec)
+- "Not a diagnosis." (brief 141) moved inside the reading card under the number. "Edit reading" became an orange "Edit" link at the card top right (-> PR3), replacing the gauge icon. Buttons sit at the bottom: Call 911, Call your clinician.
+- Screenshot: design/screenshots/690-pr7-clean.png
