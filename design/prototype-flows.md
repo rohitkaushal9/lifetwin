@@ -298,3 +298,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - New section "Shop 6: Pantry" (908:2238) with S19 Your pantry (908:2239, scroll 1082): grouped like the list (Produce, Dairy, Cans and dry goods), each item with an inline - / + stepper (no edit screens), pinned "Scan your fridge" (-> C6 Fridge camera), Shop tab bar.
 - Brief basis: "Need - have (pantry) = buy" and "The pantry is fed by fridge photo scans". Amounts match the list's "have" lines (Onion 1, Kidney beans 1 can, Broth 32 oz).
 - Entry: new pantry button left of the summary button on all 16 Shopping list screens; Fridge result "Add to pantry" -> S19. Screenshot 625.
+
+## 2026-12-17 Pantry polish
+- Item photos added (shop jpgs, 40 px); names 15 px; steppers 128 wide with 28 px buttons so "1 block" and "Low-sodium broth" don't collide.
+- Scan your fridge sits 24 px under the last group (frame 1068). Screenshot 626.
