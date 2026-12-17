@@ -434,3 +434,8 @@ Removed mid-task (switching there could save data to the wrong person): L3 "Read
 - PR1 v3 (18 Dec, 963:2320, right of v2): Rohit found v2 hard to read and not premium. v3 uses plain words + the approved dashboard look: "Alex's progress / Day 6 of your 60-day plan" with one thin bar; Your goals as dashboard colour cards (green veg card with the dashboard vegetable plate: 2.1 a day now, bar to 3, Almost there, goal by day 30; peach LDL card with report sheet: 128 mg/dL now, Above range, from Nov 12 report, next check day 60, See report); To do today (brief wording); Trends row "Baseline ready on day 14, in 8 days"; Log a reading.
 - PR1 v3 (18 Dec): status dots removed (orange dot vanished on peach); 'Above range' dark amber text, 'Almost there' dark green text. LDL card graphic now a real photo cut-out (clipboard lab report + blood tube, design/photos/cutouts/lab-report-clipboard-cutout.png) bleeding right like the veg plate.
 - PR1 v3 (18 Dec): Rohit rejected the clipboard photo; LDL card now uses the oat muesli bowl cut-out (cutouts/bowl-yogurt-muesli.png), same size and bleed as the veg plate.
+
+### PR1 v3: report image + green bar (18 Dec)
+- LDL card: oat bowl replaced with a printed lab report sheet cut-out (150x174, tilted -6deg, bleeds right like the veg plate). Image made with Figma AI (generate_image) once, cut out locally.
+- Veg card progress bar changed from orange to green to match the green card.
+- Screenshot: design/screenshots/679-pr1-v3-report-image.png
