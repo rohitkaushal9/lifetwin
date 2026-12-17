@@ -256,3 +256,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 S18 Shopping summary, first week (redesigned)
 - Replaced the plain "No savings yet" card with the S17 layout using real first-week data: hero "$1.50 in Kroger deals on this week's list", the Spending by week chart with dashed ghost bars for past weeks + This week $19.04 + Budget $50 line, note "Past weeks show here after your first shop", and a "Deals on your list" row (Lean beef stew meat, You save $1.50, $5.49 / $6.99) that opens S1.
 - Meals M7 empty-day card left exactly as approved. Screenshot 613.
+
+## 2026-12-17 S18 back to minimal content, premium look
+- Rohit: "make it premium", not "add content". Removed hero, ghost chart and deal row.
+- Same content as before (No savings yet + helper + Back to your list), no white card; approved status mark (halo, ring, white circle, as on S14/S15 and onboarding) with the chart glyph; title Semi Bold 22, helper 15/22, 220x52 orange button -> S1. Screenshot 614.
