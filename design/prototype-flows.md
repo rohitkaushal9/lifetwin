@@ -305,3 +305,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 Pantry: no button clash with raised Scan
 - Pinned "Scan your fridge" button removed (it collided with the raised Scan tab and repeated the scan action). Replaced by an orange text link "Scan your fridge to update" under the last group (-> C6 Fridge camera). Frame 1076. Screenshot 627.
+
+## 2026-12-17 Scan: Show requests to your server (brief 6.5 Restaurant output)
+- C11 (911:2240, 844, white for readability): close; "Requests for our table"; allergy first "Tree nut allergy / For Maya. No nuts at all, please."; big-type rows Chicken soup (Less salt), Chicken tacos (Mild salsa), Margherita pizza (No pesto); "Thank you!". Only requests, no health data shown to the waiter.
+- C10: actions now full-width "Log the meal" with text link "Show requests to your server" (brief wording) above it -> C11; C11 close -> C10. Screenshots 628-629.
