@@ -492,3 +492,9 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 ### PR5, PR6 without icons (18 Dec)
 - Rohit: icons not needed on PR5 and PR6. Icon tiles removed, text moved to the card edge, dividers full width. Icons stay on PR2 (log sheet) and PR7 (call actions).
 - Screenshot: design/screenshots/687-pr5-pr6-no-icons.png
+
+### PR6, PR7 standard pass (18 Dec)
+- PR7: custom action rows replaced by the app standard buttons: orange "Call 911" (clone of Log a reading, 358x56) and white outlined "Call your clinician" (clone of Scan secondary, 358x52). No icons in buttons.
+- PR6: weekly bars removed (Rohit could not read them). Each row: name, value + unit, and the change ("Down 3 lb") on the right, in line with the value. Rows 88.
+- PR5: placeholder bars removed too.
+- Screenshot: design/screenshots/688-pr6-pr7-standard.png
