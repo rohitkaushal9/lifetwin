@@ -429,3 +429,4 @@ Weekly assessment / Health Copilot is the next module (old app's Suggestions tab
 ## Family switcher rule (18 Dec)
 Switcher only where the user chooses whose data to see: Home, Health connect, Lab reports (H7, L1, L7), Progress (PR1, PR4), Trends (PR5, PR6), Ask start/typing (A1, A2). Sheets over those keep it behind the scrim.
 Removed mid-task (switching there could save data to the wrong person): L3 "Reading Jordan's report", L4/L5 "Check Jordan's values", L6 "We couldn't read Jordan's report", PR3 "Alex's blood pressure". Ask A3-A6 show a fixed "For Maya" (avatar + name, not tappable).
+- A6 (18 Dec): 'Showing simple answers for now.' aligned to the card's content edge (x36), icon and text centred, 16 px above and below.
