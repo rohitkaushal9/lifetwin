@@ -278,3 +278,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - C3 Product camera (902:2242), C5 Fridge camera (902:2266), C8 Restaurant camera (902:2292). Structure borrowed from the old app (mode switch, camera window with corner brackets, headline + helper, Take photo / From photos); restyled in the current look.
 - Product fallback: one button "Type a barcode or name" (brief: type barcode, search by name). Restaurant: "Type dishes or a website instead" (brief: type dishes, restaurant website). Old app's search restaurants + ZIP dropped (not in brief).
 - Camera photos generated (design/photos/scan). Screenshot 619.
+
+## 2026-12-17 Scan: Product result + new row
+- Scan section moved to its own row 4 (y 5103, x 80), per Rohit.
+- C4 Product result (904:2238, scroll 1230): Almond granola bars; allergy first ("Not for Maya, contains almonds (tree nuts)"); quality score 58/100 Fair with front-of-pack Sugar High / Salt Low / Saturated fat Medium; fit for each of you (Alex 9/10, Jordan 5/10, Maya Not safe, Ray 7/10); better choices (Seed granola no nuts, Plain rolled oats, Add); pinned Scan again + Add to list. Every item maps to brief 6.5 Product output. Screenshot 620.
