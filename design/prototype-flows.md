@@ -260,3 +260,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 S18 back to minimal content, premium look
 - Rohit: "make it premium", not "add content". Removed hero, ghost chart and deal row.
 - Same content as before (No savings yet + helper + Back to your list), no white card; approved status mark (halo, ring, white circle, as on S14/S15 and onboarding) with the chart glyph; title Semi Bold 22, helper 15/22, 220x52 orange button -> S1. Screenshot 614.
+
+## 2026-12-17 S4 Prices not available (Kroger not connected)
+- New S4 (898:2238) in Shop 1, copy of S3: notice at top "Prices aren't available yet / Your list still works." with no Try again; no prices; bar shows "8 items". Brief section 7 graceful degradation (Instacart has S13 Instacart off, Kroger now has S4).
+- Shop screens renumbered S1-S19. No list loading screen (Rohit's decision). Screenshot 615.
