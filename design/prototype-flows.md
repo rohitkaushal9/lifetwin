@@ -195,3 +195,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 Add row icon + empty state panel
 - "+" in the Add an item circle was a text glyph sitting off-centre; replaced with a 12 px drawn plus (2 px, round caps) centred in the circle, circle centred in the row. 13 rows across Shop.
 - S1c: still life now sits on a pale peach gradient panel inset 8 px in the white card (Rohit's liked look). Screenshot 596.
+
+## 2026-12-17 Tab bar restored
+- Reverted the tab bar change: Gowtham approved the dashboard with Home · Meals · [Scan] · Ask · Shop, so that stays. Restored on 30 screens, floating Ask buttons removed, "Plan" renamed back to "Meals" (headers, screen and section names). Brief's Progress tab noted as a question for Gowtham, not a change. Screenshot 597.
