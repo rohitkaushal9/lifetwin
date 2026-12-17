@@ -411,3 +411,4 @@ Section "Lab report 1: Upload and confirm" (945:2238), row under Ask. Brief 6.9:
 - L7 Saved (Jordan): inline "Saved. Jordan's meals now follow these values." with Undo
 Links: dashboard Lab report tile -> H7 Lab reports (Alex); H7 Jordan avatar -> L1; upload -> L2.
 - Premium pass (18 Dec): L1/L2 circle mark replaced by stacked report sheets (one value line in orange); L6 by a blurred report inside orange scan corners; L4 card rebuilt (report thumbnail, value + unit, status dot, round edit button); L5 matches with focused input; removed non-brief extras (blurry "Please check" flag + hint, L3 step list). Video check: old app uploads labs from Health Connect via the Files picker; no confirm screen there, brief 6.9 drives the flow.
+- Gradient (18 Dec): A1 Ask background gradient applied to L1, L3, L6 (and L2, which is L1 under the sheet).
