@@ -527,3 +527,11 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 ### Upload report button padding (18 Dec)
 - PR10 "Upload report" kept the fixed 120px width of "See report", so the text ran to the right edge. All card pill buttons (See report x4, Upload report) now hug their text with 20px each side.
 - Screenshot: design/screenshots/695-upload-report-button.png
+
+### QA of Ask, Lab reports, Progress (18 Dec)
+- Lab: all text switched from Familjen Grotesk to Inter to match Shop/Scan/Ask/Progress (avatars untouched, as elsewhere). Primary buttons now flat orange with no shadow (were gradient + shadow). Status dots before "Below range / In range" removed (L4, L5), coloured text only, as on PR1.
+- Font change fixes: L6 title "We couldn't read the report" (one line, no overlap with the helper text); L2 "Snap each page of the report."; L7 "Saved. Jordan's meals now use them." (one line).
+- Ask A5/A6: bordered source chips (FDA, USDA, Maya's labs) replaced by one plain line "Based on FDA, USDA and Maya's labs, 2 Dec" (no pill chips rule).
+- Progress: "Upload report" button now hugs its text (fixed earlier this pass).
+- Automated checks after fixes: no text overflowing a card or button, no off-centre button labels, no dead links.
+- Screenshots: design/screenshots/696-qa-ask.png, 697-qa-lab.png
