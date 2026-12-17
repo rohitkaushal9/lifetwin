@@ -191,3 +191,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 Exact totals
 - "About $19" dropped: header already says "Estimated Kroger prices", so "About" repeated it. Totals now exact: $19.04, $20.51 (S1b), $13.55 (S1f), "8 items, $19.04" (S4, S7), "$19.04, this week" (S8). 13 texts.
 - S1b: the new item (Lemons) now sits first in Produce, so the floating Ask button no longer covers its Undo. Screenshots 594-595.
+
+## 2026-12-17 Add row icon + empty state panel
+- "+" in the Add an item circle was a text glyph sitting off-centre; replaced with a 12 px drawn plus (2 px, round caps) centred in the circle, circle centred in the row. 13 rows across Shop.
+- S1c: still life now sits on a pale peach gradient panel inset 8 px in the white card (Rohit's liked look). Screenshot 596.
