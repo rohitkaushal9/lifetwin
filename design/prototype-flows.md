@@ -430,3 +430,4 @@ Weekly assessment / Health Copilot is the next module (old app's Suggestions tab
 Switcher only where the user chooses whose data to see: Home, Health connect, Lab reports (H7, L1, L7), Progress (PR1, PR4), Trends (PR5, PR6), Ask start/typing (A1, A2). Sheets over those keep it behind the scrim.
 Removed mid-task (switching there could save data to the wrong person): L3 "Reading Jordan's report", L4/L5 "Check Jordan's values", L6 "We couldn't read Jordan's report", PR3 "Alex's blood pressure". Ask A3-A6 show a fixed "For Maya" (avatar + name, not tappable).
 - A6 (18 Dec): 'Showing simple answers for now.' aligned to the card's content edge (x36), icon and text centred, 16 px above and below.
+- PR1 v2 premium pass (18 Dec): big 'Day 6 of 60' hero, today tick taller with glowing dot, goal rows get a range track (peach goal zone + 'you are here' marker: veg 2.1 on 0-4 with goal 3-4; LDL 128 on 70-190 with goal under 100), grey band replaced by a hairline.
