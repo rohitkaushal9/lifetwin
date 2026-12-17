@@ -302,3 +302,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 Pantry polish
 - Item photos added (shop jpgs, 40 px); names 15 px; steppers 128 wide with 28 px buttons so "1 block" and "Low-sodium broth" don't collide.
 - Scan your fridge sits 24 px under the last group (frame 1068). Screenshot 626.
+
+## 2026-12-17 Pantry: no button clash with raised Scan
+- Pinned "Scan your fridge" button removed (it collided with the raised Scan tab and repeated the scan action). Replaced by an orange text link "Scan your fridge to update" under the last group (-> C6 Fridge camera). Frame 1076. Screenshot 627.
