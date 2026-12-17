@@ -264,3 +264,8 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 S4 Prices not available (Kroger not connected)
 - New S4 (898:2238) in Shop 1, copy of S3: notice at top "Prices aren't available yet / Your list still works." with no Try again; no prices; bar shows "8 items". Brief section 7 graceful degradation (Instacart has S13 Instacart off, Kroger now has S4).
 - Shop screens renumbered S1-S19. No list loading screen (Rohit's decision). Screenshot 615.
+
+## 2026-12-17 Category: automatic, no picker
+- Deleted the Kroger "prices not available" screen (Rohit) and the category picker sheet (too many screens).
+- Add sheet (S4) and Allergy check (S5): Category field removed; the app sorts the item and shows a plain line under the item name ("Goes in Produce" / "Goes in Dairy"). Sheets shortened by 68 px.
+- Shop back to S1-S18. Screenshots 616-617.
