@@ -331,3 +331,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - C11 Best picks + C13: removed "From the menu you scanned"; Maya's line now just the request "Ask them to skip the pesto" (allergy line already says tree nuts). Screenshots 636-637.
 
 ## 2026-12-17 C12 Show requests: "Thank you!" removed (not in brief, no function). Screenshot 638.
+
+## 2026-12-17 C5 front-of-pack levels redesigned
+- Sugar / Salt / Saturated fat now in three columns with hairline dividers; each has a three-step meter (Low 1 step green, Medium 2 amber, High 3 red) and the level word below. Same content, no badges or pills. Frame 1096. Screenshot 639.
