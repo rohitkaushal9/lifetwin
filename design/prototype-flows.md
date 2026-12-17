@@ -374,3 +374,5 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - Photos in Ask: not in the brief (6.7 is text + voice), so not added. Photo input lives in Scan and lab upload.
 
 - 17 Dec: A1 Ask / Start and A2 Listening use the C1 Building your plan background gradient (fills copied from 267:866). A2 matches so the screen does not change colour when voice starts.
+
+- 17 Dec: A4/A5 tile icons redrawn as one set (bowl, clock, link, activity line), 1.6 stroke, centred in 32 px white circles like the A1 suggestion icons. Tile values 14 px; tiles grow to fit, so the Portion text no longer spills out.
