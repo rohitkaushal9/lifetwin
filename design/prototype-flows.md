@@ -313,3 +313,8 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 C5 Product result: brief-only pass
 - Removed extras not in brief 6.5: the "Fair" verdict word and the per-person reason lines. Fit rows now name + fit score only (56 px). Frame 1076.
 - Kept (brief): allergen warning, quality score, front-of-pack Low/Med/High, per-family-member fit score, better alternatives. Kept (needed to work): product photo/name/size, Add on alternatives, Scan again (brief "scan-again"), Add to list (6.4 "items come from scans"). Screenshot 630.
+
+## 2026-12-17 Scan: restaurant inputs and log the meal (brief 6.5 Restaurant row)
+- C10 Type dishes or a website (sheet, 913:2238): "Restaurant website" field + "Or type the dishes" field, Find best picks -> C11. Restaurant camera link -> C10. Brief input: "type dishes, or enter restaurant website".
+- C13 Meal logged (913:2300): Best picks with "Logged for all 4 of you" + Undo in place of the button (no toast); Undo -> C11. Brief output: "log the meal"; screen list: "Log meal".
+- Renumbered: C3 Product camera, C4 Find a product, C5 Product result, C6 Fridge camera, C7 From photos, C8 Fridge result, C9 Restaurant camera, C10 Type sheet, C11 Best picks, C12 Show requests to your server, C13 Meal logged. Screenshots 631-632.
