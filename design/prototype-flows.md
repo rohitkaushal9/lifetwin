@@ -206,3 +206,13 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - New S2b (880:2278) Add an item / allergy check: "Almond milk" flagged inline "Has tree nuts. We'll mark it not for Maya." Linked from S2 Item field.
 - Not taken: category subtotals (bottom bar has the total), "I already have it" (brief: pantry fed by fridge scans), Done-shopping flow, gradient header.
 - Screenshots 598-600.
+
+## 2026-12-17 Shop audit 2: flow order, copy, missing state
+- Allergy header line removed (Rohit: not wanted).
+- Restructured by flow, renumbered S1-S16: Shop 1 list states (S1 Building, S2 Shopping list, S3 Empty, S4 Prices unavailable); Shop 2 Add an item (S5 sheet, S6 Allergy check, S7 Item added); Shop 3 Item detail (S8 sheet, S9 Item bought) in new section 882:2423; Shop 4 Send (S10 sheet, S11 Instacart off, S12 Sending, S13 Cart ready, S14 Couldn't send, S15 Share sheet); Shop 5 S16 Shopping summary.
+- Category "Pantry" renamed "Cans and dry goods": "pantry" already means what you have at home (need - have).
+- Shopping summary had no visible way in (only the hidden total text). Added a summary button (chart icon) next to the title on list screens.
+- New S11 Instacart off (882:2283): brief 7 "graceful degradation ... falls back (share sheet) and says so. Each fallback needs a designed state." Only Share the list, with "Instacart isn't connected yet. Share the list instead."
+- Send sheet and share sheet: "8 items, estimated $19.04" (brief: estimated prices).
+- Dead links fixed: Item added and Prices unavailable "Add an item"; Prices unavailable "Send your list".
+- Screenshots 601-603.
