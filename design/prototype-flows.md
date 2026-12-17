@@ -177,3 +177,13 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 Shop moved to row 3
 - Shop 1-4 sections moved to a third row (y3289, from x80); board refit to 16310x4943. Screenshot 589.
+
+## 2026-12-17 Shop audit against brief, fixes
+- Need − have shown: Onion "Need 3, have 1", Kidney beans "Need 2 cans, have 1" (30 texts across Shop screens).
+- Bought broth now "Have 32 oz" (was "Need 32 oz, have 0").
+- S1b: Bananas row restored (total $21 already counted it); Lemons, the new item, sits last in Produce.
+- S1e: "Prices unavailable" said once (error card); header line and bar line removed, bar shows "8 items".
+- New S1f (873:2245) Item bought (Undo): beef checked in place, faded, "Have 1 lb", Undo -> S1, total About $14. Linked from S3 Mark as bought and the beef check on S1.
+- Tab bar to brief on 30 current screens (Home option 4, drawer, Plan, Shop): Home · Plan · [Scan] · Progress · Shop. Ask moved out of the bar to a floating ✦ button bottom-right above the bar (above the total bar on Shop). "Meals" renamed "Plan" in headers, screen and section names.
+- Open: Home feature card still has a Progress tile, now duplicated by the Progress tab.
+- Screenshots 590-593.
