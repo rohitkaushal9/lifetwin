@@ -242,3 +242,7 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 Premium status marks (S12 Cart ready, S13 Couldn't send)
 - Replaced the flat peach circle + tick / "!" with a layered mark: soft peach halo, white ring with shadow, core circle with the Instacart cart glyph, and a small badge. Ready: orange core, white cart, white badge with orange tick. Couldn't send: warm cream core, dark cart, deep orange badge with white "!". Sheets 24 px taller. Screenshots 607-608.
+
+## 2026-12-17 Status marks match onboarding
+- Rohit didn't like the custom layered marks. S12 Cart ready and S13 Couldn't send now reuse the approved "Check your email" / "Link has expired" mark exactly: peach halo 112, ring 84, white 60 circle with an orange line icon (cart instead of envelope), deep-orange 24 badge (tick for ready, "!" for couldn't send).
+- S14 share sheet: broken "Copy list" glyph replaced with a standard two-square copy icon. Screenshot 609.
