@@ -334,3 +334,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 C5 front-of-pack levels redesigned
 - Sugar / Salt / Saturated fat now in three columns with hairline dividers; each has a three-step meter (Low 1 step green, Medium 2 amber, High 3 red) and the level word below. Same content, no badges or pills. Frame 1096. Screenshot 639.
+
+## 2026-12-17 C5 levels: percentages, no meters
+- Meter steps removed (Rohit). Each column: nutrient, level word in colour, % of daily intake (Sugar High 26%, Salt Low 4%, Saturated fat Medium 15%), note "% of daily intake, per bar". Percentages are an addition beyond the brief's Low/Med/High, requested by Rohit; mention to Gowtham. Frame 1114. Screenshot 640.
