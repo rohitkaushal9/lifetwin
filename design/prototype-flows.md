@@ -384,3 +384,13 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
   - Turned clipping off on every icon frame, icon background, button and tile in Ask (68 frames).
   - Applied the same fix in Shop 1-6 and Scan (100 icon frames).
   - A1/A2 suggestion icons redrawn and centred: fork and knife for "What should we eat today?", trend line for "Explain my health trends".
+- 17 Dec: Ask renumbered A1-A6.
+  - A1 Start, A2 Typing (new, 933:2238), A3 Listening, A4 Thinking, A5 Answer, A6 Simple answers.
+- A2 Typing: keyboard up, input above it with the typed question and a caret. The voice button becomes an orange send arrow, which goes to Thinking.
+  - Switcher shows "Asking for Maya" to match the question.
+  - Tapping the A1 input opens A2.
+- A4/A5/A6 fit one 844 screen with no scroll:
+  - The "Asking for Maya" switcher replaces the repeated title in the header.
+  - Tiles have the icon next to the label.
+  - "Based on" sits inline with the source tags.
+  - Feedback buttons are 42 high.
