@@ -293,3 +293,8 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - C8 Fridge result (907:2238, scroll 1058): your photo + "In your fridge, 8 items found"; "What you have" list (ticked, untick any mistakes) with item photos and quantities; "Meal ideas with what you have" (Pepper and spinach omelette, Quinoa veggie bowl, each "Safe for everyone"); Scan again + Add to pantry. Brief 6.5 Fridge: list of what you have, adds to pantry, meal ideas. Fridge Take photo and picker's fridge photo -> C8.
 - C10 Restaurant result (907:2385, 844): menu photo + "Best picks, from the menu you scanned"; allergy first "Pesto has tree nuts. Not for Maya"; one pick per diner with avatar, dish and request (Alex salmon, Jordan chicken soup less salt, Maya margherita skip pesto, Ray tacos mild); Show your server + Log the meal. Restaurant Take photo -> C10.
 - Order: C3 Product camera, C4 Find, C5 Product result, C6 Fridge camera, C7 From photos, C8 Fridge result, C9 Restaurant camera, C10 Restaurant result. Screenshot 624.
+
+## 2026-12-17 Pantry (Rohit approved)
+- New section "Shop 6: Pantry" (908:2238) with S19 Your pantry (908:2239, scroll 1082): grouped like the list (Produce, Dairy, Cans and dry goods), each item with an inline - / + stepper (no edit screens), pinned "Scan your fridge" (-> C6 Fridge camera), Shop tab bar.
+- Brief basis: "Need - have (pantry) = buy" and "The pantry is fed by fridge photo scans". Amounts match the list's "have" lines (Onion 1, Kidney beans 1 can, Broth 32 oz).
+- Entry: new pantry button left of the summary button on all 16 Shopping list screens; Fridge result "Add to pantry" -> S19. Screenshot 625.
