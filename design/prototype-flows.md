@@ -322,3 +322,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 Scan: brief-only pass (Rohit approved)
 - C11 Best picks + C13 Meal logged: removed Alex's reason line ("High in protein, fits your goal"); the other lines are requests for the server and stay.
 - C8 Fridge result: removed "Uses ..." lines under meal ideas; kept dish name, photo and "Safe for everyone" (allergy check everywhere). Screenshots 633-634.
+
+## 2026-12-17 C5 Product result: last extras removed
+- Removed "Box of 6 bars" and the reason lines under the alternatives. Name centred beside the photo; alternative rows 72 px (photo, name, Add). Frame 1060. Screenshot 635.
