@@ -399,3 +399,14 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - 17 Dec: A5/A6 decluttered with no content removed (brief 6.7 lists every element). The 4 detail tiles lost their filled boxes and are now a clean 2x2 grid of icon + label + value separated by white space; icon circles are cream. Card is 28 px shorter.
 - 17 Dec: A5/A6 detail grid gets hairline dividers (one column line, one row line, same colour as the evidence divider). Icons normalised to one visual size (14 px glyph in 28 px cream circle). Values sit close under their labels; no orphan words.
 - 17 Dec: Evidence row: icon box fitted to the shield, text 8 px after it, both vertically centred. Strong = shield with tick (green); Moderate = plain shield (amber), so the tick only appears when the evidence is strong.
+
+## Lab report module (18 Dec)
+Section "Lab report 1: Upload and confirm" (945:2238), row under Ask. Brief 6.9: upload PDF/photo per person, AI reads values, user confirms before saving, plan updates; no-lab-report state.
+- L1 No report yet (Jordan) -> Upload report
+- L2 Add a report sheet: Take a photo / Choose a file
+- L3 Reading the report (auto to L4)
+- L4 Check the values: pencil per value, blurry value flagged "Please check", Confirm and save / Retake the photo
+- L5 Fix a value: inline field + number keypad, Done -> L4
+- L6 Couldn't read the report: Take the photo again / Choose a file
+- L7 Saved (Jordan): inline "Saved. Jordan's meals now follow these values." with Undo
+Links: dashboard Lab report tile -> H7 Lab reports (Alex); H7 Jordan avatar -> L1; upload -> L2.
