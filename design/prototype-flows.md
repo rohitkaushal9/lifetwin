@@ -198,3 +198,11 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 Tab bar restored
 - Reverted the tab bar change: Gowtham approved the dashboard with Home · Meals · [Scan] · Ask · Shop, so that stays. Restored on 30 screens, floating Ask buttons removed, "Plan" renamed back to "Meals" (headers, screen and section names). Brief's Progress tab noted as a question for Gowtham, not a change. Screenshot 597.
+
+## 2026-12-17 Four picks from the old Shop screens (Shop only, current look kept)
+- Allergy line under the title on 12 list screens: shield + "No tree nuts for Maya" (allergies only; "low salt for Ray" left out, lab-based and private).
+- Beef deal: $5.49 in orange with $6.99 struck through, replacing the "Kroger deal" label; S3 sheet old price struck too.
+- S3 item sheet: To buy row has a − / + stepper.
+- New S2b (880:2278) Add an item / allergy check: "Almond milk" flagged inline "Has tree nuts. We'll mark it not for Maya." Linked from S2 Item field.
+- Not taken: category subtotals (bottom bar has the total), "I already have it" (brief: pantry fed by fridge scans), Done-shopping flow, gradient header.
+- Screenshots 598-600.
