@@ -329,3 +329,5 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 C8 + C11 brief-only check
 - C8 Fridge result: removed "8 items found"; title centred by the photo; 12 px more space above "What you have". Kept: list with amounts (needed for need - have), untick (photo reading can be wrong), Add to pantry, meal ideas, "Safe for everyone" (allergy check everywhere), Scan again.
 - C11 Best picks + C13: removed "From the menu you scanned"; Maya's line now just the request "Ask them to skip the pesto" (allergy line already says tree nuts). Screenshots 636-637.
+
+## 2026-12-17 C12 Show requests: "Thank you!" removed (not in brief, no function). Screenshot 638.
