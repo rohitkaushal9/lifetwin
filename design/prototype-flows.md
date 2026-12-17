@@ -352,3 +352,13 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 - C3 and S15 error sheets: the last button now ends 34 px above the screen bottom (sheet 418 tall).
 - C3: camera glyph redrawn, centred, 2 px stroke like the cart glyph. The "!" badge on C3 and S15 redrawn as an even line and dot.
 - C9 and C11: "Show requests to your server" link moved to 20 px under the picks card.
+
+## 17 Dec: Ask LifeTwin module (brief 6.7), row 5, section "Ask 1: Ask LifeTwin" (927:2238)
+
+- Ask opens full screen from the Ask tab (Rohit: no bottom sheet). The approved tab bar already has Ask, so there is no floating button. All 40 Ask tab items link to A1.
+- A1 Start (928:2481): "Asking for Alex" switcher (brief: whose view must be obvious), greeting from the old app ("Hi Alex", "Ask about any food, meal or trend."), the old app's 2 suggested questions as plain rows (no pills), input with voice.
+- A2 Listening (928:2537): voice input on supported builds; Stop goes to A3.
+- A3 Thinking (927:2756): auto-advances to A4.
+- A4 Answer (927:2787), in the brief's order: allergy caution first; Portion; Best time; Pair with; What to do after; Evidence grade; "Based on" sources (incl. "Maya's labs, 2 Dec" per line 127); Helpful / Not for us.
+- A5 Simple answers (927:2848): rule-based fallback, labelled "Showing simple answers for now." (line 150).
+- Back on A3 to A5 returns to A1.
