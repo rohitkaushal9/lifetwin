@@ -395,3 +395,4 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
   - "Based on" sits inline with the source tags.
   - Feedback buttons are 42 high.
 - 17 Dec: A2 Typing keyboard rebuilt in the current iPhone glass style: frosted see-through panel with 30 px top corners, rounded white keys with soft shadows, lowercase letters, light shift/delete/123/return keys, and emoji + dictation icons below, matching the glass tab bar.
+- 17 Dec: Ask "Asking for" dropdown replaced with the Home family switcher (4 avatars, selected one larger with an orange ring) on A1-A6. Alex is selected on Start and Listening; Maya on Typing and the answer screens (centred in the header).
