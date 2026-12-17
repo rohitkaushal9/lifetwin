@@ -225,3 +225,13 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 Bought items no longer look unavailable
 - Bought rows (broth in Bought group, beef on S8) were faded grey with the name struck through, which reads as "not available". Now normal text colours, no strikethrough, full-opacity photo; the orange tick and the Bought group say it's bought. 14 rows. Screenshot 605.
+
+## 2026-12-17 Shop prototype wired (flow starting point "Shop" on S1)
+- S1 Shopping list: Add an item -> S4, summary button and total -> S15, beef row -> S7 Item sheet, beef tick -> S8 Bought, Send your list -> S9.
+- S2 Empty: Add -> S4, Plan meals -> Meals Today. S3 Prices unavailable: Try again -> S1, Add -> S4, Send -> S9.
+- S4 Add sheet: Item field -> S5 Allergy check, Add to list -> S6 Item added (Undo -> S1), Close/scrim -> S1. S5: Add to list / Close -> S1.
+- S7 Item sheet: Mark as bought -> S8 (Undo -> S1), Remove from list / Close -> S1.
+- S9 Send sheet: Instacart -> S11 Sending (auto 2 s) -> S12 Cart ready (Open Instacart / Done -> S1); Share -> S14 share sheet (apps, Copy list, Close -> S1). S10 Instacart off: Share -> S14. S13 Couldn't send: Try again -> S11, Share instead -> S14.
+- S15 Summary: Back -> S1. All sheets close on scrim tap. Tab bar on every Shop screen: Home -> dashboard, Meals -> Meals Today, Shop -> S1.
+- Entry from other modules unchanged: Shop tab, "Groceries needed", Stock & Shop.
+- 138 links set.
