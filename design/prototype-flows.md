@@ -239,3 +239,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 ## 2026-12-17 Shopping summary redesigned (S15)
 - Brief: line 87 "Also: Shopping summary" + 6.4 "savings tracking"; budget = weekly spend from Food style setup.
 - Layout: big "$12.40 saved with Kroger deals" headline; "Spending by week" bar chart (4 weeks, dashed $50 budget line, this week in orange, over-budget week labelled "$52.80 over" in text, values inside bars); "Saved each week" list. No extra data beyond the old screen. Screenshot 606.
+
+## 2026-12-17 Premium status marks (S12 Cart ready, S13 Couldn't send)
+- Replaced the flat peach circle + tick / "!" with a layered mark: soft peach halo, white ring with shadow, core circle with the Instacart cart glyph, and a small badge. Ready: orange core, white cart, white badge with orange tick. Couldn't send: warm cream core, dark cart, deep orange badge with white "!". Sheets 24 px taller. Screenshots 607-608.
