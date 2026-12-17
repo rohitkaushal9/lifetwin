@@ -162,3 +162,15 @@ Rohit: "make the full module according to the document, no questions." Board 269
 - Shop 4 (858:3142): S8 Shopping summary = savings tracking: $12.40 saved with Kroger deals (= 1.50+4.10+3.60+3.20), $50 weekly budget, 4 weeks with spend vs budget. Opened by tapping the total in the bar.
 - Not built here (brief puts them in Scan): fridge photo scan that fills the pantry.
 Screenshots 581-584.
+
+## 2026-12-17 Anusha's Figma comments (9) applied
+1. Today lists earlier meals: "Breakfast Oatmeal with orange ✓ Eaten / Lunch Sautéed vegetables ✓ Eaten" card under the dinner card on M1, M1b, M1c, M3, M4, M5, M5b, M5c, M6, M5d (screens now 924 tall, tab bar pinned).
+2. "Groceries needed" text darker (#9A3412) for contrast; stays a text link to S1 (no pill, per Rohit).
+3. M5b Replacing card keeps the peach background (skeletons white 55%).
+4. M5b has a Cancel button (-> M1). Swap keeps Undo.
+5. New M5d "We couldn't replace dinner" on the card: Try again (-> M5b) / Keep the stew (-> M1). Row-2 sections right of Meals 2 shifted +430, board +430.
+6. "Eaten" button -> "Mark as eaten"; M6 shows "✓ Eaten" with Undo in place.
+7. Privacy: shared cards say "Adjusted for Jordan and Ray." (no lab mention); M2 "Why this meal" lab source line removed. Lab reason only for Ray or if Ray shares lab details (brief 6.9, private by default incl. admin).
+8. Error copy "Check your internet connection." -> "Try again in a moment." on M9b, S1e, S6b.
+9. "You have everything" / "2 to buy ›" (link -> S1) on M9 planned Sunday and M10 Weekend meal prep. Not on My meals (past meals). No "Add to shopping list" button (plan items are already on the list).
+Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-588.
