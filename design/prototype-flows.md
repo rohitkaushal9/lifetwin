@@ -337,3 +337,6 @@ Dinner card tightened by 36 px after the shorter reason line. Screenshots 585-58
 
 ## 2026-12-17 C5 levels: percentages, no meters
 - Meter steps removed (Rohit). Each column: nutrient, level word in colour, % of daily intake (Sugar High 26%, Salt Low 4%, Saturated fat Medium 15%), note "% of daily intake, per bar". Percentages are an addition beyond the brief's Low/Med/High, requested by Rohit; mention to Gowtham. Frame 1114. Screenshot 640.
+
+## 2026-12-17 C5 levels hierarchy
+- Percentage is now the big number (Semi Bold 22, ink), level word below in its colour (Medium 13); note 12 px lower. Frame 1126. Screenshot 641.
