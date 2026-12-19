@@ -727,3 +727,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-19 Deleted R1 Your plan is ready and Q2 Food style (repeats of C1->D1 and N4/F1 budget). Only Experiments E1-E3 (1110:412) await review.
 - 2026-12-19 Experiments now match W1 "One change to try": Cook with olive oil, not butter (LDL 128, goal under 100). Section 1110:412 moved right of the Weekly brief section. Links: W1 Try this change -> E1; E1 Start -> E2, Not now/Back -> W1; E2 Yes/No -> E3, Back -> W1; E3 Done/Back -> W1. New cut-out cutouts/olive-oil-cutout.png (Figma AI). Board link audit clean. Screens 773-774.
 - 2026-12-19 Rohit: Experiments not needed. Deleted section 1110:412 (E1-E3) and removed W1 "Try this change" button (not in brief; line 120 only says "one change to try"). W1 stays 844. Link audit clean. Screen 775.
+- 2026-12-19 W1: removed Week score card (repeats Home status card, line 82). Keeps only What worked + One change to try (line 120). Screen 776.
