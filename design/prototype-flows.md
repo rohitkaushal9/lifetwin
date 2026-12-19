@@ -546,3 +546,6 @@ Brief lines 82, 120, 126, 168, 134.
 - W2 Weekly brief (Alex) 1002:2371: "This week", For Alex; green "What worked" (veg 2.1 a day, meals on plan 5 of 7); peach "One change to try": "Cook with olive oil, not butter", reason from Nov 12 lab LDL 128 (line 126). "Try this change" pinned, goes to Experiments (next module, not linked yet).
 - W3 First week, not ready (Jordan) 1002:2398: empty state, "Ready on Dec 21", day 1 of 7 bar. A -> W1.
 - Entry points: Home "Today's score" card 729:414 -> W1; Home bell 725:428 -> Notifications H5; H5 row renamed "Your weekly brief is ready" (line 134) with hotspot -> W2; H5 back -> Home. Flow start "Weekly brief" on W1.
+
+### Weekly brief module removed (19 Dec)
+Rohit decided the module is not needed. Section 1002:2320 (W1-W3) deleted, "Weekly brief" flow start removed, Home score card 729:414 unlinked, notification hotspot removed. Kept: Home bell -> Notifications H5, H5 back -> Home. H5 row still reads "Your weekly brief is ready" (no link).
