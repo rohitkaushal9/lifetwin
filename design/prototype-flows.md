@@ -760,3 +760,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-20: App Store Option 1 screen 3: F1 family list replaced with family goals screen (A2 card without sample banner/buttons, title Your family, subtitle Goals, allergies and portions for each, family budget below).
 - 2026-12-20: App Store family slot in Options 1-3 now uses the unedited A2 sample family screen (only real app screens). Options 4-5 no longer in file.
 - 2026-12-20: App Store blank space: even headline-to-phone gap (Option 1 150px, Option 3 110px); Option 2 family phone 1.3x bleeding bottom to hide empty area above A2 buttons.
+- 2026-12-20: Option 2 fixes: family phone back to row size (band visible), band lowered 200px so it clears the Ask headline, headlines line 1 Regular / line 2 Bold on all six.
