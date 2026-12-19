@@ -713,3 +713,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 19 Dec: button consistency. All 43 gradient primary text buttons on the final board (onboarding, sign-in, family, invited, sample family, Meals 1/3, Profile, M9b Try again) set to the Scan module flat orange (#F26A21, 0.949/0.416/0.129), no shadow, same text colour. Non-button gradients (app icons, Scan tab button, dots) left as is per Rohit.
 - 19 Dec: all 94 option tile labels on the board (P2b, P2c, N1b, N4, N5, F2) set to Familjen Grotesk Regular; Tile main components (Selected On/Off) updated too.
 - 19 Dec: Gender now an inline question on P2 ("What is your gender?" + segmented Man/Woman/Non-binary/Prefer not to say, same style as sex at birth). P2c gender sheet deleted. P2b rebuilt on new P2 (1101:438). 0 links leave the board.
+- 19 Dec: Gender removed from P2/P2b (not in onboarding). Edit details = onboarding N1 fields only: photo, name, birthday, sex at birth, background.
