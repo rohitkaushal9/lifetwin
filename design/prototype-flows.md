@@ -755,3 +755,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-20: App Store V9: removed Satisfy it and Your labs; Just ask now uses A1 Ask Start (popped "What should we eat today?"), orange bg. V9 = 6 screens.
 - 2026-12-20: App Store V7: removed Satisfy it and lab screen, Ask uses A1 Start on orange (6 screens). V8: removed lab screen (4 screens).
 - 2026-12-20: App Store V8 now 6 screens (Family, Ask added), band 10deg in lower half so no headline crosses its edge. Rows labelled Option 1 (V7), Option 2 (V8), Option 3 (V9) for Gowtham.
+- 2026-12-20: App Store Option 4 (Boo Alarm ref: orange/cream alternating, centred heavy headline, hill, tilted phone; Scan as stacked real cards) and Option 5 (Bumble ref: all orange, left headline with full stop, lighter inset panel, big tilted phone on screen 1). No mascots/doodles/caps stickers.
