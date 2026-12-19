@@ -535,3 +535,7 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 - Progress: "Upload report" button now hugs its text (fixed earlier this pass).
 - Automated checks after fixes: no text overflowing a card or button, no off-centre button labels, no dead links.
 - Screenshots: design/screenshots/696-qa-ask.png, 697-qa-lab.png
+
+### Disclaimer removed (19 Dec)
+- Rohit: no need for "Not a diagnosis. Your clinician decides on tests and medication." Removed from PR1, PR2, PR4, PR6, PR9, PR10; scroll screens shortened by the gap (PR1/PR4 1134, PR10 1095). PR7 keeps the short "Not a diagnosis." inside the urgent reading card.
+- Screenshot: design/screenshots/698-pr1-no-disclaimer.png
