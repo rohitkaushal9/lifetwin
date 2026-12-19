@@ -714,3 +714,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 19 Dec: all 94 option tile labels on the board (P2b, P2c, N1b, N4, N5, F2) set to Familjen Grotesk Regular; Tile main components (Selected On/Off) updated too.
 - 19 Dec: Gender now an inline question on P2 ("What is your gender?" + segmented Man/Woman/Non-binary/Prefer not to say, same style as sex at birth). P2c gender sheet deleted. P2b rebuilt on new P2 (1101:438). 0 links leave the board.
 - 19 Dec: Gender removed from P2/P2b (not in onboarding). Edit details = onboarding N1 fields only: photo, name, birthday, sex at birth, background.
+- 19 Dec: Sources options in section 1103:423 (below Profile): A four cards (green to white by trust), B 2x2 grid with big numerals, C ranked ladder in one card. Books cut-out in header on all. Text = brief line 147.
