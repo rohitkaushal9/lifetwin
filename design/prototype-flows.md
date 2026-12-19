@@ -685,3 +685,12 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - N3: push icon = the C1 "Building your plan" app icon (orange rounded tile, white mark, 267:885) at 38 px, not the white circle.
 - N1: category glyphs 22 -> 18 px, centred in the 44 px tiles.
 - N1 icons rebuilt uniformly: same 24-grid source, scaled to 20 px, every stroke 1.6, centred in 44 tiles.
+
+### Profile module (19 Dec), section 1079:412 under Notifications
+- Brief: 87 (Profile / My health profile / Edit details / Notifications / Privacy / Settings), 134 (Privacy & data, Sources, Delete account), 135 (analytics opt-out, screen IDs only), 147 (ranked sources Tier 1-4), 152 (profile data), 162 (per-section editing).
+- P1 Health profile 1079:413: Alex card + 7 sections (About you, Body, Health, Allergies and avoid, Food, Lifestyle, Goals and targets). About you -> P2. Other 6 rows not linked yet (need their section editors).
+- P2 Edit details / About you 1079:524: photo, name, birthday, sex at birth, gender, background; Save -> P1.
+- P3 Privacy & data 1079:577: analytics toggle; Sharing at home -> HC1, Access log -> HC5, Lock-screen messages -> N2.
+- P4 Sources 1079:622: Tier 1-4 ranked list.
+- P5 Account 1079:665: email, sign-in, Delete account -> P6 sheet (Delete -> A1 Get started, Cancel -> P5).
+- Drawer: Health profile -> P1, Edit details -> P2, Privacy & data -> P3, Sources -> P4, Account -> P5, Sign out -> D2 Sign in. Audit: 0 links leave the board.
