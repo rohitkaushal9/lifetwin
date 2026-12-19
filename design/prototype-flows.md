@@ -716,3 +716,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 19 Dec: Gender removed from P2/P2b (not in onboarding). Edit details = onboarding N1 fields only: photo, name, birthday, sex at birth, background.
 - 19 Dec: Sources options in section 1103:423 (below Profile): A four cards (green to white by trust), B 2x2 grid with big numerals, C ranked ladder in one card. Books cut-out in header on all. Text = brief line 147.
 - 19 Dec: books image removed from Sources options.
+- 19 Dec: Sources option A applied to final P4 (1079:622): four cards, solid green / light green / soft peach / white, matching Scan colour meaning (green good, amber medium, red unsafe). No books image. Options section removed. 0 links leave the board.
