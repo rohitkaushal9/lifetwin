@@ -654,3 +654,10 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - HC4: PDF page on a peach stage with a sheet behind; page shows lab values with In range / Above range (from H7), goals, "Values confirmed by Alex on Nov 12"; file name + "1 page, lab results and goals" under it.
 - HC5: "Who can see" card (Meals and goals: everyone at home with 4 avatars; Lab details: only you) from brief line 130; log grouped Today / Yesterday / Dec 13 with avatar, action, time and device. Screen 921 tall (scroll).
 - HC4: Rohit disliked the orange stage; removed it. Page now on cream bg with soft shadow, sheet behind, file name centred.
+
+### Links stay inside the final board (19 Dec)
+- Rule from Rohit: only section "Orange / Onboarding / A. Entry" (269:1066) is final; no prototype link may leave it.
+- H7 (Alex lab reports, old section 8) moved into Lab report 1 as L8 Lab reports / Saved (Alex) 575:2331, report icon and bg matched to L7. All See report(s) buttons, Home lab tile and L1/L7 Alex avatar now land inside the board.
+- Scan C1/C3/C5/C8 Close: old H1 Home -> Home 725:412.
+- Home bell: link to old H5 Notifications removed; it will point to the new Notifications module.
+- Re-audit: 0 links leave the board.
