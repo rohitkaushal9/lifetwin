@@ -598,3 +598,8 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Copy to brief: J1/J2 subtitle = tagline "Satisfy it, don't fight it." (line 106); H7 settings "Meal reminders" -> "Daily nudges", "Weekly summary" -> "Weekly brief" (line 134).
 - Fixed wraps from the wider font: mood tile labels, J5 Undo clipped, J4 eating-out line, H5 weekly/roast chicken lines, H7 toggle overlap, H13 lock-screen line, drawer value/chevron gaps.
 - Known: drawer still sits over the old Home behind it.
+
+### Joyful Bites per brief line 106: 2 screens (19 Dec)
+- Deleted J2 search state, J3 loading, J5 Maya logged (not in line 106).
+- J1 What are you craving (Alex) 404:423: tagline, search, 6 moods, popular dishes. Moods, search, dish photos -> J2. Back -> Home. Home Joyful Bites hotspot -> J1.
+- J2 Ice cream for Alex 403:1709 (moved next to J1): how it fits your day, "Healthier twist" (renamed from "Try this instead" to brief wording), nutrition, where to get it (home / eating out), Log it -> Home. Back -> J1. "Per scoop" aligned to card edge.
