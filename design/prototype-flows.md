@@ -694,3 +694,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - P4 Sources 1079:622: Tier 1-4 ranked list.
 - P5 Account 1079:665: email, sign-in, Delete account -> P6 sheet (Delete -> A1 Get started, Cancel -> P5).
 - Drawer: Health profile -> P1, Edit details -> P2, Privacy & data -> P3, Sources -> P4, Account -> P5, Sign out -> D2 Sign in. Audit: 0 links leave the board.
+- Profile: removed sentences not in brief (P1 plans update note, P3 analytics note, P4 higher-tier note); P5/P6 delete text now "Your profile and health data will be deleted. This can’t be undone."
