@@ -751,3 +751,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-20: App Store V9 (V7 style, huge two-word headline + short line: Made personal / One dinner / List ready / Scan. Check. / Your labs) and V10 (V7 style, two phones: main + related screen PR1, M2, S17, C9, PR11 behind).
 - 2026-12-20: App Store V1-V6 deleted at Rohit request; V7-V10 remain.
 - 2026-12-20: App Store V10 deleted; V7, V8, V9 remain.
+- 2026-12-20: App Store V7 and V9 now 8 screens: Home, Meals, Family (F1, popped Family list), Shop, Scan, Joyful Bites (J2, popped Healthier twist), Ask (A5, popped Question), Lab reports. V8 still 5.
