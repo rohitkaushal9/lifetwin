@@ -589,3 +589,5 @@ Rohit: 4 screens too long. Plan: PR11 timeline with add box built in (Add shows 
 - Health Memory rows on PR1, PR4 -> PR11; PR10 -> PR12. Weekly approval section moved to y10698 (Progress section grew to h1713).
 
 - Health Memory: Rohit does not want components. Instances in PR11/PR12 detached to plain frames, component sets 1017:2400/2401 deleted; Add no longer changes state (2 plain screens). Progress section back to 5200x1304, weekly approval section back to y10289.
+
+- Health Memory now ONE screen (Rohit): PR12 Jordan deleted. PR11 timeline ends with "Your story starts here" row (dashed peach tile + flag, orange text) as the start of the story, so line 122 is covered on one screen. Health Memory row removed from PR10 (h1095). Dead J link cleared.
