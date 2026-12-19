@@ -558,3 +558,5 @@ If Gowtham says no: delete section 1004:2320, unlink 729:414, remove "Hotspot / 
 - Weekly W1 pillars: number+bar replaced by three soft peach tiles with ring gauges (56px, 5px stroke, rounded caps, solid orange, white track), number inside, label below. Card +36, still no scroll (content ends 721, button 754).
 
 - Weekly W1 score card: 4 options added next to the current ring tiles (section 1004:2320): A Editorial columns (big numbers, hairline dividers, change line), B Step meter (10 segments), C Nested rings (3 tones of orange + legend), D Fill tiles (tile background fills to the score). All no-scroll.
+
+- Weekly W1: Rohit chose Option A Editorial columns. Now the only screen, renamed "W1 This week (Alex)" 1007:412. Other options deleted. Home score card 729:414 and H5 hotspot relinked to 1007:412; back -> Home.
