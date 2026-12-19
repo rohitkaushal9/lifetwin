@@ -653,3 +653,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 ### HC4 / HC5 enhanced (19 Dec)
 - HC4: PDF page on a peach stage with a sheet behind; page shows lab values with In range / Above range (from H7), goals, "Values confirmed by Alex on Nov 12"; file name + "1 page, lab results and goals" under it.
 - HC5: "Who can see" card (Meals and goals: everyone at home with 4 avatars; Lab details: only you) from brief line 130; log grouped Today / Yesterday / Dec 13 with avatar, action, time and device. Screen 921 tall (scroll).
+- HC4: Rohit disliked the orange stage; removed it. Page now on cream bg with soft shadow, sheet behind, file name centred.
