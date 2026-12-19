@@ -750,3 +750,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-20: App Store V6 (premium dark, glow, lifted card), V7 (from refs: alternating bg, huge tight headline, tilted phones, card popped over its own spot), V8 (white + orange band panorama, mixed-weight headlines). Rohit likes V7; building more in V7 style.
 - 2026-12-20: App Store V9 (V7 style, huge two-word headline + short line: Made personal / One dinner / List ready / Scan. Check. / Your labs) and V10 (V7 style, two phones: main + related screen PR1, M2, S17, C9, PR11 behind).
 - 2026-12-20: App Store V1-V6 deleted at Rohit request; V7-V10 remain.
+- 2026-12-20: App Store V10 deleted; V7, V8, V9 remain.
