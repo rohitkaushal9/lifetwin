@@ -631,3 +631,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - V4/V5: "At home" / "Eating out" row text centred in the row, like the Log it button text (Rohit).
 - Fix: Rohit meant the "Log it" button text was off-centre (cloned from "Log a reading", short text kept the old x). Centred on all J2 variations; rows reverted to left-aligned. Audited every wide single-text button on the page: no others off-centre.
 - FINAL (Rohit liked V4): J2 = 1036:423 "J2 Joyful Bites / Ice cream for Alex" in section 423:420 next to J1 1030:2526. Old J2 and the variations section deleted. J1 search, 6 moods, 5 dishes -> J2; J2 back -> J1; Log it -> Home; Home hotspot -> J1. No dead links.
+- J2 plates: crop measured from the photos (bowl bounds by colour) so the round plate shows only the bowl, no table ring. Ice [[0.793,0,0.082],[0,0.793,0.076]], yogurt [[0.809,0,0.085],[0,0.809,0.071]].
