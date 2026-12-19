@@ -632,3 +632,10 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Fix: Rohit meant the "Log it" button text was off-centre (cloned from "Log a reading", short text kept the old x). Centred on all J2 variations; rows reverted to left-aligned. Audited every wide single-text button on the page: no others off-centre.
 - FINAL (Rohit liked V4): J2 = 1036:423 "J2 Joyful Bites / Ice cream for Alex" in section 423:420 next to J1 1030:2526. Old J2 and the variations section deleted. J1 search, 6 moods, 5 dishes -> J2; J2 back -> J1; Log it -> Home; Home hotspot -> J1. No dead links.
 - J2 plates: crop measured from the photos (bowl bounds by colour) so the round plate shows only the bowl, no table ring. Ice [[0.793,0,0.082],[0,0.793,0.076]], yogurt [[0.809,0,0.085],[0,0.809,0.071]].
+
+### Health connect module, 6.9 devices + sharing (19 Dec)
+- Section "Health connect: devices and sharing (6.9)" 1046:2287, directly below Joyful Bites (2 screens).
+- HC1 Health data (Alex) 1046:2288: switcher; Lab reports row -> H7 575:2331; Devices card (Apple Health synced 2 h ago + Disconnect, WHOOP Connect, Health Records Coming soon) per line 129; Sharing card: Share meals and goals (on, visible to everyone at home), Share lab details (off, private by default), Clinician PDF, Access log per line 130.
+- HC2 1046:2370 iOS "Wants to Use whoop.com to Sign In" prompt (line 129 OAuth on WHOOP page): Cancel -> HC3, Continue -> HC1. HC3 1046:2460 WHOOP error inline with Try again -> HC2. HC4 1046:2543 Clinician PDF preview + Export PDF. HC5 1046:2586 Access log list.
+- Removed (not in brief / duplicates): old H6 x3, H6b disconnect sheet, lab upload card (Lab module owns it), "No wearable?" row. Kept H7 Lab reports (used by Progress See report + Home tile).
+- Entries repointed: Home Health Connect tile + profile drawer Health data -> HC1. No dead links.
