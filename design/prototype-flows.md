@@ -573,3 +573,5 @@ If Gowtham says no: delete section 1004:2320, unlink 729:414, remove "Hotspot / 
 - Health Memory entry: "Health Memory" row (clone of Trends row) added under Trends on PR1 ("3 moments, latest Dec 9" -> HM1) and PR10 ("No moments yet" -> HM4). PR1 now h1214, PR10 h1175; fade, Log a reading and home indicator moved down 80.
 
 - Health Memory moved INTO the Progress section (Rohit: it is part of Progress, brief 6.8). Renamed PR11 Health Memory (Alex), PR12 Add a moment, PR13 Moment saved, PR14 Your story starts here (Jordan). Separate section deleted. Progress section renamed "Progress 1: Progress, log a reading, trends, Health Memory", width 6060.
+
+- PR4 Reading saved: missed Health Memory row added (-> PR11), h1214, matches PR1. Audit: PR1, PR4, PR10 have it; PR2/PR9 sheet backgrounds clip at 844 so the rows are not visible there.
