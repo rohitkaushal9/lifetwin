@@ -665,3 +665,8 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - HC6 deleted (duplicate of L8). See reports on HC1-HC3 -> L8 in Lab report 1. Audit: 0 links leave the board, 0 dead.
 - L8: removed dead chevrons on Earlier rows (Full blood count, Vitamin D). Older-report detail is not in the brief; rows are a plain dated list.
 - L8 Earlier rows: report name left, date right on one line, rows 58 high.
+
+### Health connect: HC6 and HC7 (19 Dec)
+- HC6 WHOOP connected (Alex) 1066:412: WHOOP "Synced just now" + Disconnect (-> HC1). HC2 Continue -> HC6.
+- HC7 Apple Health disconnected (Alex) 1066:493: Apple tile "Disconnected" + Undo in place (-> HC1); nothing connected = brief line 86 state. HC1 Disconnect -> HC7.
+- Open: HC6 Apple Disconnect unlinked (would need Apple-off/WHOOP-on state). Home dot not shown (Home is Alex, connected).
