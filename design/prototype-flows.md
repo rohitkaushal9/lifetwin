@@ -661,3 +661,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Scan C1/C3/C5/C8 Close: old H1 Home -> Home 725:412.
 - Home bell: link to old H5 Notifications removed; it will point to the new Notifications module.
 - Re-audit: 0 links leave the board.
+- HC6 Lab reports (Alex) 1061:412: copy of L8 inside Health connect so See reports on HC1-HC3 stays in this module; Back -> HC1; Jordan avatar -> L1, Upload -> L2.
