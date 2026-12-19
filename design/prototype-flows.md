@@ -629,3 +629,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Rohit: "no need to add the extra things, go with document" -> removed "Log this instead" from all five versions (brief 6.6 has one log action: "lets them log it").
 - Rohit: richer solid card colours + real photos. V4/V5: green card (0.808,0.906,0.718), peach card (1,0.757,0.58); cut-outs replaced by round top-down real-style photos cropped like the Progress veg plate (same shadow): gen-icecream-single-scoop-topdown.png, gen-frozen-yogurt-banana-topdown.png (Figma AI).
 - V4/V5: "At home" / "Eating out" row text centred in the row, like the Log it button text (Rohit).
+- Fix: Rohit meant the "Log it" button text was off-centre (cloned from "Log a reading", short text kept the old x). Centred on all J2 variations; rows reverted to left-aligned. Audited every wide single-text button on the page: no others off-centre.
