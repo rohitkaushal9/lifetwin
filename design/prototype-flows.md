@@ -697,3 +697,10 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Profile: removed sentences not in brief (P1 plans update note, P3 analytics note, P4 higher-tier note); P5/P6 delete text now "Your profile and health data will be deleted. This can’t be undone."
 - P2 inputs rebuilt from onboarding N1 nodes (text field, birthday, segmented, Choose rows) for consistency.
 - Health profile options in section 1082:412: A hero + tiles 1082:413, B details with Edit 1082:515, C colour groups 1082:642 (weight 182 lb to match Progress).
+
+### Profile module: 3 full directions (19 Dec)
+- Section 1084:2421 "For choosing: Profile module, 3 directions" replaces rejected options 1082:412.
+- V1 Progress style (rich peach/green cards with tape, kiwi, padlock, books cut-outs), V2 Espresso band (dark header, solid category tiles), V3 Editorial (big Familjen type, hairlines, huge tier numerals).
+- Each: P1 Health profile, P2 Edit details (onboarding input clones), P3 Privacy & data, P4 Sources, P5 Account, P6 Delete sheet; all linked, 0 links leave the board.
+- Data fixed: 182 lb, Health = Blood pressure medicine, heart disease in family.
+- New cut-outs: design/photos/cutouts/kiwi, tape, padlock, books (Figma AI).
