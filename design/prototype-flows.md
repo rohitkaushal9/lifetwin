@@ -682,3 +682,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - N3 Lock-screen push 1071:2398 (flow start): two LifeTwin pushes with no values ("Health alert" -> PR7, "Tonight’s dinner" -> M1).
 - N1 redo: each row has a coloured category label + solid category tile with white icon (Health alert red siren, Test reminder brown stethoscope, Daily nudge orange pot / carrot, Weekly brief green chart); rows 92 high.
 - N3: dark solid espresso background (no gradient), white status bar/time; "LifeTwin" name removed from pushes (logo already shows it); logo mark all orange.
+- N3: push icon = the C1 "Building your plan" app icon (orange rounded tile, white mark, 267:885) at 38 px, not the white circle.
