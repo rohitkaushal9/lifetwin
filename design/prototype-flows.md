@@ -587,3 +587,5 @@ Rohit: 4 screens too long. Plan: PR11 timeline with add box built in (Add shows 
 - PR12 Health Memory / Your story starts here (Jordan) 1017:2416: deep orange "14 Dec" tile + "Your story starts here" / "Moments you add show up here."; typed "Ate a salad with lunch"; Add -> first moment appears. Back -> PR10, A -> PR11.
 - Component sets in the Progress section under the screens: "Health Memory / Alex timeline" 1017:2400 and "Health Memory / Jordan timeline" 1017:2401 (Before / Added).
 - Health Memory rows on PR1, PR4 -> PR11; PR10 -> PR12. Weekly approval section moved to y10698 (Progress section grew to h1713).
+
+- Health Memory: Rohit does not want components. Instances in PR11/PR12 detached to plain frames, component sets 1017:2400/2401 deleted; Add no longer changes state (2 plain screens). Progress section back to 5200x1304, weekly approval section back to y10289.
