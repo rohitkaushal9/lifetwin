@@ -603,3 +603,8 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Deleted J2 search state, J3 loading, J5 Maya logged (not in line 106).
 - J1 What are you craving (Alex) 404:423: tagline, search, 6 moods, popular dishes. Moods, search, dish photos -> J2. Back -> Home. Home Joyful Bites hotspot -> J1.
 - J2 Ice cream for Alex 403:1709 (moved next to J1): how it fits your day, "Healthier twist" (renamed from "Try this instead" to brief wording), nutrition, where to get it (home / eating out), Log it -> Home. Back -> J1. "Per scoop" aligned to card edge.
+
+### Joyful Bites consistency pass (19 Dec)
+- J1: old A J M R person picker replaced with the Progress family switcher (Alex selected).
+- J2: white bottom bar + divider replaced with the Progress bottom fade; "Log it" button kept and still links to Home.
+- Content unchanged; it already covers every item in brief 6.6 (line 106).
