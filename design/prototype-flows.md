@@ -674,3 +674,9 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Rohit: no black buttons; primary = orange. Connect / Try again now orange on HC1, HC2, HC3, HC7.
 - HC6 and HC7 deleted on Rohit request. HC2 Continue -> HC1 again; HC1 Apple Disconnect unlinked. Audit: 0 links leave the board.
 - Health Records icon: folder -> clipboard with medical cross (HC1-HC3).
+
+### Notifications module (19 Dec), section 1071:2286 under Health connect
+- Brief: line 54 (Home > Notifications), 80 (bell), 87 (profile menu Notifications), 134 (Daily nudges, Weekly brief, Test reminders, Health alerts always on), 136 (lock-screen push never has health values). Old recording: not shown.
+- N1 Notifications (Alex) 1071:2287: Today / Yesterday list, one icon per type; rows link to PR7, PR3, M1, W1, PR9. Gear -> N2. Back -> Home. Home bell hotspot -> N1.
+- N2 Notification settings 1071:2360: three toggles + Health alerts "Always on"; note "Lock-screen messages never show health values." Drawer Notifications row hotspot -> N2.
+- N3 Lock-screen push 1071:2398 (flow start): two LifeTwin pushes with no values ("Health alert" -> PR7, "Tonight’s dinner" -> M1).
