@@ -616,3 +616,5 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - B Tinted + photo hero: J1 1030:2404 (peach mood tiles, photo cards with name on photo), J2 1030:2470 (full photo hero, deep-orange twist card).
 - C List + goal card: J1 1030:2526 (mood list with chevrons, big popular photos), J2 1030:2600 (peach top card like Progress LDL, peach twist card with plate).
 - All copy verbatim from 6.6 / old screens; each option linked J1 -> J2 -> Log it -> Home.
+- Rohit picked option C for both. Cards stronger: twist card now peach (1,0.816,0.682) like the top card. Images: new Figma-AI cut-outs (one scoop vanilla in cream bowl; frozen yogurt with banana + almonds in blue bowl), backgrounds removed, saved in design/photos/cutouts/, soft drop shadow, replace the circle photo crops. Fixes the old 2-scoop photo vs "1 scoop" copy.
+- Final: J1 1030:2526, J2 1030:2600 moved into section 423:420; old J1/J2 and options A/B deleted; Home hotspot 956:2560 -> J1; no dead links.
