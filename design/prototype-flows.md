@@ -745,3 +745,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-19: M11/M11b week strip: removed orange planned dots, day letter + number centred vertically.
 - 2026-12-19: Meals module: removed all calendar dots (74 from 14 week strips M1-M9b, M11, M11b; 22 from Pick a day sheets M1b, M11b); strip day labels centred.
 - 2026-12-20: App Store screenshots, section 1147:2416 below the final board (x -253, y 16000). 4 variations x 5 screens at 1290x2796: V1 cream centred, V2 solid orange, V3 peach + food cut-out with headline below, V4 dark warm left headline with orange accent. Screens: Home, M1 Meals, S1 Shopping list, C2 Scan result, L8 Lab reports. Copy: Healthy eating, made personal / One dinner for the whole family / A shopping list built from your plan / Scan a label, see if it fits / Guided by your lab results.
+- 2026-12-20: App Store V5 added (V3 peach + food object, headline on top, phone below bleeding bottom). Rohit likes V4 and V3.
