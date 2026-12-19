@@ -618,3 +618,10 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - All copy verbatim from 6.6 / old screens; each option linked J1 -> J2 -> Log it -> Home.
 - Rohit picked option C for both. Cards stronger: twist card now peach (1,0.816,0.682) like the top card. Images: new Figma-AI cut-outs (one scoop vanilla in cream bowl; frozen yogurt with banana + almonds in blue bowl), backgrounds removed, saved in design/photos/cutouts/, soft drop shadow, replace the circle photo crops. Fixes the old 2-scoop photo vs "1 scoop" copy.
 - Final: J1 1030:2526, J2 1030:2600 moved into section 423:420; old J1/J2 and options A/B deleted; Home hotspot 956:2560 -> J1; no dead links.
+
+### J2 Ice cream: 3 more variations (19 Dec)
+- Rohit did not like final J2 (C). Section "For choosing: J2 Ice cream variations 1, 2, 3" (1034:2287) below Joyful Bites.
+- V1 Hero plate 1034:2288: peach top area with big cut-out, centred title, nutrition card right under it.
+- V2 Bold twist 1034:2343: open header with cut-out at right, nutrition as plain columns between hairlines, deep-orange twist card.
+- V3 Orange hero card 1034:2399: deep-orange top card with cut-out and the "fits your day" line inside in white.
+- All copy verbatim; same links (back -> J1, Log it -> Home).
