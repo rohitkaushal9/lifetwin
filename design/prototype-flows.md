@@ -625,3 +625,5 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - V2 Bold twist 1034:2343: open header with cut-out at right, nutrition as plain columns between hairlines, deep-orange twist card.
 - V3 Orange hero card 1034:2399: deep-orange top card with cut-out and the "fits your day" line inside in white.
 - All copy verbatim; same links (back -> J1, Log it -> Home).
+- Added V4 (1036:423) and V5 (1036:481) in the Progress pattern: "Ice cream for Alex" title + meta line, green goal-style "How it fits your day" card (text split into statement + green status line, same words), peach goal-style "Healthier twist" card with bleeding cut-out, nutrition as a list card (like To do today), where-to-get rows (like Trends). V4 has ice cream in the fit card, V5 in the header.
+- Rohit: "no need to add the extra things, go with document" -> removed "Log this instead" from all five versions (brief 6.6 has one log action: "lets them log it").
