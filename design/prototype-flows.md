@@ -554,3 +554,5 @@ Rohit decided the module is not needed. Section 1002:2320 (W1-W3) deleted, "Week
 W1 This week (Alex) 1004:2321, 390x844 no scroll: week score 74 of 100 (up 4) with Food 80 / Activity 64 / Sleep 70 in three columns (line 82, 168), green "What worked" (veg 2.1 a day, meals on plan 5 of 7), peach "One change to try" from Nov 12 lab LDL 128 (line 120, 126), "Try this change" (Experiments later, not linked).
 Links: Home score card 729:414 -> W1; Notifications weekly row hotspot -> W1; back -> Home.
 If Gowtham says no: delete section 1004:2320, unlink 729:414, remove "Hotspot / Weekly brief" in H5.
+
+- Weekly W1 pillars: number+bar replaced by three soft peach tiles with ring gauges (56px, 5px stroke, rounded caps, solid orange, white track), number inside, label below. Card +36, still no scroll (content ends 721, button 754).
