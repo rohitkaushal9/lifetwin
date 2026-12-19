@@ -648,3 +648,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Lab card text now: Latest lab report / Lipid panel and HbA1c / Nov 12, 4 values confirmed (from H7).
 - Option A 1056:435: white tiles, image on a pale peach stage. Option B 1056:513: espresso tiles, device bleeds off the top edge, white text.
 - Tiles 236 high; text and button now have a 16+ px gap.
+- Rohit picked Option A. Watch made the same size as the strap (70x91). A applied to HC1, HC2, HC3; Options A and B deleted; all links checked.
