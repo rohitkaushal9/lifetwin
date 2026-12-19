@@ -560,3 +560,10 @@ If Gowtham says no: delete section 1004:2320, unlink 729:414, remove "Hotspot / 
 - Weekly W1 score card: 4 options added next to the current ring tiles (section 1004:2320): A Editorial columns (big numbers, hairline dividers, change line), B Step meter (10 segments), C Nested rings (3 tones of orange + legend), D Fill tiles (tile background fills to the score). All no-scroll.
 
 - Weekly W1: Rohit chose Option A Editorial columns. Now the only screen, renamed "W1 This week (Alex)" 1007:412. Other options deleted. Home score card 729:414 and H5 hotspot relinked to 1007:412; back -> Home.
+
+### Health Memory 1 (19 Dec), section 1010:2320. Brief line 122 only.
+- HM1 Health Memory (Alex) 1010:2321: switcher, timeline grouped by month (December / November), each moment = date block + title + one line; "Add a moment" -> HM2. Back -> PR1. J -> HM4.
+- HM2 Add a moment (Alex) 1010:2366: "What happened?" (active, caret) + Date "Today, Dec 14"; "Save moment" -> HM3. Back -> HM1.
+- HM3 Moment saved (Alex) 1010:2390: new moment at top with soft peach highlight, "Added today" (no toast).
+- HM4 Your story starts here (Jordan) 1010:2441: empty state, "Add a moment" -> HM2. A -> HM1. Back -> PR10.
+- Entry point not decided yet (brief gives none). Proposed: a "Health Memory" row on PR1 under Trends.
