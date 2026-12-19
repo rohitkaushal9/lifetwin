@@ -549,3 +549,8 @@ Brief lines 82, 120, 126, 168, 134.
 
 ### Weekly brief module removed (19 Dec)
 Rohit decided the module is not needed. Section 1002:2320 (W1-W3) deleted, "Weekly brief" flow start removed, Home score card 729:414 unlinked, notification hotspot removed. Kept: Home bell -> Notifications H5, H5 back -> Home. H5 row still reads "Your weekly brief is ready" (no link).
+
+### Weekly brief as ONE screen, for Gowtham's approval (19 Dec), section 1004:2320
+W1 This week (Alex) 1004:2321, 390x844 no scroll: week score 74 of 100 (up 4) with Food 80 / Activity 64 / Sleep 70 in three columns (line 82, 168), green "What worked" (veg 2.1 a day, meals on plan 5 of 7), peach "One change to try" from Nov 12 lab LDL 128 (line 120, 126), "Try this change" (Experiments later, not linked).
+Links: Home score card 729:414 -> W1; Notifications weekly row hotspot -> W1; back -> Home.
+If Gowtham says no: delete section 1004:2320, unlink 729:414, remove "Hotspot / Weekly brief" in H5.
