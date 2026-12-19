@@ -608,3 +608,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - J1: old A J M R person picker replaced with the Progress family switcher (Alex selected).
 - J2: white bottom bar + divider replaced with the Progress bottom fade; "Log it" button kept and still links to Home.
 - Content unchanged; it already covers every item in brief 6.6 (line 106).
+- Moved section 423:420 (renamed "Joyful Bites (2 screens)") onto the main board, below "For approval: Weekly brief"; links kept.
