@@ -567,3 +567,5 @@ If Gowtham says no: delete section 1004:2320, unlink 729:414, remove "Hotspot / 
 - HM3 Moment saved (Alex) 1010:2390: new moment at top with soft peach highlight, "Added today" (no toast).
 - HM4 Your story starts here (Jordan) 1010:2441: empty state, "Add a moment" -> HM2. A -> HM1. Back -> PR10.
 - Entry point not decided yet (brief gives none). Proposed: a "Health Memory" row on PR1 under Trends.
+
+- Weekly W1 1007:412: A J M R switcher added (Alex selected, others unlinked until approved), title "Alex’s week", subtitle "Dec 8 to 14" (matches "Alex’s progress" pattern).
