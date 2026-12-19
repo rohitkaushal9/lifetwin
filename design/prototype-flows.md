@@ -718,3 +718,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 19 Dec: books image removed from Sources options.
 - 19 Dec: Sources option A applied to final P4 (1079:622): four cards, solid green / light green / soft peach / white, matching Scan colour meaning (green good, amber medium, red unsafe). No books image. Options section removed. 0 links leave the board.
 - 19 Dec: correction - Rohit chose option C (ranked ladder), not A. P4 now = one white card, numbered steps joined by a line (solid green 1, light green 2, soft peach 3-4), no books.
+- 19 Dec: P7 Sign out? sheet (1107:1122) over the drawer. Drawer Sign out -> P7; Sign out (orange) -> D2 Sign in; Cancel -> drawer. 0 links leave the board.
