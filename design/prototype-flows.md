@@ -704,3 +704,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Each: P1 Health profile, P2 Edit details (onboarding input clones), P3 Privacy & data, P4 Sources, P5 Account, P6 Delete sheet; all linked, 0 links leave the board.
 - Data fixed: 182 lb, Health = Blood pressure medicine, heart disease in family.
 - New cut-outs: design/photos/cutouts/kiwi, tape, padlock, books (Figma AI).
+- V4 row (y 3240, 1089:412/510/575/653/686/749): V2 layout on cream, no dark band; no image cards on P1; Sources = V1 green card; plain lock card; Edit details photo centred with camera badge, no peach background.
