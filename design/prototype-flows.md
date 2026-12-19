@@ -609,3 +609,10 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - J2: white bottom bar + divider replaced with the Progress bottom fade; "Log it" button kept and still links to Home.
 - Content unchanged; it already covers every item in brief 6.6 (line 106).
 - Moved section 423:420 (renamed "Joyful Bites (2 screens)") onto the main board, below "For approval: Weekly brief"; links kept.
+
+### Joyful Bites redesign options (19 Dec)
+- Section "For choosing: Joyful Bites redesign A, B, C" (1030:2287) below the Joyful Bites section.
+- A Soft cards: J1 1030:2288 (3x2 white mood tiles, photo cards), J2 1030:2349 (inset photo, green fits card, white twist card, nutrition columns).
+- B Tinted + photo hero: J1 1030:2404 (peach mood tiles, photo cards with name on photo), J2 1030:2470 (full photo hero, deep-orange twist card).
+- C List + goal card: J1 1030:2526 (mood list with chevrons, big popular photos), J2 1030:2600 (peach top card like Progress LDL, peach twist card with plate).
+- All copy verbatim from 6.6 / old screens; each option linked J1 -> J2 -> Log it -> Home.
