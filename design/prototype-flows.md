@@ -705,3 +705,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Data fixed: 182 lb, Health = Blood pressure medicine, heart disease in family.
 - New cut-outs: design/photos/cutouts/kiwi, tape, padlock, books (Figma AI).
 - V4 row (y 3240, 1089:412/510/575/653/686/749): V2 layout on cream, no dark band; no image cards on P1; Sources = V1 green card; plain lock card; Edit details photo centred with camera badge, no peach background.
+- 19 Dec: Rohit dropped V2, V3, V4 (deleted). Built V1-B (peach summary card with height/weight + tape, green allergy card, 2x2 white detail tiles; analytics in peach card) and V1-C (About you card, Body and Allergies tiles with peach/green image stage like Health connect, white detail list). Both keep V1 colours, V1 Sources, plain lock card, centred photo on Edit details. 0 links leave the board.
