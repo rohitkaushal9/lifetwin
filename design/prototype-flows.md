@@ -569,3 +569,5 @@ If Gowtham says no: delete section 1004:2320, unlink 729:414, remove "Hotspot / 
 - Entry point not decided yet (brief gives none). Proposed: a "Health Memory" row on PR1 under Trends.
 
 - Weekly W1 1007:412: A J M R switcher added (Alex selected, others unlinked until approved), title "Alex’s week", subtitle "Dec 8 to 14" (matches "Alex’s progress" pattern).
+
+- Health Memory entry: "Health Memory" row (clone of Trends row) added under Trends on PR1 ("3 moments, latest Dec 9" -> HM1) and PR10 ("No moments yet" -> HM4). PR1 now h1214, PR10 h1175; fade, Log a reading and home indicator moved down 80.
