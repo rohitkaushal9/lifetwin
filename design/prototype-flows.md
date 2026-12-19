@@ -649,3 +649,7 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - Option A 1056:435: white tiles, image on a pale peach stage. Option B 1056:513: espresso tiles, device bleeds off the top edge, white text.
 - Tiles 236 high; text and button now have a 16+ px gap.
 - Rohit picked Option A. Watch made the same size as the strap (70x91). A applied to HC1, HC2, HC3; Options A and B deleted; all links checked.
+
+### HC4 / HC5 enhanced (19 Dec)
+- HC4: PDF page on a peach stage with a sheet behind; page shows lab values with In range / Above range (from H7), goals, "Values confirmed by Alex on Nov 12"; file name + "1 page, lab results and goals" under it.
+- HC5: "Who can see" card (Meals and goals: everyone at home with 4 avatars; Lab details: only you) from brief line 130; log grouped Today / Yesterday / Dec 13 with avatar, action, time and device. Screen 921 tall (scroll).
