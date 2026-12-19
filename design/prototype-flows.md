@@ -680,3 +680,5 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - N1 Notifications (Alex) 1071:2287: Today / Yesterday list, one icon per type; rows link to PR7, PR3, M1, W1, PR9. Gear -> N2. Back -> Home. Home bell hotspot -> N1.
 - N2 Notification settings 1071:2360: three toggles + Health alerts "Always on"; note "Lock-screen messages never show health values." Drawer Notifications row hotspot -> N2.
 - N3 Lock-screen push 1071:2398 (flow start): two LifeTwin pushes with no values ("Health alert" -> PR7, "Tonight’s dinner" -> M1).
+- N1 redo: each row has a coloured category label + solid category tile with white icon (Health alert red siren, Test reminder brown stethoscope, Daily nudge orange pot / carrot, Weekly brief green chart); rows 92 high.
+- N3: dark solid espresso background (no gradient), white status bar/time; "LifeTwin" name removed from pushes (logo already shows it); logo mark all orange.
