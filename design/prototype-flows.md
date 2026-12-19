@@ -539,3 +539,10 @@ Section "Progress 1: Progress, log a reading, trends" (976:2320). Old v1 and v2 
 ### Disclaimer removed (19 Dec)
 - Rohit: no need for "Not a diagnosis. Your clinician decides on tests and medication." Removed from PR1, PR2, PR4, PR6, PR9, PR10; scroll screens shortened by the gap (PR1/PR4 1134, PR10 1095). PR7 keeps the short "Not a diagnosis." inside the urgent reading card.
 - Screenshot: design/screenshots/698-pr1-no-disclaimer.png
+
+### Weekly 1: Week score and weekly brief (19 Dec), section 1002:2320
+Brief lines 82, 120, 126, 168, 134.
+- W1 Week score (Alex) 1002:2321: switcher, "Alex's week", Dec 8 to 14, week score 74 of 100 (up 4), Food 80 / Activity 64 / Sleep 70 with solid orange bars and neutral change words (no red, no judging), peach "This week:" preview card, "Read brief" -> W2. Back -> Home. J -> W3.
+- W2 Weekly brief (Alex) 1002:2371: "This week", For Alex; green "What worked" (veg 2.1 a day, meals on plan 5 of 7); peach "One change to try": "Cook with olive oil, not butter", reason from Nov 12 lab LDL 128 (line 126). "Try this change" pinned, goes to Experiments (next module, not linked yet).
+- W3 First week, not ready (Jordan) 1002:2398: empty state, "Ready on Dec 21", day 1 of 7 bar. A -> W1.
+- Entry points: Home "Today's score" card 729:414 -> W1; Home bell 725:428 -> Notifications H5; H5 row renamed "Your weekly brief is ready" (line 134) with hotspot -> W2; H5 back -> Home. Flow start "Weekly brief" on W1.
