@@ -670,3 +670,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - HC6 WHOOP connected (Alex) 1066:412: WHOOP "Synced just now" + Disconnect (-> HC1). HC2 Continue -> HC6.
 - HC7 Apple Health disconnected (Alex) 1066:493: Apple tile "Disconnected" + Undo in place (-> HC1); nothing connected = brief line 86 state. HC1 Disconnect -> HC7.
 - Open: HC6 Apple Disconnect unlinked (would need Apple-off/WHOOP-on state). Home dot not shown (Home is Alex, connected).
+- Connect vs Disconnect was confusing (both pale peach). Now Connect / Try again = solid black pill; Disconnect / Undo = white outlined pill; WHOOP sub line "Not connected" when off. Applied HC1, HC2, HC3, HC6, HC7.
