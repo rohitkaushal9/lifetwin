@@ -722,3 +722,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 
 - 2026-12-19 Experiments (brief 6.8, line 121) built for review, NOT linked: section 1110:412. E1 offer 1112:445 (Start this experiment / Not now), E2 daily check-in day 3 1112:500 (Yes/No), E3 result 1112:551 (Working / Adjust, Done). Screens 768-769.
 - 2026-12-19 Built for review, NOT linked. Setup section 1117:412: R1 Your plan is ready 1117:414 (brief 77, 161), Q1 Quick setup 1117:466, Q2 Food style 1117:614, Q3 Health context 1117:783 (brief 53, 77). Scan permission section 1117:882: SC1 Allow camera 1117:883, SC2 Open Settings 1117:913 (brief 104). Screens 770-771.
+- 2026-12-19 Removed repeats: Q1 Quick setup (same as F1 Family) and Q3 Health context (same as HC1) deleted; Foods to avoid card removed from Q2 (already in N5 + F2). When linking, Quick setup -> F1 446:412, Health context -> HC1 1055:414. Screen 772.
