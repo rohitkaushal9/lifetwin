@@ -729,3 +729,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-19 Rohit: Experiments not needed. Deleted section 1110:412 (E1-E3) and removed W1 "Try this change" button (not in brief; line 120 only says "one change to try"). W1 stays 844. Link audit clean. Screen 775.
 - 2026-12-19 W1: removed Week score card (repeats Home status card, line 82). Keeps only What worked + One change to try (line 120). Screen 776.
 - 2026-12-19 Rohit: deleted the Weekly brief section (1004:2320, W1). Links cleared: Home option 4 "Today's score" and N1 Notifications row "Your weekly brief is ready" now have no target. Board link audit clean.
+- 2026-12-19 P4 Sources: tier circles now one green ramp (1 solid green, 2 mid green, 3 light green, 4 pale green), all tier labels green, no orange. Screen 777.
