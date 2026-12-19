@@ -759,3 +759,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-20: App Store Option 4 rebuilt closer to Boo ref (logo hero on hill, 8 screens, dark fit cards, product photo, private reminders push, bigger phones, one headline size 168). Option 5 rebuilt closer to Bumble ref (outlined flat phones, hard shadow, logo badge, food photo cards, lifted real rows, phones bleed bottom).
 - 2026-12-20: App Store Option 1 screen 3: F1 family list replaced with family goals screen (A2 card without sample banner/buttons, title Your family, subtitle Goals, allergies and portions for each, family budget below).
 - 2026-12-20: App Store family slot in Options 1-3 now uses the unedited A2 sample family screen (only real app screens). Options 4-5 no longer in file.
+- 2026-12-20: App Store blank space: even headline-to-phone gap (Option 1 150px, Option 3 110px); Option 2 family phone 1.3x bleeding bottom to hide empty area above A2 buttons.
