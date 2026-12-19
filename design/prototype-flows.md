@@ -578,3 +578,5 @@ If Gowtham says no: delete section 1004:2320, unlink 729:414, remove "Hotspot / 
 
 ### Health Memory: 2-screen plan, 4 options (19 Dec), section 1015:2320
 Rohit: 4 screens too long. Plan: PR11 timeline with add box built in (Add shows new moment in place, interactive component), PR12 Jordan empty "Your story starts here" + same add box. Options: 1 Date line (date column + thin line + nodes), 2 Moment cards (peach add card + white card per moment), 3 Journal (peach date tiles, add box pinned at bottom like Ask), 4 One list (add as first row, month bands, date right). Waiting for pick; then delete PR11-PR14 and build 2 screens.
+
+- Health Memory options made bolder: solid orange Add buttons; Opt1 orange line, glowing newest node, orange dates; Opt2 deep orange gradient add card with dark Add, orange dates; Opt3 newest date tile deep orange gradient with glow, others peach with orange numbers; Opt4 solid orange plus, peach month bands, orange dates.
