@@ -575,3 +575,6 @@ If Gowtham says no: delete section 1004:2320, unlink 729:414, remove "Hotspot / 
 - Health Memory moved INTO the Progress section (Rohit: it is part of Progress, brief 6.8). Renamed PR11 Health Memory (Alex), PR12 Add a moment, PR13 Moment saved, PR14 Your story starts here (Jordan). Separate section deleted. Progress section renamed "Progress 1: Progress, log a reading, trends, Health Memory", width 6060.
 
 - PR4 Reading saved: missed Health Memory row added (-> PR11), h1214, matches PR1. Audit: PR1, PR4, PR10 have it; PR2/PR9 sheet backgrounds clip at 844 so the rows are not visible there.
+
+### Health Memory: 2-screen plan, 4 options (19 Dec), section 1015:2320
+Rohit: 4 screens too long. Plan: PR11 timeline with add box built in (Add shows new moment in place, interactive component), PR12 Jordan empty "Your story starts here" + same add box. Options: 1 Date line (date column + thin line + nodes), 2 Moment cards (peach add card + white card per moment), 3 Journal (peach date tiles, add box pinned at bottom like Ask), 4 One list (add as first row, month bands, date right). Waiting for pick; then delete PR11-PR14 and build 2 screens.
