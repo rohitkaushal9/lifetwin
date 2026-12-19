@@ -724,3 +724,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-19 Built for review, NOT linked. Setup section 1117:412: R1 Your plan is ready 1117:414 (brief 77, 161), Q1 Quick setup 1117:466, Q2 Food style 1117:614, Q3 Health context 1117:783 (brief 53, 77). Scan permission section 1117:882: SC1 Allow camera 1117:883, SC2 Open Settings 1117:913 (brief 104). Screens 770-771.
 - 2026-12-19 Removed repeats: Q1 Quick setup (same as F1 Family) and Q3 Health context (same as HC1) deleted; Foods to avoid card removed from Q2 (already in N5 + F2). When linking, Quick setup -> F1 446:412, Health context -> HC1 1055:414. Screen 772.
 - 2026-12-19 Deleted Scan camera permission section (SC1, SC2) at Rohit's request; brief line 104 states left to the system prompt.
+- 2026-12-19 Deleted R1 Your plan is ready and Q2 Food style (repeats of C1->D1 and N4/F1 budget). Only Experiments E1-E3 (1110:412) await review.
