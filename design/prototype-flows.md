@@ -752,3 +752,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-20: App Store V1-V6 deleted at Rohit request; V7-V10 remain.
 - 2026-12-20: App Store V10 deleted; V7, V8, V9 remain.
 - 2026-12-20: App Store V7 and V9 now 8 screens: Home, Meals, Family (F1, popped Family list), Shop, Scan, Joyful Bites (J2, popped Healthier twist), Ask (A5, popped Question), Lab reports. V8 still 5.
+- 2026-12-20: App Store V9: removed Satisfy it and Your labs; Just ask now uses A1 Ask Start (popped "What should we eat today?"), orange bg. V9 = 6 screens.
