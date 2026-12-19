@@ -684,3 +684,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - N3: dark solid espresso background (no gradient), white status bar/time; "LifeTwin" name removed from pushes (logo already shows it); logo mark all orange.
 - N3: push icon = the C1 "Building your plan" app icon (orange rounded tile, white mark, 267:885) at 38 px, not the white circle.
 - N1: category glyphs 22 -> 18 px, centred in the 44 px tiles.
+- N1 icons rebuilt uniformly: same 24-grid source, scaled to 20 px, every stroke 1.6, centred in 44 tiles.
