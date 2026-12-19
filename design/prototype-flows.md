@@ -664,3 +664,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - HC6 Lab reports (Alex) 1061:412: copy of L8 inside Health connect so See reports on HC1-HC3 stays in this module; Back -> HC1; Jordan avatar -> L1, Upload -> L2.
 - HC6 deleted (duplicate of L8). See reports on HC1-HC3 -> L8 in Lab report 1. Audit: 0 links leave the board, 0 dead.
 - L8: removed dead chevrons on Earlier rows (Full blood count, Vitamin D). Older-report detail is not in the brief; rows are a plain dated list.
+- L8 Earlier rows: report name left, date right on one line, rows 58 high.
