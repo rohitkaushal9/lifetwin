@@ -571,3 +571,5 @@ If Gowtham says no: delete section 1004:2320, unlink 729:414, remove "Hotspot / 
 - Weekly W1 1007:412: A J M R switcher added (Alex selected, others unlinked until approved), title "Alex’s week", subtitle "Dec 8 to 14" (matches "Alex’s progress" pattern).
 
 - Health Memory entry: "Health Memory" row (clone of Trends row) added under Trends on PR1 ("3 moments, latest Dec 9" -> HM1) and PR10 ("No moments yet" -> HM4). PR1 now h1214, PR10 h1175; fade, Log a reading and home indicator moved down 80.
+
+- Health Memory moved INTO the Progress section (Rohit: it is part of Progress, brief 6.8). Renamed PR11 Health Memory (Alex), PR12 Add a moment, PR13 Moment saved, PR14 Your story starts here (Jordan). Separate section deleted. Progress section renamed "Progress 1: Progress, log a reading, trends, Health Memory", width 6060.
