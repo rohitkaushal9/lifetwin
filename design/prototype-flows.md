@@ -804,3 +804,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: Home v3 Joyful Bites stroke icon redrawn at full grid (wide dome scoop, clean waffle cross lines, orange cherry); all 4 icons 40px on the same 48 grid.
 - 2026-12-23: Home v3 Joyful Bites stroke icon rebuilt on a clean cone construction (round scoop, rim band, tapered cone), charcoal gradient stroke, orange cherry; 40px like the others.
 - 2026-12-23: Home v3 meal + buttons: white circle, grey 1.5 outline, dark plus (was solid orange). Breakfast keeps green check.
+- 2026-12-23: Home v3 feature icons all grey: orange accents (cherry, heart, drop, rising line) now charcoal #4A4542.
