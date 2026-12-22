@@ -800,3 +800,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: v3 Lab report + Progress icons copied to Home v2 and Home option 4; all three Home versions share one icon row.
 - 2026-12-22: Alex avatar in person pill (v2, v3, option 4): maroon + stroke replaced with each screen's score-chip orange, no stroke.
 - 2026-12-23: Home v3 header gradient stronger + longer: 520px, #FFC48C -> #FFE2C8 (50%) -> #FAFAF8 (was #FFDBBD -> bg over 430px).
+- 2026-12-23: Home v3 feature icons: stroke icons with charcoal->ash gradient (#1F1D1B->#8C8883, 2.4) + one orange accent each (cherry, heart, drop, rising line), 40px, no shadow. v2 + option 4 keep orange gradient icons.
