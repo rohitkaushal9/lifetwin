@@ -796,3 +796,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Progress icon (v2 + option 4) redrawn as gradient body scale with dial needle (health readings over time), 40px.
 - 2026-12-22: Home v2 + v3: family avatar row replaced with white Alex pill (left, links profile drawer); bell + profile stay right. v3 content shifted down 20px, frame 1031.
 - 2026-12-22: Home v3: ring + bars replaced with v2 greeting, date and score card (72 + Food/Activity/Sleep); background and feature row/meals unchanged, moved up to v2 spacing; frame 913.
+- 2026-12-22: Home v3 Lab report (gradient clipboard, white sheet, drop) and Progress (gradient card, white screen, rising line + arrow) icons redrawn in the cone/watch orange gradient style.
