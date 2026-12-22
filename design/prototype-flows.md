@@ -780,3 +780,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Home v2 feature row: cut-outs (too cheap per Rohit) replaced by plate-style flat illustrations matching the A3 meal plates (rim + inner plate, same palette): ice cream scoops, watch, report + blood tube, bar chart.
 - 2026-12-22: Home v2b / duotone icons (1207:423), copy of v2: custom two-tone feature icons (light orange fill + dark orange line, 40px, no circle), content centred in card. v2 keeps plate icons for comparison.
 - 2026-12-22: Home v2b removed; duotone feature icons (40px, no circle) now directly in Home v2 1195:423.
+- 2026-12-22: Home v2 feature icons now layered gradient icons (orange gradient + light second tone, white highlight, soft orange shadow), 44px, no circle.
