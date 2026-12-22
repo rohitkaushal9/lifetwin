@@ -776,3 +776,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Home v2 + v3 meal cards use the A3 plate illustrations (1193:1549) and A3 dish names; eaten tick is A3 green (0.184,0.435,0.243) with white check.
 - 2026-12-22: Home v2 + v3 feature row: line icons replaced with A3 colour icons (bowl, watch, folder from 1193:1549); Progress gets a drawn flat bar-chart icon in the same style. Badges cream with hairline border.
 - 2026-12-22: Home v2 + v3 feature icons: circles removed, icons 44 px.
+- 2026-12-22: Home v2 feature row: real cut-out objects (ice cream bowl, orange smartwatch, lab clipboard, measuring tape) 58px FIT with soft shadow, replacing flat icons. v3 still has flat icons.
