@@ -827,3 +827,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: Brand orange = Continue gradient (#E66B24 to #C24510) applied on Home option 4, v2, v3 to: score circle, scan button, Home tab icon + label, Alex avatar, + buttons (option 4), notification badges.
 - 2026-12-23: Option 4 device banner removed at Rohit request; frame back to 925.
 - 2026-12-23: Option 4 + buttons tonal to their cards: Lunch #D2E5BF/#3E6A2B, Snack #FFD1B3/#B04A16, Dinner #F1D7B2/#87561F; no shadow.
+- 2026-12-23: Option 4 background = exact L3 (945:2384) fills: base #F6F1EA + peach and rose radial glows at top, fading to base by ~60%; feature circles now white to stay visible.
