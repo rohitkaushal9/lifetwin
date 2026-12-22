@@ -821,3 +821,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: Option 4 banner compacted: body removed, single headline "Sync your watch or phone" (from the original body copy), card 95 tall, watch 68px fully inside, smaller Connect now button (12px). Frame 1036.
 - 2026-12-23: Option 4 watch banner background now uses the Continue button gradient (#E66B24 top to #C24510 bottom); button label in the deep orange.
 - 2026-12-23: Option 4 banner watch enlarged to 116px, pops 10px out of top and bottom of the 95px card (clip off).
+- 2026-12-23: Option 4 banner card 115 tall (padding 26), watch 123px popping 4px out; frame 1056.
