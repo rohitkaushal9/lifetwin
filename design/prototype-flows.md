@@ -781,3 +781,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Home v2b / duotone icons (1207:423), copy of v2: custom two-tone feature icons (light orange fill + dark orange line, 40px, no circle), content centred in card. v2 keeps plate icons for comparison.
 - 2026-12-22: Home v2b removed; duotone feature icons (40px, no circle) now directly in Home v2 1195:423.
 - 2026-12-22: Home v2 feature icons now layered gradient icons (orange gradient + light second tone, white highlight, soft orange shadow), 44px, no circle.
+- 2026-12-22: Home option 4 (725:412) at Rohit request: "Today's meals" with 4 colour cards (Breakfast/Lunch/Snack/Dinner) in its own style, v2 dish names, A3 plate drawings at 124px, Add buttons kept (link M1), green check on Breakfast. Frame 1179 tall.
