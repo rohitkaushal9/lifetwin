@@ -807,3 +807,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: Home v3 feature icons all grey: orange accents (cherry, heart, drop, rising line) now charcoal #4A4542.
 - 2026-12-23: Home v3 feature icons = A3 colour icons (bowl, watch, folder from 1193:1549) + matching flat bar-chart Progress icon, 44px, no tiles.
 - 2026-12-23: Home v2, v3, option 4: chevron after "Today, 10 Dec" + hotspot over date and chevron, opens day picker M1b 829:413 (move in from top).
+- 2026-12-23: Home v3 icons: bowl 40px, dividers only beside icons; scale Progress tried and rejected, bar-chart Progress restored.
