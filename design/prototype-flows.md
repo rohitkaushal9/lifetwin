@@ -816,3 +816,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: Option 4 icons checked at 8x; Joyful Bites redrawn (one scoop shape, single waffle mark), Lab report clip fixed (outlined, masks board line). All strokes 1.5/24 round caps.
 - 2026-12-23: Option 4 icons redrawn on one grid: all span y2-22 of 24; watch and clipboard both 13 wide; Joyful Bites scoop/cone enlarged.
 - 2026-12-23: Option 4 feature card split into 4 white tiles (85x112, gap 6, r20, same shadow); whole tile is the tap target, links kept (Joyful Bites J1, HC1, Lab report 575:2331, PR1); old hotspots + dividers removed; labels 12px centred, Health Connect wraps to 2 lines.
+- 2026-12-23: Option 4 features restyled per Rohit reference: 64px #F3EEE8 circles, 32px two-tone icons (ink #2B2522 + orange #F26A21 accent), one-word labels Bites / Devices / Labs / Progress (13px). Whole column tappable, links kept. Frame now 925.
