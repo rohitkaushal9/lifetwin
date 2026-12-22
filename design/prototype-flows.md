@@ -787,3 +787,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Home option 4 meal cards: v2 structure (plate left 56px, slot + dish, round orange + / green check right 36px); + buttons link M1.
 - 2026-12-22: Home option 4: background #FAFAF8 (v2); meal cards Breakfast #FFF3D1, Lunch #E7F2DC, Snack #FFE6D5, Dinner #FAEAD4.
 - 2026-12-22: Home option 4 header: A3 person pill (avatar + Alex + chevron, dark) top-right, links to profile drawer 760:2227; bell + badge moved left of it; profile button and family avatar row removed.
+- 2026-12-22: Home option 4 header: person pill moved to the left (x16); bell (282) + profile button (334, links drawer 760:2227) kept on the right as before.
