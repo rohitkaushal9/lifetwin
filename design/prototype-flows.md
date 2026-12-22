@@ -777,3 +777,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Home v2 + v3 feature row: line icons replaced with A3 colour icons (bowl, watch, folder from 1193:1549); Progress gets a drawn flat bar-chart icon in the same style. Badges cream with hairline border.
 - 2026-12-22: Home v2 + v3 feature icons: circles removed, icons 44 px.
 - 2026-12-22: Home v2 feature row: real cut-out objects (ice cream bowl, orange smartwatch, lab clipboard, measuring tape) 58px FIT with soft shadow, replacing flat icons. v3 still has flat icons.
+- 2026-12-22: Home v2 feature row: cut-outs (too cheap per Rohit) replaced by plate-style flat illustrations matching the A3 meal plates (rim + inner plate, same palette): ice cream scoops, watch, report + blood tube, bar chart.
