@@ -802,3 +802,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: Home v3 header gradient stronger + longer: 520px, #FFC48C -> #FFE2C8 (50%) -> #FAFAF8 (was #FFDBBD -> bg over 430px).
 - 2026-12-23: Home v3 feature icons: stroke icons with charcoal->ash gradient (#1F1D1B->#8C8883, 2.4) + one orange accent each (cherry, heart, drop, rising line), 40px, no shadow. v2 + option 4 keep orange gradient icons.
 - 2026-12-23: Home v3 Joyful Bites stroke icon redrawn at full grid (wide dome scoop, clean waffle cross lines, orange cherry); all 4 icons 40px on the same 48 grid.
+- 2026-12-23: Home v3 Joyful Bites stroke icon rebuilt on a clean cone construction (round scoop, rim band, tapered cone), charcoal gradient stroke, orange cherry; 40px like the others.
