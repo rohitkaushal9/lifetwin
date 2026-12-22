@@ -785,3 +785,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: option 4 Add buttons relinked to M1 763:413.
 - 2026-12-22: Home option 4 meals: original photo plates restored (from drawer 760:2227 + Yogurt with muesli 764:767), shown whole in a 60px circle on the right; meal slot bold 17, dish secondary 13; Add / green check beside the plate; cards 80px; frame 947.
 - 2026-12-22: Home option 4 meal cards: v2 structure (plate left 56px, slot + dish, round orange + / green check right 36px); + buttons link M1.
+- 2026-12-22: Home option 4: background #FAFAF8 (v2); meal cards Breakfast #FFF3D1, Lunch #E7F2DC, Snack #FFE6D5, Dinner #FAEAD4.
