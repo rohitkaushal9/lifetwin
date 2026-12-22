@@ -794,3 +794,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Home option 4 feature tiles single colour: tint #FFEEE2 tiles, orange #F26A21 solid glyphs.
 - 2026-12-22: Home option 4 feature row back to v2 gradient icons; Progress icon redrawn as gradient score ring with up arrow (36px) in both v2 and option 4.
 - 2026-12-22: Progress icon (v2 + option 4) redrawn as gradient body scale with dial needle (health readings over time), 40px.
+- 2026-12-22: Home v2 + v3: family avatar row replaced with white Alex pill (left, links profile drawer); bell + profile stay right. v3 content shifted down 20px, frame 1031.
