@@ -828,3 +828,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: Option 4 device banner removed at Rohit request; frame back to 925.
 - 2026-12-23: Option 4 + buttons tonal to their cards: Lunch #D2E5BF/#3E6A2B, Snack #FFD1B3/#B04A16, Dinner #F1D7B2/#87561F; no shadow.
 - 2026-12-23: Option 4 background = exact L3 (945:2384) fills: base #F6F1EA + peach and rose radial glows at top, fading to base by ~60%; feature circles now white to stay visible.
+- 2026-12-23: Option 4 base back to #FAFAF8; only the L3 top glow kept (peach + rose radials fading into #FAFAF8); feature circles back to #F3EEE8.
