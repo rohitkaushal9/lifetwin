@@ -784,3 +784,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Home option 4 (725:412) at Rohit request: "Today's meals" with 4 colour cards (Breakfast/Lunch/Snack/Dinner) in its own style, v2 dish names, A3 plate drawings at 124px, Add buttons kept (link M1), green check on Breakfast. Frame 1179 tall.
 - 2026-12-22: option 4 Add buttons relinked to M1 763:413.
 - 2026-12-22: Home option 4 meals: original photo plates restored (from drawer 760:2227 + Yogurt with muesli 764:767), shown whole in a 60px circle on the right; meal slot bold 17, dish secondary 13; Add / green check beside the plate; cards 80px; frame 947.
+- 2026-12-22: Home option 4 meal cards: v2 structure (plate left 56px, slot + dish, round orange + / green check right 36px); + buttons link M1.
