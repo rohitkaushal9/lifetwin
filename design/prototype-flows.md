@@ -773,3 +773,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Home v3 meals: 4 coloured cards (v2 yellow/green/light-orange backgrounds, v3 row content), Snack added per brief line 89 (Yogurt with muesli photo). Frame 1011 tall, tab bar pinned at bottom.
 - 2026-12-22: Home v2 (1195:423) meals replaced with the same 4 coloured cards as v3 (Breakfast, Lunch, Snack, Dinner); title now "Today's meals". Fits in 929, no height change.
 - 2026-12-22: Home v2 + v3 meal cards now white with soft shadow (Rohit prefers white); Breakfast tick circle in light orange tint.
+- 2026-12-22: Home v2 + v3 meal cards use the A3 plate illustrations (1193:1549) and A3 dish names; eaten tick is A3 green (0.184,0.435,0.243) with white check.
