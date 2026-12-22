@@ -819,3 +819,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: Option 4 features restyled per Rohit reference: 64px #F3EEE8 circles, 32px two-tone icons (ink #2B2522 + orange #F26A21 accent), one-word labels Bites / Devices / Labs / Progress (13px). Whole column tappable, links kept. Frame now 925.
 - 2026-12-23: Option 4: A3 light watch banner (1193:7420) added after the 4 circle buttons, 126 tall (was 145), orange gradient #FF9B52 to #EC5A14, white text, white Connect now button (orange label) linking to HC1; same watch photo. Frame 1067.
 - 2026-12-23: Option 4 banner compacted: body removed, single headline "Sync your watch or phone" (from the original body copy), card 95 tall, watch 68px fully inside, smaller Connect now button (12px). Frame 1036.
+- 2026-12-23: Option 4 watch banner background now uses the Continue button gradient (#E66B24 top to #C24510 bottom); button label in the deep orange.
