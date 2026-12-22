@@ -824,3 +824,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: Option 4 banner card 115 tall (padding 26), watch 123px popping 4px out; frame 1056.
 - 2026-12-23: Option 4 banner: watch back inside the card (105px in 115px card, clip on).
 - 2026-12-23: Home v3 header = Continue button gradient (#E66B24 to #C24510), 244 tall, bottom corners 28; status bar, greeting, date and chevron white; score card overlaps the header edge.
+- 2026-12-23: Brand orange = Continue gradient (#E66B24 to #C24510) applied on Home option 4, v2, v3 to: score circle, scan button, Home tab icon + label, Alex avatar, + buttons (option 4), notification badges.
