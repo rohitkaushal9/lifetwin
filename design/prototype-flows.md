@@ -770,3 +770,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-20: Removed unlinked chevron next to "Today, 10 Dec" on Home, drawer and P7 (no Home date picker in brief).
 - 2026-12-22: Home v2 for Gowtham (1195:423, copy next to Home; original untouched): background #FAFAF8 instead of peach, orange #FF7A1A (dark #E5620A) instead of #F26A21, feature icons now one style (60px soft orange tint circle + 30px Lucide line icon), family row 80%, meal cards kept (100px, his "good").
 - 2026-12-22: Home v3 / Lifesum structure (1198:423), copy next to v2: soft orange header, centred date, 72 score ring, Food/Activity/Sleep bars, feature row kept, Today's meals card with photo rows + add buttons. Original Home 725:412 untouched.
+- 2026-12-22: Home v3 meals: 4 coloured cards (v2 yellow/green/light-orange backgrounds, v3 row content), Snack added per brief line 89 (Yogurt with muesli photo). Frame 1011 tall, tab bar pinned at bottom.
