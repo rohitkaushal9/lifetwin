@@ -792,3 +792,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Home option 4 feature row: coloured circle badges removed, v2 layered gradient icons copied in (same positions as v2).
 - 2026-12-22: Home option 4 feature row: pastel rounded-square tiles (52px, meal palette: butter/sage/peach/sand) with solid glyphs (30px) in a deeper tone of each colour; replaces gradient icons.
 - 2026-12-22: Home option 4 feature tiles single colour: tint #FFEEE2 tiles, orange #F26A21 solid glyphs.
+- 2026-12-22: Home option 4 feature row back to v2 gradient icons; Progress icon redrawn as gradient score ring with up arrow (36px) in both v2 and option 4.
