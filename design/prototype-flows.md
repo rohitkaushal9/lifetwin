@@ -797,3 +797,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-22: Home v2 + v3: family avatar row replaced with white Alex pill (left, links profile drawer); bell + profile stay right. v3 content shifted down 20px, frame 1031.
 - 2026-12-22: Home v3: ring + bars replaced with v2 greeting, date and score card (72 + Food/Activity/Sleep); background and feature row/meals unchanged, moved up to v2 spacing; frame 913.
 - 2026-12-22: Home v3 Lab report (gradient clipboard, white sheet, drop) and Progress (gradient card, white screen, rising line + arrow) icons redrawn in the cone/watch orange gradient style.
+- 2026-12-22: v3 Lab report + Progress icons copied to Home v2 and Home option 4; all three Home versions share one icon row.
