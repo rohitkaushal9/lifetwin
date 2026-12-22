@@ -811,3 +811,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: A3 "Connect a device" banner (same photo + button) added to Home v2 and v3 above Today's meals; Connect now -> HC1 Health data.
 - 2026-12-23: Connect-a-device banner removed from Home v2/v3 at Rohit request (back to 929 / 913).
 - 2026-12-23: Home option 4 feature icons now single-colour ink (#2B2522) stroke icons, 32px, 1.6 stroke, matching tab bar.
+- 2026-12-23: Home option 4 icons now 40px charcoal-to-stone gradient strokes (#1F1D1B to #8C8883), like the earlier v3 grey set.
