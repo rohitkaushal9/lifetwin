@@ -1,0 +1,128 @@
+# LifeTwin: start here (26 Dec 2026)
+
+This is the current handoff. It replaces `design/handoff-2026-12-25.md`, `SESSION_HANDOFF.md` and `PROGRESS.md`, which are kept only as history.
+
+## Open this on another laptop
+
+1. Install Git and Claude Code, and sign in to GitHub as `rohitkaushal9` (the repo is private).
+2. Get the project. It is a large download (over 700 MB):
+   - first time: `git clone https://github.com/rohitkaushal9/lifetwin.git`
+   - already there: open the `lifetwin` folder and run `git pull`
+3. Open the `lifetwin` folder in VS Code and start Claude Code there.
+4. Connect Figma in Claude (claude.ai, Settings, Connectors, Figma), using the account that can edit the LifeTwin file.
+5. Paste this as the first message:
+
+> Read START-HERE.md and brief/LifeTwin-brief-text.md, look at the approved screens in Figma, then continue from "Do this next".
+
+Claude's saved memory stays on the old laptop, so the rules Rohit has given are written out below.
+
+## People
+
+- **Rohit** is the designer. Claude works for Rohit.
+- **Gowtham** is the client and gives final approval. Voice typing writes the name as "Gautam", "Gotham" or "Godam".
+- Voice typing also writes "mail" or "wheel" for "meal", and "scripts" or "schemes" for "screens".
+- The family in every screen is Alex (household admin), Jordan, Maya (tree nut allergy) and Ray (high blood pressure). Never put the client's name in Figma.
+
+## Do this next
+
+1. **Get Rohit's picks** for the three Home screens below. All are in the review section `1382:1205`, screenshot `design/screenshots/966-home-round-6.png`.
+
+| Screen | 1 | 2 | 3 | Claude's pick |
+|---|---|---|---|---|
+| Notifications | Alert card `1393:1205` | Banner and tiles `1393:1278` | New in arches `1393:1399` | 1 |
+| Profile | Home style `1393:1479` | Card and arches `1393:1548` | Family arches `1393:1621` | 1 |
+| Switch person | Family table `1385:1316` | deleted | Swipe `1385:1518` | 1 |
+
+   Rohit likes both Switch person versions and will decide. Nothing in this table is approved yet.
+
+2. **Move the picked ones** into the Home row of the approved section `1333:1244`, then delete the versions not picked.
+3. **Meals screens**, which have had no feedback yet: Meal detail `1325:1244`, Swap dinner `1382:1534`, Pick a day `1325:1329`. Check them against the approved screens before showing them again.
+4. **Next module:** Progress was suggested (main screen and "Log a reading"). Rohit has not confirmed it.
+5. After Gowtham approves, restyle the remaining screens and add prototype links.
+
+To confirm with Rohit: the scores on Switch person (Jordan 68, Maya 81) and the times on Swap dinner are sample numbers. The wording on the urgent blood pressure screen should be reviewed by a clinician before launch.
+
+## Figma
+
+- File key `qvH53SF8CMtOV3EklOPoGp`, page `2:5` ("03 Screens, states and Play Store").
+- Link: https://www.figma.com/design/qvH53SF8CMtOV3EklOPoGp/?node-id=1333-1244
+
+| Section | ID | What it is |
+|---|---|---|
+| Approved screens | `1333:1244` | Approved by Rohit, one module per row |
+| Review section | `1382:1205` | Versions waiting for a pick |
+| Gowtham's Version D | `1266:823` | The client's reference for the whole app |
+| Old final board | `269:1066` | Every original screen, fully linked. Leave untouched |
+
+### Approved by Rohit (don't change unless asked)
+
+| Module | Screens |
+|---|---|
+| Onboarding | `1363:1245`, `1364:1307`, `1364:1386` |
+| Home | `1285:1244` |
+| Meals | `1316:1244` |
+| Shop | Shopping `1322:1357`, Pantry `1382:1758` |
+| Savings | `1346:1244` |
+| Scan | Camera `1370:1263`, result `1370:1336` |
+| Ask | Start `1377:1387`, answer `1378:1263` |
+| Blood pressure | `1354:1244` |
+
+### Pieces to clone for new screens
+
+- Orange glow header: `1285:1245`
+- Orange card: `1350:1392`. Orange banner with white button: `1291:428`
+- Arch card: `1377:1392`. Small person arches: `1375:1273`
+- Category tiles: `1322:1369`. White row card: `1322:1393`
+- Illustrated icons: watch `1285:1273`, report `1285:1296`, chart `1285:1265`, pot `1328:1244`
+- Tab bar with Scan centred: `1316:1339`
+
+## How Rohit works
+
+1. Take the old screen and Gowtham's look, follow the document, add what is missing, remove what is not needed.
+2. Make about 3 versions. Rohit picks one or mixes parts.
+3. Approved screens go in the module's row. Rejected ones are deleted. No old copies for comparison.
+4. Make 2 or more screens per module, get Gowtham's approval, then do the rest.
+
+## Rules
+
+**Before designing**
+- Look at all the approved screens and real screenshots of other apps for that type of screen. Notifications and Profile were rejected about five times because this step was skipped.
+- Build only what `brief/LifeTwin-brief-text.md` mentions.
+- Versions must be different ideas and layouts, not small changes. A new screen is a new layout, not a recolour.
+
+**Look**
+- Poppins. Page #FAFAFC, ink #1E2235, grey #6E7489, orange text #D85A00.
+- Orange gradient #FF8A00, #FF6B00, #FF5500 with a #FFB000 glow at the top right.
+- Main button #F56300 to #DE4E00, 342 x 58, radius 24. Peach #FFF1E4 to #FFE6D0.
+- White, peach and orange only. Red only for an allergy or danger.
+- Page title Bold 26 at x 86, y 63, often with one word in orange. Section headings SemiBold 18. Card titles SemiBold, never Bold. Small text 13.
+- Frames are 390 wide with 24 margins. Standard height is 844; longer screens can scroll.
+- Illustrated icons on big tiles, as on Home. Plain stroke icons elsewhere, never clipped.
+
+**Don't**
+- No arrows or icons inside buttons. The label is centred.
+- No dashed or segmented bars, toasts, all-caps labels or "·" separators in new text.
+- No decorative photos on Notifications or Profile. The lab clipboard was rejected.
+- Never show the same thing twice on a screen, and never use the same food photo twice in a flow.
+- No Figma components for state changes. No prototype link may leave section `269:1066`.
+
+**Content**
+- Short text: helper lines have 5 words at most. Ask answers fit one screen, with no photo.
+- Home-cooked food only, properly cropped, as round plates.
+- Text must be readable: 4.5:1 for small text, 3:1 for big bold text. Small white text on orange is below this and still needs a decision.
+- Keep facts the same across screens. Ray's alert is at 6:52 PM everywhere.
+
+**Working with Rohit**
+- Check every screen in a screenshot before reporting.
+- Short, direct answers. Give a recommendation, and say so when an idea is weak.
+- Keep any change Rohit made by hand.
+
+## Files
+
+- `brief/LifeTwin-brief-text.md`: the document, the only source for scope
+- `design/prototype-flows.md`: log with one line per change
+- `design/screenshots/`: last number used is 966
+- `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
+- `design/type-scale-v5.md`: font sizes
+
+Commit and push every change to `master` without asking, and update this file when something is approved.
