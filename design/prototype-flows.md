@@ -907,3 +907,5 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-26: Scan result, "Fit for each of you": 3 options below the Scan screens (1373:1263): 1 one scale, 2 grouped by who can eat it, 3 filled columns. The final screen still has the 2x2 people cards until Rohit picks. Screenshot 952.
 - 2026-12-26: Scan result 1370:1336: "Fit for each of you" is now 3 white cards grouped by who can eat it, theme colours only, red only for Maya. Frame 1314. Screenshot 953.
 - 2026-12-26: 4 more fit options in theme colours (1375:1263): A tall cards, B one card with bars, C best fit is biggest, D score rings. Waiting for Rohit's pick. Screenshot 954.
+- 2026-12-26: Rohit picked A tall cards for "Fit for each of you"; placed in Scan result 1370:1336 (frame 1260), option frames deleted. Screenshot 955.
+- 2026-12-26: Ask, 3 versions of start + answer in new section 1377:1263: A orange header with mic, B tall question cards, C large mic. Answers follow brief 6.7 order. Old A1/A5 copied below. Screenshot 956.
