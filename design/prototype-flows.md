@@ -830,3 +830,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-23: Option 4 background = exact L3 (945:2384) fills: base #F6F1EA + peach and rose radial glows at top, fading to base by ~60%; feature circles now white to stay visible.
 - 2026-12-23: Option 4 base back to #FAFAF8; only the L3 top glow kept (peach + rose radials fading into #FAFAF8); feature circles back to #F3EEE8.
 - 2026-12-23: Home v2 feature icons recoloured: orange gradient #FFB36B>#EE6410 replaced by brand #E66B24>#C24510 (fills, strokes, shadow); light tint plates kept.
+- 2026-12-25: Gowtham shared Version D (html.to.design import, section 1266:823 on page 03): Home, Tonight meal, Shopping pantry, Savings, BP alert. Read only, nothing changed. Screenshot 876.
