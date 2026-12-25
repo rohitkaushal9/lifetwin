@@ -857,3 +857,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-25: v5 pillar cards: icon + text centred in each card (equal left/right padding, 8px icon-text gap). Screenshot 908.
 - 2026-12-25: v5 pillar cards: same 12px left padding on all three (icons align), 8px gap. Screenshot 909.
 - 2026-12-25: v5 bell + profile buttons solid white with ink icons and soft shadow; bell badge orange with white 2 and white ring (was white-on-white). Alex pill unchanged. Screenshot 910.
+- 2026-12-25: Home v4 deleted (v5 approved). v5 tile titles + Week 86% now SemiBold; type scale locked in design/type-scale-v5.md. Screenshot 911.
