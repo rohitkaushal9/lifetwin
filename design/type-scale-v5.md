@@ -7,7 +7,7 @@ Font: Poppins only. Use these for every new screen.
 | Big number (score) | Bold 80 |
 | Screen title / name | Bold 26 |
 | Section heading ("Up next") | SemiBold 18 |
-| Card / tile title | SemiBold 16 (15 only when the card is too narrow) |
+| Card / tile title | SemiBold 16 (15 only when the card is too narrow); big meal cards SemiBold 20. Never Bold (Rohit, 25 Dec) |
 | Person pill name | SemiBold 15 |
 | Stat value (pillar) | Bold 15 |
 | Greeting / button text | Medium 14 / Bold 14 |
