@@ -849,3 +849,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-25: v5 header: date picker removed from Home (history lives in Meals M1b + Progress PR1); greeting 'Good evening' + 'Hi, Alex'. Screenshot 901.
 - 2026-12-25: v5 greeting 'Good evening' (white) + 'Hello, Alex'. Screenshot 902.
 - 2026-12-25: v5: 'Week 86%' Medium; heading 'Today's plan' -> 'Up next' (Gowtham's own label) with '3 of 4 meals eaten'. Screenshot 903.
+- 2026-12-25: v5 Progress tile icon redrawn: 3D orange trend arrow in a peach frame with green tick badge, same build as Devices/Reports (no longer a bar chart like Week 86%). Zoom-checked at 6x. Screenshots 904, 904b.
