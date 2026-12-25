@@ -838,3 +838,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-25: Cook and bell badge text back to Gowtham's #D85A00 too.
 - 2026-12-25: Suggested card 172 tall so Add to plan sits 16px below kcal (was touching); streak chip removed (not in brief), header = avatar, greeting, bell. Screenshots 882-883.
 - 2026-12-25: Home v4 colours back to Gowtham's palette (header + banner gradients, banner text, green #2E9E52, Add to plan = his Saved chip #FFF0E2/#D85A00, subtitles his grey #6E7489). Tomorrow image -> generated round-plate avocado toast (photos/gen-avocado-toast-egg-plate-topdown.png) cropped to a circle at the rim; banner stew image shown whole (FIT). Screenshots 884-886.
+- 2026-12-25: Type weights: card titles + tile titles Poppins Medium, Up next SemiBold 18; Food/Activity/Sleep cards 110x52 aligned to 20px margins with 14px inner padding, labels Medium 11. Screenshots 887-889.
