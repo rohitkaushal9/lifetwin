@@ -910,3 +910,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-26: Rohit picked A tall cards for "Fit for each of you"; placed in Scan result 1370:1336 (frame 1260), option frames deleted. Screenshot 955.
 - 2026-12-26: Ask, 3 versions of start + answer in new section 1377:1263: A orange header with mic, B tall question cards, C large mic. Answers follow brief 6.7 order. Old A1/A5 copied below. Screenshot 956.
 - 2026-12-26: Ask start = version B (1377:1387), approved. Rohit: answer too long, no images, no "Not for Maya" bar, no scroll. Other versions deleted; 3 short one-screen answers built (1378:1263, 1378:1305, 1378:1342). Screenshot 957.
+- 2026-12-26: Ask final: start 1377:1387 + answer 1 "Chat" 1378:1263, approved by Rohit. Answers 2 and 3 deleted. Screenshot 958.
