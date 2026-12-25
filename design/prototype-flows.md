@@ -836,3 +836,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-25: Home v4 contrast pass: grey subtitles #A2A7B8 -> #5E6478, orange labels -> #B04600, green -> #1F7A3E, Add to plan -> #A04000, date line dark brown SemiBold, header gradient a step deeper, dinner banner deeper with white text. Screenshot 880.
 - 2026-12-25: Home tab label = Home icon colour #FF7A1A; Tomorrow label back to Gowtham's #D85A00 (from his Tonight screen). Screenshot 881.
 - 2026-12-25: Cook and bell badge text back to Gowtham's #D85A00 too.
+- 2026-12-25: Suggested card 172 tall so Add to plan sits 16px below kcal (was touching); streak chip removed (not in brief), header = avatar, greeting, bell. Screenshots 882-883.
