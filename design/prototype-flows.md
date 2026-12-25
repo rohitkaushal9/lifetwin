@@ -854,3 +854,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-25: Home v6 deleted (Rohit didn't like the restyled score). v5 keeps Gowtham's original gauge, labels and pillar cards.
 - 2026-12-25: v5 Food/Activity/Sleep cards restored to Gowtham's exact originals (98x48 at 18/126/234, his inner spacing). Screenshot 906.
 - 2026-12-25: v5 pillar labels Medium 11, number+label block centred in Gowtham's 48px cards. Screenshot 907.
+- 2026-12-25: v5 pillar cards: icon + text centred in each card (equal left/right padding, 8px icon-text gap). Screenshot 908.
