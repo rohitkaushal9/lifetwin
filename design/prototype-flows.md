@@ -913,3 +913,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-26: Ask final: start 1377:1387 + answer 1 "Chat" 1378:1263, approved by Rohit. Answers 2 and 3 deleted. Screenshot 958.
 - 2026-12-26: all 12 approved screens moved into one section 1333:1244, grouped by module in 2 rows; old comparison copies in 1379:1271 below; empty Onboarding, Scan and Ask sections removed. Screenshot 959.
 - 2026-12-26: approved section 1333:1244 changed to one module per row. All old compare-only copies deleted (originals checked on the final board first). Screenshot 960.
+- 2026-12-26: Rohit asked for 2-3 more screens for Home and Meals, plus Pantry. Built 7 in review section 1382:1205 (Notifications, Switch person, Profile, Meal detail, Swap dinner, Pick a day, Pantry). New photos in design/photos/pantry-round. Screenshot 961.
