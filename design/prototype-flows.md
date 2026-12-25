@@ -912,3 +912,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-26: Ask start = version B (1377:1387), approved. Rohit: answer too long, no images, no "Not for Maya" bar, no scroll. Other versions deleted; 3 short one-screen answers built (1378:1263, 1378:1305, 1378:1342). Screenshot 957.
 - 2026-12-26: Ask final: start 1377:1387 + answer 1 "Chat" 1378:1263, approved by Rohit. Answers 2 and 3 deleted. Screenshot 958.
 - 2026-12-26: all 12 approved screens moved into one section 1333:1244, grouped by module in 2 rows; old comparison copies in 1379:1271 below; empty Onboarding, Scan and Ask sections removed. Screenshot 959.
+- 2026-12-26: approved section 1333:1244 changed to one module per row. All old compare-only copies deleted (originals checked on the final board first). Screenshot 960.
