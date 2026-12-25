@@ -848,3 +848,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-25: v5: Gowtham's Week 86% progress card added after tiles (-> PR1 Progress); Progress tile subtitle 'Weekly brief' so 86% isn't shown twice. Frame 1040, position untouched. Screenshot 900.
 - 2026-12-25: v5 header: date picker removed from Home (history lives in Meals M1b + Progress PR1); greeting 'Good evening' + 'Hi, Alex'. Screenshot 901.
 - 2026-12-25: v5 greeting 'Good evening' (white) + 'Hello, Alex'. Screenshot 902.
+- 2026-12-25: v5: 'Week 86%' Medium; heading 'Today's plan' -> 'Up next' (Gowtham's own label) with '3 of 4 meals eaten'. Screenshot 903.
