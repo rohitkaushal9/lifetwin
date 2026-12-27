@@ -922,3 +922,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-28: Rohit picked Notifications 1 (1393:1205). Removed the "2" and the orange dot, moved it to the Home row of 1333:1244, deleted versions 2 and 3. "See what to do" should open Blood pressure 1354:1244 (link not added yet). Screenshot 967.
 - 2026-12-28: Rohit picked Switch person Swipe (1385:1518), moved to the Home row of 1333:1244. Family table 1385:1316 kept in review until confirmed. Screenshot 968.
 - 2026-12-28: Rohit picked Profile 1 Home style (1393:1479), moved to the Home row of 1333:1244 (section widened to 1840). Profile 2 and 3 deleted. Home module complete. Screenshot 969.
+- 2026-12-28: Meals. Added an Eaten button beside Swap and Replace on Meal detail (brief 6.3: Swapped, Replaced or marked Eaten) and on the copy behind Swap dinner. Row icons on Meal detail and Pick a day changed to the illustrated style. Screenshot 970.

@@ -27,7 +27,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
 2. Family table `1385:1316` (Switch person version not picked) is still in the review section `1382:1205`. Delete it once Rohit confirms.
-3. **Meals screens**, which have had no feedback yet: Meal detail `1325:1244`, Swap dinner `1382:1534`, Pick a day `1325:1329`. Check them against the approved screens before showing them again.
+3. **Meals screens**, updated 28 Dec and waiting for Rohit's feedback: Meal detail `1325:1244`, Swap dinner `1382:1534`, Pick a day `1325:1329`. Screenshot 970. Still missing from the document: the Replace screen (search dishes or type your own) and Cook mode.
 4. **Next module:** Progress was suggested (main screen and "Log a reading"). Rohit has not confirmed it.
 5. After Gowtham approves, restyle the remaining screens and add prototype links.
 
@@ -113,7 +113,7 @@ To confirm with Rohit: the times on Swap dinner are sample numbers. The wording 
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 969
+- `design/screenshots/`: last number used is 970
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
