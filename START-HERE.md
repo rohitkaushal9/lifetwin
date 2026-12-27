@@ -93,7 +93,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 **Don't**
 - No arrows or icons inside buttons. The label is centred.
 - No dashed or segmented bars, toasts, all-caps labels or "·" separators in new text.
-- Clone buttons from the approved screens. On orange: white, bold orange label, no picture (`1322:1440`, `1291:431`). Raised 3D buttons and picture buttons were rejected.
+- Clone buttons from the approved screens. On orange: white, SemiBold orange label (button text is never Bold), no picture (`1322:1440`, `1291:431`). Raised 3D buttons and picture buttons were rejected.
 - No unread count or orange dot on Notifications.
 - No decorative photos on Notifications or Profile. The lab clipboard was rejected.
 - Never show the same thing twice on a screen, and never use the same food photo twice in a flow.
