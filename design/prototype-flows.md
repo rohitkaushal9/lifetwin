@@ -929,3 +929,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-28: Meal detail buttons: raised and picture buttons rejected. Swap, Replace, Eaten are now clones of the approved Send list button (1322:1440), 106x50, inside the orange header (356 high), in all 3 versions. The versions now differ only in Why this meal. Screenshot 973.
 - 2026-12-28: Rohit picked Meal detail 1 Arches (1405:1208), moved to the Meals row of 1333:1244. Versions 2, 3 and the earlier 1325:1244 deleted. The dimmed screen behind Swap dinner now matches. Screenshot 974.
 - 2026-12-28: Button text is SemiBold, never Bold (Rohit). Changed on all new screens: Swap, Replace, Eaten, Cook, Send list, Scan fridge, Add to plan, Slide to start cooking, Call 911, plus the dimmed copies.
+- 2026-12-28: Rohit approved Swap dinner (1382:1534) and Pick a day (1325:1329), moved to the Meals row of 1333:1244.
