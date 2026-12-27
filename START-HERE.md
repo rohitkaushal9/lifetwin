@@ -29,7 +29,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 2. Family table `1385:1316` (Switch person version not picked) is still in the review section `1382:1205`. Delete it once Rohit confirms.
 3. **Meals screens**, updated 28 Dec and waiting for Rohit's feedback: Meal detail `1325:1244`, Swap dinner `1382:1534`, Pick a day `1325:1329`. Screenshot 970. Still missing from the document: the Replace screen (search dishes or type your own) and Cook mode.
 4. **Next module:** Progress was suggested (main screen and "Log a reading"). Rohit has not confirmed it.
-5. After Gowtham approves, restyle the remaining screens and add prototype links.
+5. After Gowtham approves, restyle the remaining screens and add prototype links between new screens only.
 
 To confirm with Rohit: the times on Swap dinner are sample numbers. The wording on the urgent blood pressure screen should be reviewed by a clinician before launch.
 
@@ -96,7 +96,7 @@ To confirm with Rohit: the times on Swap dinner are sample numbers. The wording 
 - No unread count or orange dot on Notifications.
 - No decorative photos on Notifications or Profile. The lab clipboard was rejected.
 - Never show the same thing twice on a screen, and never use the same food photo twice in a flow.
-- No Figma components for state changes. No prototype link may leave section `269:1066`.
+- No Figma components for state changes. On the old board, no prototype link may leave section `269:1066`. **New screens never link to old screens**, only to other new screens.
 
 **Content**
 - Short text: helper lines have 5 words at most. Ask answers fit one screen, with no photo.
