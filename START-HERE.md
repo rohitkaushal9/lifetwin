@@ -25,15 +25,8 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 ## Do this next
 
-1. **Get Rohit's picks** for Profile, the last Home screen waiting. All are in the review section `1382:1205`, screenshot `design/screenshots/966-home-round-6.png`.
-
-| Screen | 1 | 2 | 3 | Claude's pick |
-|---|---|---|---|---|
-| Profile | Home style `1393:1479` | Card and arches `1393:1548` | Family arches `1393:1621` | 1 |
-
-   Switch person: Rohit picked Swipe on 28 Dec. Family table `1385:1316` is still in the review section; delete it once Rohit confirms.
-
-2. **Move the picked ones** into the Home row of the approved section `1333:1244`, then delete the versions not picked.
+1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
+2. Family table `1385:1316` (Switch person version not picked) is still in the review section `1382:1205`. Delete it once Rohit confirms.
 3. **Meals screens**, which have had no feedback yet: Meal detail `1325:1244`, Swap dinner `1382:1534`, Pick a day `1325:1329`. Check them against the approved screens before showing them again.
 4. **Next module:** Progress was suggested (main screen and "Log a reading"). Rohit has not confirmed it.
 5. After Gowtham approves, restyle the remaining screens and add prototype links.
@@ -57,7 +50,7 @@ To confirm with Rohit: the times on Swap dinner are sample numbers. The wording 
 | Module | Screens |
 |---|---|
 | Onboarding | `1363:1245`, `1364:1307`, `1364:1386` |
-| Home | `1285:1244`, Notifications `1393:1205`, Switch person `1385:1518` |
+| Home | `1285:1244`, Notifications `1393:1205`, Switch person `1385:1518`, Profile `1393:1479` |
 | Meals | `1316:1244` |
 | Shop | Shopping `1322:1357`, Pantry `1382:1758` |
 | Savings | `1346:1244` |
@@ -120,7 +113,7 @@ To confirm with Rohit: the times on Swap dinner are sample numbers. The wording 
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 968
+- `design/screenshots/`: last number used is 969
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
