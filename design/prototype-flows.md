@@ -930,3 +930,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-28: Rohit picked Meal detail 1 Arches (1405:1208), moved to the Meals row of 1333:1244. Versions 2, 3 and the earlier 1325:1244 deleted. The dimmed screen behind Swap dinner now matches. Screenshot 974.
 - 2026-12-28: Button text is SemiBold, never Bold (Rohit). Changed on all new screens: Swap, Replace, Eaten, Cook, Send list, Scan fridge, Add to plan, Slide to start cooking, Call 911, plus the dimmed copies.
 - 2026-12-28: Rohit approved Swap dinner (1382:1534) and Pick a day (1325:1329), moved to the Meals row of 1333:1244.
+- 2026-12-28: Pick a day: My meals row and the line under Weekend meal prep removed (Rohit). Rohit deleted review section 1382:1205; new one is 1411:1339. Replace dinner built (1411:1340): search field, two dish arches, use what you typed, Replace dinner button. Photos in design/photos/swap. The one-a-day rule is not shown on the screen. Screenshot 975.

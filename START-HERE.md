@@ -26,8 +26,8 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 ## Do this next
 
 1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
-2. Family table `1385:1316` (Switch person version not picked) is still in the review section `1382:1205`. Delete it once Rohit confirms.
-3. **Meals:** Meals, Meal detail, Swap dinner and Pick a day are approved. Still to make from the document: the Replace screen (search dishes or type your own) and Cook mode. Prep, Pair with and Family twist belong inside "Tips and storage".
+2. Switch person: the unused Family table was deleted by Rohit.
+3. **Meals:** Meals, Meal detail, Swap dinner and Pick a day are approved. Waiting for Rohit: Replace dinner `1411:1340` in the new review section `1411:1339` (screenshot 975). Still to make: Cook mode. My meals was removed from Pick a day; suggested home: the Meals screen itself, when a past day is picked (Rohit to confirm). Prep, Pair with and Family twist belong inside "Tips and storage".
 4. **Next module:** Progress was suggested (main screen and "Log a reading"). Rohit has not confirmed it.
 5. After Gowtham approves, restyle the remaining screens and add prototype links between new screens only.
 
@@ -41,7 +41,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 | Section | ID | What it is |
 |---|---|---|
 | Approved screens | `1333:1244` | Approved by Rohit, one module per row |
-| Review section | `1382:1205` | Versions waiting for a pick |
+| Review section | `1411:1339` | Versions waiting for a pick |
 | Gowtham's Version D | `1266:823` | The client's reference for the whole app |
 | Old final board | `269:1066` | Every original screen, fully linked. Leave untouched |
 
@@ -114,7 +114,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 974
+- `design/screenshots/`: last number used is 975
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
