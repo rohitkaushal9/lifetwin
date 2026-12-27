@@ -27,7 +27,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
 2. Family table `1385:1316` (Switch person version not picked) is still in the review section `1382:1205`. Delete it once Rohit confirms.
-3. **Meals screens**, in the review section, screenshot 973 (version 1). Waiting for Rohit's pick of Meal detail: 1 Arches `1405:1208` (Claude's pick), 2 Usual vs tonight `1405:1351`, 3 Orange card `1405:1511`. The earlier version is `1325:1244`. After the pick, update the dimmed copy behind Swap dinner `1382:1534` to match. Swap dinner has new photos (`design/photos/swap`); Pick a day is `1325:1329`. Still missing from the document: the Replace screen (search dishes or type your own) and Cook mode.
+3. **Meals:** Meal detail 1, Arches (`1405:1208`) is approved. Waiting for Rohit: Swap dinner `1382:1534` (screenshot 974) and Pick a day `1325:1329`, both in the review section. Still to make from the document: the Replace screen (search dishes or type your own) and Cook mode. Prep, Pair with and Family twist belong inside "Tips and storage".
 4. **Next module:** Progress was suggested (main screen and "Log a reading"). Rohit has not confirmed it.
 5. After Gowtham approves, restyle the remaining screens and add prototype links between new screens only.
 
@@ -51,7 +51,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 |---|---|
 | Onboarding | `1363:1245`, `1364:1307`, `1364:1386` |
 | Home | `1285:1244`, Notifications `1393:1205`, Switch person `1385:1518`, Profile `1393:1479` |
-| Meals | `1316:1244` |
+| Meals | `1316:1244`, Meal detail `1405:1208` |
 | Shop | Shopping `1322:1357`, Pantry `1382:1758` |
 | Savings | `1346:1244` |
 | Scan | Camera `1370:1263`, result `1370:1336` |
@@ -114,7 +114,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 973
+- `design/screenshots/`: last number used is 974
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
