@@ -25,11 +25,10 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 ## Do this next
 
-1. **Get Rohit's picks** for the three Home screens below. All are in the review section `1382:1205`, screenshot `design/screenshots/966-home-round-6.png`.
+1. **Get Rohit's picks** for the two Home screens below. All are in the review section `1382:1205`, screenshot `design/screenshots/966-home-round-6.png`.
 
 | Screen | 1 | 2 | 3 | Claude's pick |
 |---|---|---|---|---|
-| Notifications | Alert card `1393:1205` | Banner and tiles `1393:1278` | New in arches `1393:1399` | 1 |
 | Profile | Home style `1393:1479` | Card and arches `1393:1548` | Family arches `1393:1621` | 1 |
 | Switch person | Family table `1385:1316` | deleted | Swipe `1385:1518` | 1 |
 
@@ -59,7 +58,7 @@ To confirm with Rohit: the scores on Switch person (Jordan 68, Maya 81) and the 
 | Module | Screens |
 |---|---|
 | Onboarding | `1363:1245`, `1364:1307`, `1364:1386` |
-| Home | `1285:1244` |
+| Home | `1285:1244`, Notifications `1393:1205` |
 | Meals | `1316:1244` |
 | Shop | Shopping `1322:1357`, Pantry `1382:1758` |
 | Savings | `1346:1244` |
@@ -102,6 +101,7 @@ To confirm with Rohit: the scores on Switch person (Jordan 68, Maya 81) and the 
 **Don't**
 - No arrows or icons inside buttons. The label is centred.
 - No dashed or segmented bars, toasts, all-caps labels or "·" separators in new text.
+- No unread count or orange dot on Notifications.
 - No decorative photos on Notifications or Profile. The lab clipboard was rejected.
 - Never show the same thing twice on a screen, and never use the same food photo twice in a flow.
 - No Figma components for state changes. No prototype link may leave section `269:1066`.
@@ -121,7 +121,7 @@ To confirm with Rohit: the scores on Switch person (Jordan 68, Maya 81) and the 
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 966
+- `design/screenshots/`: last number used is 967
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
