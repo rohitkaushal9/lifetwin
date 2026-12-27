@@ -27,7 +27,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
 2. Switch person: the unused Family table was deleted by Rohit.
-3. **Meals:** Meals, Meal detail, Swap dinner and Pick a day are approved. Waiting for Rohit: Replace dinner `1411:1340` in the new review section `1411:1339` (screenshot 975). Still to make: Cook mode. My meals was removed from Pick a day; suggested home: the Meals screen itself, when a past day is picked (Rohit to confirm). Prep, Pair with and Family twist belong inside "Tips and storage".
+3. **Meals:** Meals, Meal detail, Swap dinner, Pick a day and Replace dinner are approved. Still to make: Cook mode, and the past-day version of the Meals screen (this is where My meals goes: calendar button, pick a past day, see what was eaten; suggested to Rohit, not confirmed). Prep, Pair with and Family twist belong inside "Tips and storage". The review section is empty.
 4. **Next module:** Progress was suggested (main screen and "Log a reading"). Rohit has not confirmed it.
 5. After Gowtham approves, restyle the remaining screens and add prototype links between new screens only.
 
@@ -51,7 +51,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 |---|---|
 | Onboarding | `1363:1245`, `1364:1307`, `1364:1386` |
 | Home | `1285:1244`, Notifications `1393:1205`, Switch person `1385:1518`, Profile `1393:1479` |
-| Meals | `1316:1244`, Meal detail `1405:1208`, Swap dinner `1382:1534`, Pick a day `1325:1329` |
+| Meals | `1316:1244`, Meal detail `1405:1208`, Swap dinner `1382:1534`, Pick a day `1325:1329`, Replace dinner `1411:1340` |
 | Shop | Shopping `1322:1357`, Pantry `1382:1758` |
 | Savings | `1346:1244` |
 | Scan | Camera `1370:1263`, result `1370:1336` |
