@@ -27,7 +27,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
 2. Family table `1385:1316` (Switch person version not picked) is still in the review section `1382:1205`. Delete it once Rohit confirms.
-3. **Meals screens**, in the review section, screenshot 972. Waiting for Rohit's pick of Meal detail: 1 Raised buttons and arches `1405:1208` (Claude's pick), 2 Round buttons and usual vs tonight `1405:1351`, 3 Orange buttons and orange card `1405:1511`. The earlier version is `1325:1244`. After the pick, update the dimmed copy behind Swap dinner `1382:1534` to match. Swap dinner has new photos (`design/photos/swap`); Pick a day is `1325:1329`. Still missing from the document: the Replace screen (search dishes or type your own) and Cook mode.
+3. **Meals screens**, in the review section, screenshot 973 (version 1). Waiting for Rohit's pick of Meal detail: 1 Arches `1405:1208` (Claude's pick), 2 Usual vs tonight `1405:1351`, 3 Orange card `1405:1511`. The earlier version is `1325:1244`. After the pick, update the dimmed copy behind Swap dinner `1382:1534` to match. Swap dinner has new photos (`design/photos/swap`); Pick a day is `1325:1329`. Still missing from the document: the Replace screen (search dishes or type your own) and Cook mode.
 4. **Next module:** Progress was suggested (main screen and "Log a reading"). Rohit has not confirmed it.
 5. After Gowtham approves, restyle the remaining screens and add prototype links between new screens only.
 
@@ -93,6 +93,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 **Don't**
 - No arrows or icons inside buttons. The label is centred.
 - No dashed or segmented bars, toasts, all-caps labels or "·" separators in new text.
+- Clone buttons from the approved screens. On orange: white, bold orange label, no picture (`1322:1440`, `1291:431`). Raised 3D buttons and picture buttons were rejected.
 - No unread count or orange dot on Notifications.
 - No decorative photos on Notifications or Profile. The lab clipboard was rejected.
 - Never show the same thing twice on a screen, and never use the same food photo twice in a flow.
@@ -113,7 +114,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 972
+- `design/screenshots/`: last number used is 973
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
