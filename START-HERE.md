@@ -95,6 +95,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 - No dashed or segmented bars, toasts, all-caps labels or "·" separators in new text.
 - Clone buttons from the approved screens. On orange: white, SemiBold orange label (button text is never Bold), no picture (`1322:1440`, `1291:431`). Raised 3D buttons and picture buttons were rejected.
 - One orange gradient on every screen: clone the fills of the Meal detail header `1405:1209`. Peach `#FFF1E4` to `#FFE6D0`, arch cards white to `#FFEBD9`.
+- An icon and its label use the same colour. Active tab: icon and label `#D85A00`, label SemiBold.
 - No unread count or orange dot on Notifications.
 - No decorative photos on Notifications or Profile. The lab clipboard was rejected.
 - Never show the same thing twice on a screen, and never use the same food photo twice in a flow.
