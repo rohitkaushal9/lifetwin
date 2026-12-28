@@ -95,7 +95,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 - No arrows or icons inside buttons. The label is centred.
 - No dashed or segmented bars, toasts, all-caps labels or "·" separators in new text.
 - Clone buttons from the approved screens. On orange: white, SemiBold orange label (button text is never Bold), no picture (`1322:1440`, `1291:431`). Raised 3D buttons and picture buttons were rejected.
-- **Don't put the orange gradient header on every screen** (Rohit, 29 Dec). Onboarding after About you uses a plain #FAFAFC page: white back button, orange progress bar on a peach track, orange Skip, ink title.
+- **Don't put the orange gradient header on every screen** (Rohit, 29 Dec). Onboarding after About you uses a plain #FAFAFC page: round white back button with the old progress ring around it (orange on peach), grey Regular Skip, ink title. Keep the old screen's structure and change only colours, font and style. Clone the top from `1423:1205`.
 - Where the orange gradient is used, it is always the same one: clone the fills of the Meal detail header `1405:1209`. Peach `#FFF1E4` to `#FFE6D0`, arch cards white to `#FFEBD9`.
 - An icon and its label use the same colour. Active tab: filled icon and label `#D85A00`, label SemiBold. Other tabs: outline icon.
 - No unread count or orange dot on Notifications.
@@ -118,7 +118,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 978
+- `design/screenshots/`: last number used is 979
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
