@@ -25,7 +25,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 ## Do this next
 
-0. **Now: full onboarding**, group by group. About you as restyled copies of the old screens (old layout, new colours, font and style) is waiting for Rohit in section `1419:1205`: `1419:1207`, `1419:1275`, `1419:1348`. The approved About you (`1363:1245`, `1364:1307`, `1364:1386`) is unchanged; Rohit has to say which set to keep. The first Your body redesign (`1417:1432`) is no longer in Figma, only in screenshot 976. Then: Your body, What matters most, Way you like to eat, Food allergies, Building your plan, Create account.
+0. **Now: finish the full onboarding first**, in the Onboarding row of "New", group by group. Your body is built on a plain light page and waits for Rohit's approval: `1423:1205`, height picker `1423:1295`, typing weight `1423:1395`. Next: What matters most, Way you like to eat, Food allergies, Building your plan, Create account. Open question: keep the approved About you (`1363:1245`, `1364:1307`, `1364:1386`) or the old-layout copies in section `1419:1205`.
 1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
 2. Switch person: the unused Family table was deleted by Rohit.
 3. **Meals:** Meals, Meal detail, Swap dinner, Pick a day and Replace dinner are approved. Still to make: Cook mode, and the past-day version of the Meals screen (this is where My meals goes: calendar button, pick a past day, see what was eaten; suggested to Rohit, not confirmed). Prep, Pair with and Family twist belong inside "Tips and storage".
@@ -42,7 +42,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 | Section | ID | What it is |
 |---|---|---|
 | Approved screens (named "New" in Figma) | `1333:1244` | Approved by Rohit, one module per row |
-| Review section | `1419:1205` | About you copies, waiting for approval. Sits to the right of "New" |
+| Review section | `1419:1205` | About you copies in the old layout. Rohit moved it above "New" |
 | Gowtham's Version D | `1266:823` | The client's reference for the whole app |
 | Old final board | `269:1066` | Every original screen, fully linked. Leave untouched |
 
@@ -95,7 +95,8 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 - No arrows or icons inside buttons. The label is centred.
 - No dashed or segmented bars, toasts, all-caps labels or "·" separators in new text.
 - Clone buttons from the approved screens. On orange: white, SemiBold orange label (button text is never Bold), no picture (`1322:1440`, `1291:431`). Raised 3D buttons and picture buttons were rejected.
-- One orange gradient on every screen: clone the fills of the Meal detail header `1405:1209`. Peach `#FFF1E4` to `#FFE6D0`, arch cards white to `#FFEBD9`.
+- **Don't put the orange gradient header on every screen** (Rohit, 29 Dec). Onboarding after About you uses a plain #FAFAFC page: white back button, orange progress bar on a peach track, orange Skip, ink title.
+- Where the orange gradient is used, it is always the same one: clone the fills of the Meal detail header `1405:1209`. Peach `#FFF1E4` to `#FFE6D0`, arch cards white to `#FFEBD9`.
 - An icon and its label use the same colour. Active tab: filled icon and label `#D85A00`, label SemiBold. Other tabs: outline icon.
 - No unread count or orange dot on Notifications.
 - No decorative photos on Notifications or Profile. The lab clipboard was rejected.
@@ -117,7 +118,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 977
+- `design/screenshots/`: last number used is 978
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
