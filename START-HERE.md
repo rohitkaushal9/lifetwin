@@ -87,7 +87,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 - Orange gradient #FF8A00, #FF6B00, #FF5500 with a #FFB000 glow at the top right.
 - Main button #F56300 to #DE4E00, 342 x 58, radius 24. Peach #FFF1E4 to #FFE6D0.
 - White, peach and orange only. Red only for an allergy or danger.
-- Page title Bold 26 at x 86, y 63, often with one word in orange. Section headings SemiBold 18. Card titles SemiBold, never Bold. Small text 13.
+- **No Bold text anywhere; the heaviest weight is SemiBold** (Rohit, 29 Dec). Page title SemiBold 26 at x 86, y 63, often with one word in orange. Section headings SemiBold 18. Card titles SemiBold. Small text 13.
 - Frames are 390 wide with 24 margins. Standard height is 844; longer screens can scroll.
 - Illustrated icons on big tiles, as on Home. Plain stroke icons elsewhere, never clipped.
 

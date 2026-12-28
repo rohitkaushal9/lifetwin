@@ -942,3 +942,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-29: Your body, 3 screens: activity block back to the old structure (Lightly active card with footprints, slider below with one-line labels), and the old top (back button with progress ring, grey Skip) in place of the progress bar (Rohit). Screenshot 979.
 - 2026-12-29: About you, 3 approved screens: progress bar and square back button replaced by the round back button with progress ring, 1 of 5, white on orange (Rohit). Skip stays white. Screenshot 980.
 - 2026-12-29: About you copies (1419:1207, 1419:1275, 1419:1348): same progress ring back button as the approved set (Rohit). Screenshot 981.
+- 2026-12-29: All new-style screens (section New and the About you copies): every Bold text changed to SemiBold, 108 texts on 25 screens (Rohit). Home score 72 refitted to one line. Old board untouched.
