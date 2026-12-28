@@ -936,3 +936,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-28: Rohit's screenshot showed two different mic buttons. Ask answer follow-up mic is now the same round mic as Ask start (1414:1205, 44 px). Scan button in the bottom bar, slider play button and selected Shop/Pantry tile also changed to the one orange gradient.
 - 2026-12-28: Bottom bar: active icon now the same orange as its label (#D85A00) and the label is SemiBold, on 7 screens. Home bar items lined up with the other screens (scan button was 6 px off centre).
 - 2026-12-28: Selected tab in the bottom bar has a filled icon, other tabs stay outline (Rohit), on 7 screens. "See what to do" label #B84A00 -> #D85A00.
+- 2026-12-29: Onboarding, Your body: 3 new screens for approval in section 1417:1432 (main 1417:1433, height picker 1417:1563, typing weight 1417:1659). Unit switch moved into the orange header, activity slider replaced by 4 choice cards. No links. Screenshot 976.

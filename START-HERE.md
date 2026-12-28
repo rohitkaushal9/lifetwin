@@ -25,9 +25,10 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 ## Do this next
 
+0. **Now: full onboarding**, group by group. Your body (3 screens, section `1417:1432`: `1417:1433`, `1417:1563`, `1417:1659`) is waiting for Rohit's approval. Then: What matters most, Way you like to eat, Food allergies, Building your plan, Create account. Old versions are in the old board.
 1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
 2. Switch person: the unused Family table was deleted by Rohit.
-3. **Meals:** Meals, Meal detail, Swap dinner, Pick a day and Replace dinner are approved. Still to make: Cook mode, and the past-day version of the Meals screen (this is where My meals goes: calendar button, pick a past day, see what was eaten; suggested to Rohit, not confirmed). Prep, Pair with and Family twist belong inside "Tips and storage". The review section is empty.
+3. **Meals:** Meals, Meal detail, Swap dinner, Pick a day and Replace dinner are approved. Still to make: Cook mode, and the past-day version of the Meals screen (this is where My meals goes: calendar button, pick a past day, see what was eaten; suggested to Rohit, not confirmed). Prep, Pair with and Family twist belong inside "Tips and storage".
 4. **Next module:** Progress was suggested (main screen and "Log a reading"). Rohit has not confirmed it.
 5. After Gowtham approves, restyle the remaining screens and add prototype links between new screens only.
 
@@ -40,8 +41,8 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 | Section | ID | What it is |
 |---|---|---|
-| Approved screens | `1333:1244` | Approved by Rohit, one module per row |
-| Review section | `1411:1339` | Versions waiting for a pick |
+| Approved screens (named "New" in Figma) | `1333:1244` | Approved by Rohit, one module per row |
+| Review section | `1417:1432` | Your body, waiting for approval. Sits to the right of "New" |
 | Gowtham's Version D | `1266:823` | The client's reference for the whole app |
 | Old final board | `269:1066` | Every original screen, fully linked. Leave untouched |
 
@@ -116,7 +117,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 975
+- `design/screenshots/`: last number used is 976
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
