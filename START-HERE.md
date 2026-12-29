@@ -25,7 +25,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 ## Do this next
 
-**Gowtham's feedback, received 29-30 Dec:** (1) the big orange headers on About you, Meal detail, Swap and Replace should be "smaller and plain and simple"; (2) "We are using the same style in majority of the screens. Can we try different styles for few screens?" (circled: Fit for each of you, Better choices, Ask cards, all arch cards); (3) "create different flows like you have done previously" (read as the flow sections of the old board; not confirmed with Gowtham).
+**Gowtham's feedback, received 29 Dec:** (1) the big orange headers on About you, Meal detail, Swap and Replace should be "smaller and plain and simple"; (2) "We are using the same style in majority of the screens. Can we try different styles for few screens?" (circled: Fit for each of you, Better choices, Ask cards, all arch cards); (3) "create different flows like you have done previously" (read as the flow sections of the old board; not confirmed with Gowtham).
 
 Plan agreed with Rohit, step by step:
 - Done, waiting for approval: About you (3 screens) and Meal detail on a plain light page, Why this meal as three lines, Swap and Replace refreshed behind the sheet, and every screen in "New" grouped in flow sections.
