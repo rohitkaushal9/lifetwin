@@ -29,3 +29,6 @@ Applied to every screen in the New section. New screens follow these.
 - Onboarding choice tiles use the illustrated orange icon set in Figma section 1486:1205 (orange gradient shapes, white details, peach glow tile), the same style as the Home tiles.
 - Selected tile: peach fill, 2 px orange outline, white icon tile. Selected allergy: red outline, white icon tile.
 - Clone from the set, never redraw. Back, close, chevron, calendar and eye stay 1.5 line icons.
+- Illustrated on About you, Your body, What matters most, Way you like to eat and Food allergies. Stroke icons on Invited member and the Family role choices.
+- No preference is one full bowl, Halal a grilled skewer, Kosher a challah loaf. Never a letter as an icon.
+- Add your own is always a full-width button; the added item sits in its own row above it.
