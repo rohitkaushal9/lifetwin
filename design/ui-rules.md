@@ -39,7 +39,7 @@ Applied to every screen in the New section. New screens follow these.
 - Rounded square like the Home profile, never a full circle: radius = 11/32 of the size (52 = 18, 68 = 23, 104 = 36). White SemiBold letter, centred by its drawn shape.
 - One orange-family gradient per person: Alex #F58A3C to #D85A00, Jordan #EE9210 to #C46A00, Maya #FF7F50 to #D9481C, Ray #D0622B to #943A0C. No blue, purple or green.
 - Groups of three (Family setup, Invited member) are a fan: side tiles tilted 10 degrees, tucked slightly behind the main tile, which has a 5 px outline in the page colour and a light grey shadow. Centre each side letter or icon in the visible part of its tile. Never three flat tiles in a row.
-- No food allergies is a tick row, no box. Family budget is one white switch with a peach selected part.
+- No food allergies is a full-width card in the same style as the allergy cards (342 x 66, radius 22, peach tile with the full bowl icon), directly under the grid. No radio circle, no separate button style. Add your own comes below it. Family budget is one white switch with a peach selected part.
 - Family screen: one white list card like the old design, a row per person (52 tile, name, relationship, chevron), Add a person as the last row with a dashed plus tile. Not separate cards.
 
 ## Toggles (Rohit, 29 Dec 2026)
@@ -47,3 +47,8 @@ Applied to every screen in the New section. New screens follow these.
 
 ## Short option groups in sheets (Rohit, 29 Dec 2026)
 - At most six quick options in a sheet, 108 x 48, radius 16, gap 10 down. The rest go behind "+ Other". Anything added shows as a normal selected option.
+
+## Building your plan animation (Rohit, 29 Dec 2026)
+- Three screens, about 5 seconds in total: logo on the plate (1.35 s), Breakfast and Lunch (1.25 s), Dinner and Snack with the closed ring (2.5 s). Same design as before, only the motion changed.
+- Meals come out from behind the logo and land as the orange line reaches them. When the ring closes: one soft pulse, one thin ring moving outward, one blink of the logo. Nothing loops.
+- Preview film: design/motion/building-your-plan.mp4.
