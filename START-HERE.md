@@ -25,7 +25,15 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 ## Do this next
 
-0. **Now: finish the full onboarding first**, in the Onboarding row of "New", group by group. Your body is built on a plain light page and waits for Rohit's approval: `1423:1205`, height picker `1423:1295`, typing weight `1423:1395`. Next: What matters most, Way you like to eat, Food allergies, Building your plan, Create account. About you (`1363:1245`, `1364:1307`, `1364:1386`) now has the same progress ring as Your body: white ring, 40 px white button and white Skip on orange. The old-layout copies in section `1419:1205` have the same ring; Rohit still has to say which About you set is final. **Sections:** each onboarding step in \"New\" has its own section, named and laid out like the old board (screens at 80, 120, 40 apart, height 1044, 80 between sections): 01 Get started `1428:1238` (screen `1428:1205`, waiting for approval), 02 About you `1428:1239`, 03 Your body `1428:1240`. Make 04 onwards the same way; next one starts at x 3690, y 140.
+**Gowtham's feedback, received 29-30 Dec:** (1) the big orange headers on About you, Meal detail, Swap and Replace should be "smaller and plain and simple"; (2) "We are using the same style in majority of the screens. Can we try different styles for few screens?" (circled: Fit for each of you, Better choices, Ask cards, all arch cards); (3) "create different flows like you have done previously" (read as the flow sections of the old board; not confirmed with Gowtham).
+
+Plan agreed with Rohit, step by step:
+- Done, waiting for approval: About you (3 screens) and Meal detail on a plain light page, Why this meal as three lines, Swap and Replace refreshed behind the sheet, and every screen in "New" grouped in flow sections.
+- Next: Scan result (Fit for each of you as a list, Better choices as wide rows), Ask (questions as plain rows), Replace dinner (tacos as rows), Profile (smaller light top).
+- Keep: Home's orange top, arches on Meals only, Switch person, Notifications, Shop, Savings.
+- Rule: orange is for buttons, selected items and at most one small card. Only Home has a big orange area.
+
+0. **Now: finish the full onboarding first**, in the Onboarding row of "New", group by group. Your body is built on a plain light page and waits for Rohit's approval: `1423:1205`, height picker `1423:1295`, typing weight `1423:1395`. Next: What matters most, Way you like to eat, Food allergies, Building your plan, Create account. About you (`1363:1245`, `1364:1307`, `1364:1386`) now has the same light top as Your body. The old-layout copies in section `1419:1205` have the same ring; Rohit still has to say which About you set is final. **Sections:** each onboarding step in \"New\" has its own section, named and laid out like the old board (screens at 80, 120, 40 apart, height 1044, 80 between sections): 01 Get started `1428:1238` (screen `1428:1205`, waiting for approval), 02 About you `1428:1239`, 03 Your body `1428:1240`. Make 04 onwards the same way; next one starts at x 3690, y 140.
 1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
 2. Switch person: the unused Family table was deleted by Rohit.
 3. **Meals:** Meals, Meal detail, Swap dinner, Pick a day and Replace dinner are approved. Still to make: Cook mode, and the past-day version of the Meals screen (this is where My meals goes: calendar button, pick a past day, see what was eaten; suggested to Rohit, not confirmed). Prep, Pair with and Family twist belong inside "Tips and storage".
@@ -61,7 +69,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 ### Pieces to clone for new screens
 
-- Orange glow header: `1285:1245`
+- Orange glow header: `1285:1245` (Home only)
 - Orange card: `1350:1392`. Orange banner with white button: `1291:428`
 - Arch card: `1377:1392`. Small person arches: `1375:1273`
 - Category tiles: `1322:1369`. White row card: `1322:1393`
@@ -96,7 +104,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 - No dashed or segmented bars, toasts, all-caps labels or "·" separators in new text.
 - Clone buttons from the approved screens. On orange: white, SemiBold orange label (button text is never Bold), no picture (`1322:1440`, `1291:431`). Raised 3D buttons and picture buttons were rejected.
 - **Don't put the orange gradient header on every screen** (Rohit, 29 Dec). Onboarding after About you uses a plain #FAFAFC page: round white back button with the old progress ring around it (orange on peach), grey Regular Skip, ink title. Keep the old screen's structure and change only colours, font and style. Clone the top from `1423:1205`.
-- Where the orange gradient is used, it is always the same one: clone the fills of the Meal detail header `1405:1209`. Peach `#FFF1E4` to `#FFE6D0`, arch cards white to `#FFEBD9`.
+- Where the orange gradient is used, it is always the same one: clone the fills of the Home header `1285:1245` (the Meal detail header is no longer orange). Peach `#FFF1E4` to `#FFE6D0`, arch cards white to `#FFEBD9`.
 - An icon and its label use the same colour. Active tab: filled icon and label `#D85A00`, label SemiBold. Other tabs: outline icon.
 - No unread count or orange dot on Notifications.
 - No decorative photos on Notifications or Profile. The lab clipboard was rejected.
@@ -118,7 +126,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 982
+- `design/screenshots/`: last number used is 984
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
