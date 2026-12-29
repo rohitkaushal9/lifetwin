@@ -63,11 +63,12 @@ Applied to every screen in the New section. New screens follow these.
 ## Food photos in round cards (Rohit, 30 Dec 2026)
 - The whole bowl or plate is visible and cut on its rim as a true circle: no jagged or white edge, no broken plate, no chopped spoon, no food over the rim. Source at least 900 px. Check every photo enlarged.
 
-## Cook mode (30 Dec 2026, waiting for Rohit's review)
-- Photo of what the pot looks like at this step on top, white sheet below: "Step 1 of 3", the instruction, timer, ingredients for this step, tip, Next line, buttons at y 754. No dashed progress bar.
-- The fewer the ingredients, the taller the photo.
+## Cook mode (second design, 30 Dec 2026, waiting for Rohit's review)
+- The pot photo sits inside the timer ring: full ring = time not started, the orange part shrinks as time runs. Time and Start or Pause in one white box on the ring.
+- Centred: "Step 1 of 3", ring, instruction, ingredient tiles (3 per row), one tip. Buttons at y 754. Fewer ingredients = bigger ring.
 
 ## Empty, loading and error states (Rohit, 30 Dec 2026)
-- Never an empty bowl or plate. Empty and error: one illustrated orange icon (124 on a full screen, 56 on a sheet) with a small badge, title, one line, one button. Loading: keep what is already there, or icons with placeholder bars, plus the ring.
+- Never an empty bowl or plate. Empty and error: one illustrated orange icon (124 on a full screen, 104 on a sheet, always centred with centred text) with a small badge, title, one line, one button. Loading: keep what is already there, or icons with placeholder bars, plus the ring.
 - A different action is never a radio row inside a list of choices: use a text button under the main button.
 - Pots and pans are always fully visible in photos. Cooking steps have a short title and the time, not "Step 1". Cook mode keeps "Step 1 of 3" as progress.
+- Detail screens fit one screen where possible. No long stacks of big photo cards, no mix of card types on one screen (Rohit: "too complicated").
