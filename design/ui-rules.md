@@ -34,3 +34,9 @@ Applied to every screen in the New section. New screens follow these.
 - No preference is one full bowl, Halal a grilled skewer, Kosher a scored loaf. Never a letter as an icon.
 - Add your own is a plain orange text button, centred, no box (Rohit, 29 Dec 2026). An added item (Paleo, Kiwi) becomes a normal selected card in the grid, same size and style as the others, never a separate row.
 - White boxes in onboarding use one light grey shadow, copied from Height and Weight on Your body: #1E2235 at 6%, 0 6, blur 18. Never an orange shadow under a white box; only the main orange button and the logo keep theirs.
+
+## Person tiles in onboarding and Family (Rohit, 29 Dec 2026)
+- Rounded square like the Home profile, never a full circle: radius = 11/32 of the size (52 = 18, 68 = 23, 104 = 36). White SemiBold letter, centred by its drawn shape.
+- One orange-family gradient per person: Alex #F58A3C to #D85A00, Jordan #EE9210 to #C46A00, Maya #FF7F50 to #D9481C, Ray #D0622B to #943A0C. No blue, purple or green.
+- Tiles never overlap: a covered tile makes its icon look off centre.
+- No food allergies is a tick row, no box. Family budget is one white switch with a peach selected part.

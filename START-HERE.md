@@ -131,7 +131,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 1043
+- `design/screenshots/`: last number used is 1047
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
