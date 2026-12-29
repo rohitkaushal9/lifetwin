@@ -31,7 +31,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 Plan agreed with Rohit, step by step:
 - Done, waiting for approval: About you (3 screens) and Meal detail on a plain light page, Why this meal as three lines, Swap and Replace refreshed behind the sheet, and every screen in "New" grouped in flow sections.
-- **Meal detail is approved and final (29 Dec):** `1448:1206` in Meals 1. Whole oak table photo at the top (336 visible, full bowl), light sheet with name, facts, Swap, Replace and Eaten, then the Why this meal icon list, Portions and the three rows. The copies behind Swap and Replace use it, and the same bowl (`design/photos/meal-detail/stew-oak-bowl-cutout.png`) is on Home and Switch person. The review section and other versions are deleted; screenshots 992 to 997 show them. Open: the screens behind Groceries needed, Method and Tips and storage are not made in the new style. Method, storage, prep, pair with and family twist are in the document; the Groceries needed row on this screen comes from the client's old app.
+- **Meal detail is approved and final (29 Dec):** `1448:1206` in Meals 1. Whole oak table photo at the top (336 visible, full bowl), light sheet with name, facts, Swap, Replace and Eaten, then the Why this meal icon list, Portions and the three rows. The copies behind Swap and Replace use it, and the same bowl (`design/photos/meal-detail/stew-oak-bowl-cutout.png`) is on Home and Switch person. The review section and other versions are deleted; screenshots 992 to 997 show them. Open: the screens behind Groceries needed, Method and Tips and storage are not made in the new style. Method, storage, prep, pair with and family twist are in the document; the Groceries needed row on this screen comes from the client's old app. Rohit (29 Dec): Groceries needed opens the Shop screen, no separate screen. **Buttons, icons, fonts and colours follow `design/ui-rules.md`.**
 - Next: Scan result (Fit for each of you as a list, Better choices as wide rows), Ask (questions as plain rows), Replace dinner (tacos as rows), Profile (smaller light top).
 - Keep: Home's orange top, arches on Meals only, Switch person, Notifications, Shop, Savings.
 - Rule: orange is for buttons, selected items and at most one small card. Only Home has a big orange area.
@@ -129,7 +129,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 998
+- `design/screenshots/`: last number used is 999
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 

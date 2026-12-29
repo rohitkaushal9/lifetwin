@@ -1,0 +1,22 @@
+# LifeTwin UI rules (29 Dec 2026)
+
+Applied to every screen in the New section. New screens follow these.
+
+## Buttons
+- Never fully round or pill shaped. Label only, centred, Poppins SemiBold.
+- Large: 58 high, radius 20, text 18. Medium: 46 to 52 high, radius 16, text 15. Small: 36 high, radius 12, text 13.
+- Main action: orange gradient, white label. Second action on a light page: peach #FFF0E2, #D85A00 label, no outline. On an orange area: white, #D85A00 label. Call 911 keeps its red.
+- Back, close and other top buttons: white 48 x 48, radius 16, soft shadow, ink icon. On Home 44 x 44, radius 16.
+- Small icon buttons (plus, minus, arrows, pause): radius 10 to 14. Voice: radius 22 large, 14 small.
+- Tab bars and the cooking slider: outer radius 18 to 22, inner part 13 to 16.
+- Exceptions that stay round: the onboarding back button inside its progress ring, slider handles, people initials, select circles and ticks.
+
+## Icons
+- Line icons 1.5 thick; scan and large voice icon 2. White on orange, #D85A00 for actions, #1E2235 for navigation, #6E7489 for quiet ones.
+- An icon and its label share one colour. Ticks are orange, never green.
+
+## Text and colour
+- Poppins only: Regular, Medium, SemiBold. Never Bold.
+- Ink #1E2235, grey #6E7489, grey on peach #5C6278, faded #8C91A3, orange #D85A00, warning red #B92C04.
+- Selected tab: #D85A00 SemiBold.
+- Green and amber only for the Low and Medium food ratings and the blood pressure scale.
