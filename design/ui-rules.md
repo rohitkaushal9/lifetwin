@@ -54,4 +54,8 @@ Applied to every screen in the New section. New screens follow these.
 - Preview film: design/motion/building-your-plan.mp4.
 
 ## Board layout (Rohit, 29 Dec 2026)
-- One row per module on the New board, same order as the old board: Onboarding, Home, Meals, Shop, Scan, Ask, Lab report, Progress, Health connect, Notifications, Profile. A new screen goes in its own module's row, never in another one. Rows are added when their first screen exists.
+- One row per module on the New board, same order as the old board: Onboarding, Home, Meals, Shop, Scan, Ask, Lab report, Progress, Joyful Bites, Health connect, Notifications, Profile. A new screen goes in its own module's row, never in another one. Rows are added when their first screen exists.
+
+## Letter tiles and people cards in the whole app (Rohit, 29 Dec 2026)
+- Letters for people are never in a circle, on any screen: rounded square, radius = 11/32 of the size. On orange: white tile, orange letter.
+- Large people cards (Switch person) use radius 32, never a full round shape. Only food photos are round.
