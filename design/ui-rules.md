@@ -62,3 +62,7 @@ Applied to every screen in the New section. New screens follow these.
 
 ## Food photos in round cards (Rohit, 30 Dec 2026)
 - The whole bowl or plate is visible and cut on its rim as a true circle: no jagged or white edge, no broken plate, no chopped spoon, no food over the rim. Source at least 900 px. Check every photo enlarged.
+
+## Cook mode (30 Dec 2026, waiting for Rohit's review)
+- Photo of what the pot looks like at this step on top, white sheet below: "Step 1 of 3", the instruction, timer, ingredients for this step, tip, Next line, buttons at y 754. No dashed progress bar.
+- The fewer the ingredients, the taller the photo.
