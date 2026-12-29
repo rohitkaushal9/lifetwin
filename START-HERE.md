@@ -31,7 +31,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 Plan agreed with Rohit, step by step:
 - Done, waiting for approval: About you (3 screens) and Meal detail on a plain light page, Why this meal as three lines, Swap and Replace refreshed behind the sheet, and every screen in "New" grouped in flow sections.
-- **Meal detail is not approved.** Rohit (29 Dec): removing the orange alone "looks not good". Rohit wants only the TOP part redesigned, everything from "Why this meal" down stays as it is. Rejected so far: cut-out plate on a plain white page, centred plate, and full food photos. Rohit: the white outlined buttons were made for the orange header, so change the buttons to suit each background. Three tops wait for a pick in section `1438:1205` above New: 1 Soft peach header `1443:1205` (recommended), 2 Arch and side buttons `1443:1315`, 3 Small orange card `1443:1424`. After the pick: replace `1405:1208` and refresh the copies behind Swap and Replace.
+- **Meal detail is not approved.** Rohit (29 Dec): removing the orange alone "looks not good". Rohit wants only the TOP part redesigned, everything from "Why this meal" down stays as it is. Rejected so far: cut-out plate on a plain white page, centred plate, full food photos, soft peach header, arch with side buttons, and small orange card. Rohit: the white outlined buttons were made for the orange header, so change the buttons to suit each background. Three idea-led tops wait for a pick in section `1438:1205` above New: 1 Family table `1445:1205`, 2 Cooking time `1445:1322`, 3 Swipe dinners `1445:1437` (recommended). After the pick: replace `1405:1208` and refresh the copies behind Swap and Replace.
 - Next: Scan result (Fit for each of you as a list, Better choices as wide rows), Ask (questions as plain rows), Replace dinner (tacos as rows), Profile (smaller light top).
 - Keep: Home's orange top, arches on Meals only, Switch person, Notifications, Shop, Savings.
 - Rule: orange is for buttons, selected items and at most one small card. Only Home has a big orange area.
@@ -129,7 +129,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 991
+- `design/screenshots/`: last number used is 992
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
