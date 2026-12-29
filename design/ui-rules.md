@@ -72,3 +72,5 @@ Applied to every screen in the New section. New screens follow these.
 - A different action is never a radio row inside a list of choices: use a text button under the main button.
 - Pots and pans are always fully visible in photos. Cooking steps have a short title and the time, not "Step 1". Cook mode keeps "Step 1 of 3" as progress.
 - Detail screens fit one screen where possible. No long stacks of big photo cards, no mix of card types on one screen (Rohit: "too complicated").
+
+- Finished things get no button: show the state as small text with a tick ("Eaten"). Buttons only for the next open action, such as Slide to start cooking. (Rohit, 30 Dec 2026)
