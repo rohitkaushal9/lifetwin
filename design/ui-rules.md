@@ -66,3 +66,8 @@ Applied to every screen in the New section. New screens follow these.
 ## Cook mode (30 Dec 2026, waiting for Rohit's review)
 - Photo of what the pot looks like at this step on top, white sheet below: "Step 1 of 3", the instruction, timer, ingredients for this step, tip, Next line, buttons at y 754. No dashed progress bar.
 - The fewer the ingredients, the taller the photo.
+
+## Empty, loading and error states (Rohit, 30 Dec 2026)
+- Never an empty bowl or plate. Empty and error: one illustrated orange icon (124 on a full screen, 56 on a sheet) with a small badge, title, one line, one button. Loading: keep what is already there, or icons with placeholder bars, plus the ring.
+- A different action is never a radio row inside a list of choices: use a text button under the main button.
+- Pots and pans are always fully visible in photos. Cooking steps have a short title and the time, not "Step 1". Cook mode keeps "Step 1 of 3" as progress.
