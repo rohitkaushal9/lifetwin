@@ -31,7 +31,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 Plan agreed with Rohit, step by step:
 - Done, waiting for approval: About you (3 screens) and Meal detail on a plain light page, Why this meal as three lines, Swap and Replace refreshed behind the sheet, and every screen in "New" grouped in flow sections.
-- **Meal detail is not approved.** Rohit (29 Dec): removing the orange alone "looks not good". Rohit wants only the TOP part redesigned, everything from "Why this meal" down stays as it is. Rejected so far: cut-out plate on a plain white page, centred plate, full food photos, soft peach header, arch with side buttons, small orange card, family table, cooking time ring and swipe dinners. Rohit: the white outlined buttons were made for the orange header, so change the buttons to suit each background. He then asked for one decision based on research: see `research/meal-detail-top-2026-12-29.md`. The glass panel version (`1447:1205`) was replaced after he shared his own reference. Three versions wait for approval in section `1438:1205` above New. `1452:1205`: curved peach block, bowl with fresh peppers, Eaten full width, Why this meal as three photo cards. `1452:1334`: the whole table photo as the background (his request, nothing cropped, no peach), white sheet over it. **Rohit chose this one** and asked for a shorter photo and the Why this meal from the previous design, so it got the three photo cards. By previous design he meant the icon list: he then asked for this photo top on `1448:1206`. **`1448:1206` is now the chosen screen** (whole photo top plus the original icon list) and waits for his final OK. `1448:1206` as first built from that reference, before the photo top: plain peach block, large full bowl with parsley behind it, name, facts and buttons on the page below, Eaten as the lead button. After approval: replace `1405:1208` and refresh the copies behind Swap and Replace.
+- **Meal detail is approved and final (29 Dec):** `1448:1206` in Meals 1. Whole oak table photo at the top (336 visible, full bowl), light sheet with name, facts, Swap, Replace and Eaten, then the Why this meal icon list, Portions and the three rows. The copies behind Swap and Replace use it, and the same bowl (`design/photos/meal-detail/stew-oak-bowl-cutout.png`) is on Home and Switch person. The review section and other versions are deleted; screenshots 992 to 997 show them. Open: the screens behind Groceries needed, Method and Tips and storage are not made in the new style. Method, storage, prep, pair with and family twist are in the document; the Groceries needed row on this screen comes from the client's old app.
 - Next: Scan result (Fit for each of you as a list, Better choices as wide rows), Ask (questions as plain rows), Replace dinner (tacos as rows), Profile (smaller light top).
 - Keep: Home's orange top, arches on Meals only, Switch person, Notifications, Shop, Savings.
 - Rule: orange is for buttons, selected items and at most one small card. Only Home has a big orange area.
@@ -63,7 +63,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 |---|---|
 | Onboarding | `1363:1245`, `1364:1307`, `1364:1386` |
 | Home | `1285:1244`, Notifications `1393:1205`, Switch person `1385:1518`, Profile `1393:1479` |
-| Meals | `1316:1244`, Meal detail `1405:1208`, Swap dinner `1382:1534`, Pick a day `1325:1329`, Replace dinner `1411:1340` |
+| Meals | `1316:1244`, Meal detail `1448:1206`, Swap dinner `1382:1534`, Pick a day `1325:1329`, Replace dinner `1411:1340` |
 | Shop | Shopping `1322:1357`, Pantry `1382:1758` |
 | Savings | `1346:1244` |
 | Scan | Camera `1370:1263`, result `1370:1336` |
@@ -129,7 +129,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 997
+- `design/screenshots/`: last number used is 998
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
