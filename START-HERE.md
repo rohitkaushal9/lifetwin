@@ -31,7 +31,7 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 Plan agreed with Rohit, step by step:
 - Done, waiting for approval: About you (3 screens) and Meal detail on a plain light page, Why this meal as three lines, Swap and Replace refreshed behind the sheet, and every screen in "New" grouped in flow sections.
-- **Meal detail is not approved.** Rohit (29 Dec): removing the orange alone "looks not good". Rohit wants only the TOP part redesigned, everything from "Why this meal" down stays as it is. Three tops wait for a pick in section `1438:1205` above New: 1 Plate at the side `1439:1205` (recommended), 2 Meal card `1439:1313`, 3 Plate in the middle `1439:1422`. After the pick: replace `1405:1208` and refresh the copies behind Swap and Replace.
+- **Meal detail is not approved.** Rohit (29 Dec): removing the orange alone "looks not good". Rohit wants only the TOP part redesigned, everything from "Why this meal" down stays as it is. The first three (cut-out plate on a white page, peach card, centred plate) were rejected as basic. Three photo-led tops wait for a pick in section `1438:1205` above New: 1 Photo edge to edge `1442:1205` (recommended), 2 Photo card `1442:1315`, 3 Fresh ingredients `1442:1424`. After the pick: replace `1405:1208` and refresh the copies behind Swap and Replace.
 - Next: Scan result (Fit for each of you as a list, Better choices as wide rows), Ask (questions as plain rows), Replace dinner (tacos as rows), Profile (smaller light top).
 - Keep: Home's orange top, arches on Meals only, Switch person, Notifications, Shop, Savings.
 - Rule: orange is for buttons, selected items and at most one small card. Only Home has a big orange area.
@@ -129,7 +129,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 989
+- `design/screenshots/`: last number used is 990
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
