@@ -75,3 +75,4 @@ Applied to every screen in the New section. New screens follow these.
 
 - Finished things get no button: show the state as small text with a tick ("Eaten"). Buttons only for the next open action, such as Slide to start cooking. (Rohit, 30 Dec 2026)
 - Loading screens: plain #EEF0F5 shapes for text and photos, plus the orange spinner. No icons or illustrations while content is loading.
+- Status is text, never a box: no checkbox-looking ticks for things that already happened. If the user can still act, use a labelled button ("Mark as eaten"). (Rohit, 30 Dec 2026)
