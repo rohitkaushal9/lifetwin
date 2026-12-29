@@ -40,3 +40,7 @@ Applied to every screen in the New section. New screens follow these.
 - One orange-family gradient per person: Alex #F58A3C to #D85A00, Jordan #EE9210 to #C46A00, Maya #FF7F50 to #D9481C, Ray #D0622B to #943A0C. No blue, purple or green.
 - Groups of three (Family setup, Invited member) are a fan: side tiles tilted 10 degrees, tucked slightly behind the main tile, which has a 5 px outline in the page colour and a light grey shadow. Centre each side letter or icon in the visible part of its tile. Never three flat tiles in a row.
 - No food allergies is a tick row, no box. Family budget is one white switch with a peach selected part.
+- Family screen: one white list card like the old design, a row per person (52 tile, name, relationship, chevron), Add a person as the last row with a dashed plus tile. Not separate cards.
+
+## Toggles (Rohit, 29 Dec 2026)
+- On/off toggle is 40 x 24 with an 18 knob, 3 px inset, everywhere. On = #D85A00, off = grey. Right edge on the card padding, centred on its row. The whole row is the tap area.
