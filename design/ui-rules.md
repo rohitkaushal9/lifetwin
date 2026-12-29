@@ -24,3 +24,8 @@ Applied to every screen in the New section. New screens follow these.
 ## Layouts
 - Each module has its own card idea (Gowtham, 29 Dec: the same style repeats on too many screens).
 - Tall rounded cards belong to Meals only. Scan result: fit line and a plain list. Ask: chat bubbles.
+
+## Onboarding icons (approved 29 Dec 2026)
+- Onboarding choice tiles use the illustrated orange icon set in Figma section 1486:1205 (orange gradient shapes, white details, peach glow tile), the same style as the Home tiles.
+- Selected tile: peach fill, 2 px orange outline, white icon tile. Selected allergy: red outline, white icon tile.
+- Clone from the set, never redraw. Back, close, chevron, calendar and eye stay 1.5 line icons.
