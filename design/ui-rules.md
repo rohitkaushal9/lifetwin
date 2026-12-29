@@ -52,3 +52,6 @@ Applied to every screen in the New section. New screens follow these.
 - Three screens, about 5 seconds in total: logo on the plate (1.35 s), Breakfast and Lunch (1.25 s), Dinner and Snack with the closed ring (2.5 s). Same design as before, only the motion changed.
 - Meals come out from behind the logo and land as the orange line reaches them. When the ring closes: one soft pulse, one thin ring moving outward, one blink of the logo. Nothing loops.
 - Preview film: design/motion/building-your-plan.mp4.
+
+## Board layout (Rohit, 29 Dec 2026)
+- One row per module on the New board, same order as the old board: Onboarding, Home, Meals, Shop, Scan, Ask, Lab report, Progress, Health connect, Notifications, Profile. A new screen goes in its own module's row, never in another one. Rows are added when their first screen exists.
