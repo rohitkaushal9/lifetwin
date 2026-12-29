@@ -27,6 +27,8 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 
 **Gowtham's feedback, received 29 Dec:** (1) the big orange headers on About you, Meal detail, Swap and Replace should be "smaller and plain and simple"; (2) "We are using the same style in majority of the screens. Can we try different styles for few screens?" (circled: Fit for each of you, Better choices, Ask cards, all arch cards); (3) "create different flows like you have done previously" (read as the flow sections of the old board; not confirmed with Gowtham).
 
+**Onboarding rule (Rohit, 29 Dec):** no gradient anywhere in onboarding. Take the old onboarding screens as they are, change only font and colours, and make one small improvement where it helps (sex at birth uses the three icon cards). About you is done this way and waits for Rohit's check; don't start 04 What matters most before that. The three orange About you copies in `1419:1205` are no longer needed, but Rohit has not confirmed deleting them.
+
 Plan agreed with Rohit, step by step:
 - Done, waiting for approval: About you (3 screens) and Meal detail on a plain light page, Why this meal as three lines, Swap and Replace refreshed behind the sheet, and every screen in "New" grouped in flow sections.
 - Next: Scan result (Fit for each of you as a list, Better choices as wide rows), Ask (questions as plain rows), Replace dinner (tacos as rows), Profile (smaller light top).
@@ -126,7 +128,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 984
+- `design/screenshots/`: last number used is 985
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
