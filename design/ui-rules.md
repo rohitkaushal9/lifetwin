@@ -20,3 +20,7 @@ Applied to every screen in the New section. New screens follow these.
 - Ink #1E2235, grey #6E7489, grey on peach #5C6278, faded #8C91A3, orange #D85A00, warning red #B92C04.
 - Selected tab: #D85A00 SemiBold.
 - Green and amber only for the Low and Medium food ratings and the blood pressure scale.
+
+## Layouts
+- Each module has its own card idea (Gowtham, 29 Dec: the same style repeats on too many screens).
+- Tall rounded cards belong to Meals only. Scan result: fit line and a plain list. Ask: chat bubbles.
