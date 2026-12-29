@@ -58,4 +58,4 @@ Applied to every screen in the New section. New screens follow these.
 
 ## Letter tiles and people cards in the whole app (Rohit, 29 Dec 2026)
 - Letters for people are never in a circle, on any screen: rounded square, radius = 11/32 of the size. On orange: white tile, orange letter.
-- Large people cards (Switch person) use radius 32, never a full round shape. Only food photos are round.
+- This is for the letter tiles only. The tall rounded cards on Switch person stay as they are (Rohit, 29 Dec 2026).
