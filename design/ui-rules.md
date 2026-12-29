@@ -44,3 +44,6 @@ Applied to every screen in the New section. New screens follow these.
 
 ## Toggles (Rohit, 29 Dec 2026)
 - On/off toggle is 40 x 24 with an 18 knob, 3 px inset, everywhere. On = #D85A00, off = grey. Right edge on the card padding, centred on its row. The whole row is the tap area.
+
+## Short option groups in sheets (Rohit, 29 Dec 2026)
+- At most six quick options in a sheet, 108 x 48, radius 16, gap 10 down. The rest go behind "+ Other". Anything added shows as a normal selected option.

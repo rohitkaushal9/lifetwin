@@ -980,3 +980,4 @@ Sections 423:420, 423:419, 423:417, 423:418 (in "Orange / Home").
 - 2026-12-29: Rohit found the separated tiles flat, so D7 and E1 use a tilted fan again, side letters and icons centred in the visible part. Screenshots 1048, 1049.
 - 2026-12-29: F1 Family 1498:1310 is a list again like the old screen, same content; the dimmed background of the five add and edit sheets updated too. Toggles are 40 x 24 (were 48 x 28); only Invited member has them on the board. Figma version before: "Before Family screen as a list". Screenshots 1050, 1051.
 - 2026-12-29: E1 Invited member: logo with the LifeTwin name, centred, cloned from Get started (name in #1E2235); content below moved down 16. Screenshot 1052.
+- 2026-12-29: Add and edit person sheets show six allergies (Peanuts, Tree nuts, Shellfish, Dairy, Eggs, Gluten) instead of nine, 108 x 48 with a 10 gap. Fish, Soy, Sesame and anything else are added with + Other. Screenshot 1053.
