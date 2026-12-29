@@ -26,10 +26,11 @@ Applied to every screen in the New section. New screens follow these.
 - Tall rounded cards belong to Meals only. Scan result: fit line and a plain list. Ask: chat bubbles.
 
 ## Onboarding icons (approved 29 Dec 2026)
-- Onboarding choice tiles use the illustrated orange icon set in Figma section 1486:1205 (orange gradient shapes, white details, peach glow tile), the same style as the Home tiles.
+- Onboarding choice tiles use the illustrated orange icon set in Figma section 1486:1205: orange gradient shapes on a peach tile (#FFEEDC to #FFD5AE, no white glow, no inner shadow) so all four corners show.
 - Selected tile: peach fill, 2 px orange outline, white icon tile. Selected allergy: red outline, white icon tile.
 - Clone from the set, never redraw. Back, close, chevron, calendar and eye stay 1.5 line icons.
+- Check every icon enlarged: nothing looks cut, no parts poking out, rounded ends, drawing centred in its tile, clipping off.
 - Illustrated on every onboarding choice, including Invited member and the Family roles. No stroke icons in choices.
-- No preference is one full bowl, Halal a grilled skewer, Kosher a challah loaf. Never a letter as an icon.
+- No preference is one full bowl, Halal a grilled skewer, Kosher a scored loaf. Never a letter as an icon.
 - Add your own is always a full-width button. An added item (Paleo, Kiwi) becomes a normal selected card in the grid, same size and style as the others, never a separate row.
 - White boxes in onboarding use one light grey shadow, copied from Height and Weight on Your body: #1E2235 at 6%, 0 6, blur 18. Never an orange shadow under a white box; only the main orange button and the logo keep theirs.
