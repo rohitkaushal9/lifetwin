@@ -31,5 +31,5 @@ Applied to every screen in the New section. New screens follow these.
 - Clone from the set, never redraw. Back, close, chevron, calendar and eye stay 1.5 line icons.
 - Illustrated on About you, Your body, What matters most, Way you like to eat and Food allergies. Stroke icons on Invited member and the Family role choices.
 - No preference is one full bowl, Halal a grilled skewer, Kosher a challah loaf. Never a letter as an icon.
-- Add your own is always a full-width button; the added item sits in its own row above it.
+- Add your own is always a full-width button. An added item (Paleo, Kiwi) becomes a normal selected card in the grid, same size and style as the others, never a separate row.
 - White boxes in onboarding use one light grey shadow, copied from Height and Weight on Your body: #1E2235 at 6%, 0 6, blur 18. Never an orange shadow under a white box; only the main orange button and the logo keep theirs.
