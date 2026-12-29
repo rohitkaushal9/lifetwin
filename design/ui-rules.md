@@ -38,5 +38,5 @@ Applied to every screen in the New section. New screens follow these.
 ## Person tiles in onboarding and Family (Rohit, 29 Dec 2026)
 - Rounded square like the Home profile, never a full circle: radius = 11/32 of the size (52 = 18, 68 = 23, 104 = 36). White SemiBold letter, centred by its drawn shape.
 - One orange-family gradient per person: Alex #F58A3C to #D85A00, Jordan #EE9210 to #C46A00, Maya #FF7F50 to #D9481C, Ray #D0622B to #943A0C. No blue, purple or green.
-- Tiles never overlap: a covered tile makes its icon look off centre.
+- Groups of three (Family setup, Invited member) are a fan: side tiles tilted 10 degrees, tucked slightly behind the main tile, which has a 5 px outline in the page colour and a light grey shadow. Centre each side letter or icon in the visible part of its tile. Never three flat tiles in a row.
 - No food allergies is a tick row, no box. Family budget is one white switch with a peach selected part.
