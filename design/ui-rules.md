@@ -32,5 +32,5 @@ Applied to every screen in the New section. New screens follow these.
 - Check every icon enlarged: nothing looks cut, no parts poking out, rounded ends, drawing centred in its tile, clipping off.
 - Illustrated on every onboarding choice, including Invited member and the Family roles. No stroke icons in choices.
 - No preference is one full bowl, Halal a grilled skewer, Kosher a scored loaf. Never a letter as an icon.
-- Add your own is always a full-width button. An added item (Paleo, Kiwi) becomes a normal selected card in the grid, same size and style as the others, never a separate row.
+- Add your own is a plain orange text button, centred, no box (Rohit, 29 Dec 2026). An added item (Paleo, Kiwi) becomes a normal selected card in the grid, same size and style as the others, never a separate row.
 - White boxes in onboarding use one light grey shadow, copied from Height and Weight on Your body: #1E2235 at 6%, 0 6, blur 18. Never an orange shadow under a white box; only the main orange button and the logo keep theirs.
