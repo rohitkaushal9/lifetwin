@@ -41,7 +41,7 @@ Plan agreed with Rohit, step by step:
 0. **Now: finish the full onboarding first**, in the Onboarding row of "New", group by group. Your body is built on a plain light page and waits for Rohit's approval: `1423:1205`, height picker `1423:1295`, typing weight `1423:1395`. Next: What matters most, Way you like to eat, Food allergies, Building your plan, Create account. About you (`1363:1245`, `1364:1307`, `1364:1386`) now has the same light top as Your body. The old-layout copies in section `1419:1205` have the same ring; Rohit still has to say which About you set is final. **Sections:** each onboarding step in \"New\" has its own section, named and laid out like the old board (screens at 80, 120, 40 apart, height 1044, 80 between sections): 01 Get started `1428:1238` (screen `1428:1205`, waiting for approval), 02 About you `1428:1239`, 03 Your body `1428:1240`. Make 04 onwards the same way; next one starts at x 3690, y 140.
 1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
 2. Switch person: the unused Family table was deleted by Rohit.
-3. **Meals:** all 34 screens are on the board, seven sections in flow order in the Meals row (Meals 1 to 7). Every old Meals screen has a new version except the lab report variant (removed, Rohit 30 Dec). Waiting for Rohit's review: Meals 1 additions, Meals 2 states, Meals 3, 4 and 5. My meals is the Meals screen for a past day. Prototype links done 30 Dec (flow "New: Meals"). New day cards are on the board (30 Dec). After approval: Joyful Bites. No full week screen: Rohit removed it 30 Dec, do not rebuild it.
+3. **Meals:** all 35 screens are on the board, seven sections in flow order in the Meals row (Meals 1 to 7). Every old Meals screen has a new version except the lab report variant (removed, Rohit 30 Dec). Waiting for Rohit's review: Meals 1 additions, Meals 2 states, Meals 3, 4 and 5. My meals is the Meals screen for a past day. Prototype links done 30 Dec (flow "New: Meals"). New day cards are on the board (30 Dec). After approval: Joyful Bites. No full week screen: Rohit removed it 30 Dec, do not rebuild it.
 4. **Next module:** Progress was suggested (main screen and "Log a reading"). Rohit has not confirmed it.
 5. After Gowtham approves, restyle the remaining screens and add prototype links between new screens only.
 
@@ -131,7 +131,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 1094
+- `design/screenshots/`: last number used is 1095
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
