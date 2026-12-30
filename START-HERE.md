@@ -66,7 +66,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 | Onboarding | `1363:1245`, `1364:1307`, `1364:1386` |
 | Home | `1285:1244`, Notifications `1393:1205`, Switch person `1385:1518`, Profile `1393:1479` |
 | Meals | `1316:1244`, Meal detail `1448:1206`, Swap dinner `1382:1534`, Pick a day `1325:1329`, Replace dinner `1411:1340` |
-| Shop (15 screens, complete 31 Dec) | List `1322:1357`, empty `1601:1461`; Add an item `1600:1412`, allergy check `1600:1667`; Stew beef details `1600:1928`; Send your list `1600:2187`, Instacart not connected `1600:2473`, adding `1600:2757`, ready `1600:2995`, couldn’t reach `1600:3243`, share `1600:3492`; no savings yet `1601:1502`; Pantry `1382:1758`, empty pantry `1601:1545` |
+| Shop (15 screens, complete 31 Dec) | List `1322:1357`, empty `1601:1461`; Add an item `1600:1412`, allergy check `1600:1667`; Item details (one sheet for every item) `1600:1928`; Send your list `1600:2187`, Instacart not connected `1600:2473`, adding `1600:2757`, ready `1600:2995`, couldn’t reach `1600:3243`, share `1600:3492`; no savings yet `1601:1502`; Pantry `1382:1758`, empty pantry `1601:1545` |
 | Savings | `1346:1244` |
 | Scan | Camera `1370:1263`, result `1370:1336` |
 | Ask | Start `1377:1387`, answer `1378:1263` |

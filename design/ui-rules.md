@@ -94,3 +94,4 @@ Applied to every screen in the New section. New screens follow these.
 - A product photo on a white sheet is one studio photo on peach that fills a rounded tile (64 or 80), never a cut-out, loose or in a box. (Rohit, 31 Dec 2026)
 - Add an item is always the plus button at the top right, also on the empty list. (Rohit, 31 Dec 2026)
 - Empty shopping list is the one empty state with a photo banner card, as in the old design. (Rohit, 31 Dec 2026)
+- A row of category tiles fills the full 342 width when it does not scroll: no empty gap on the right. (Rohit, 31 Dec 2026)
