@@ -85,3 +85,8 @@ Applied to every screen in the New section. New screens follow these.
 - A loading screen uses the same layout as the screen it turns into.
 - Meal detail, finished: one full-width soft neutral grey bar (#ECECEF, 342 x 52, radius 16) with an ink #1E2235 tick and "Eaten" in the place of the button row, never an empty gap. Not peach (second-button colour, Swap and Replace) and not dark grey (too heavy). No link on it. On cards, "Eaten" stays small text with a tick. (Rohit, 31 Dec 2026)
 - Icon next to a word in a bar or button: measure the gap from the drawn icon, not from its invisible box (8 px), and give the icon the same visual weight as the SemiBold label. (Rohit, 31 Dec 2026)
+
+## Shop (31 Dec 2026, waiting for Rohit's review)
+- Sheets over the dimmed list: same sheet as Meals (title 22, main button 342 x 58, second action as orange text). Item details are plain lines, never number cards.
+- Badge icons use the bag, not the cart: the badge would hide a wheel.
+- An allergy is said in the Add sheet before adding, and again on the row in the list.
