@@ -82,3 +82,4 @@ Applied to every screen in the New section. New screens follow these.
 - When the app does not know something, ask it as a plain question with Yes and No ("Did you eat it?"), not a command like "Mark as eaten".
 - Every meal shown as eaten or planned has its name readable without a tap; a photo with a tick is not enough. (Rohit, 31 Dec 2026)
 - Bars with a total (Pantry, Sunday planned): small line on top, main line below, white button on the right. Cards never run off the screen edge on Weekend meal prep: 24 margin left and right. (Rohit, 31 Dec 2026)
+- A loading screen uses the same layout as the screen it turns into.
