@@ -80,3 +80,4 @@ Applied to every screen in the New section. New screens follow these.
 - Every photo must be buildable: either one fixed image shipped with the app, or the meal's own photo that the app already has. Never a photo composed for a specific day or person. (Rohit, 30 Dec 2026)
 - Photo at the top plus a sheet is the detail screen look: use it only for one meal. Main screens (Today, Sunday, Past day, Weekend meal prep) have the calendar button, title and tab bar, and the food is in the cards. (Rohit, 30 Dec 2026)
 - When the app does not know something, ask it as a plain question with Yes and No ("Did you eat it?"), not a command like "Mark as eaten".
+- Every meal shown as eaten or planned has its name readable without a tap; a photo with a tick is not enough. (Rohit, 31 Dec 2026)
