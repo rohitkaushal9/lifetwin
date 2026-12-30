@@ -83,3 +83,4 @@ Applied to every screen in the New section. New screens follow these.
 - Every meal shown as eaten or planned has its name readable without a tap; a photo with a tick is not enough. (Rohit, 31 Dec 2026)
 - Bars with a total (Pantry, Sunday planned): small line on top, main line below, white button on the right. Cards never run off the screen edge on Weekend meal prep: 24 margin left and right. (Rohit, 31 Dec 2026)
 - A loading screen uses the same layout as the screen it turns into.
+- Meal detail, finished: one full-width peach bar with a tick and "Eaten" in the place of the button row, never an empty gap. Peach, not solid orange, because it is a status and not an action. On cards, "Eaten" stays small text with a tick. (Rohit, 31 Dec 2026)
