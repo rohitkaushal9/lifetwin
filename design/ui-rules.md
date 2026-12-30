@@ -91,5 +91,6 @@ Applied to every screen in the New section. New screens follow these.
 - Badge icons use the bag, not the cart: the badge would hide a wheel.
 - An allergy is said in the Add sheet before adding, and again on the row in the list.
 - Empty and ticked circles in a list are the same size: 26. (Rohit, 31 Dec 2026)
-- A product photo on a white sheet sits in a peach tile (60 or 76, radius 30%), never loose on white. (Rohit, 31 Dec 2026)
+- A product photo on a white sheet is one studio photo on peach that fills a rounded tile (64 or 80), never a cut-out, loose or in a box. (Rohit, 31 Dec 2026)
+- Add an item is always the plus button at the top right, also on the empty list. (Rohit, 31 Dec 2026)
 - Empty shopping list is the one empty state with a photo banner card, as in the old design. (Rohit, 31 Dec 2026)
