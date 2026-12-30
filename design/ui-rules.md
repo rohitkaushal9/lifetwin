@@ -14,6 +14,8 @@ Applied to every screen in the New section. New screens follow these.
 ## Icons
 - Line icons 1.5 thick; scan and large voice icon 2. White on orange, #D85A00 for actions, #1E2235 for navigation, #6E7489 for quiet ones.
 - An icon and its label share one colour. Ticks are orange, never green.
+- Row and tile icons outside onboarding use the same illustrated orange set on a flat peach tile, one colour family: no blue, green or purple badges. Small warning and mic icons are solid. (Rohit, 31 Dec 2026)
+- Tabs that switch between named options (Product, Fridge, Restaurant) are text only, no icons, equal widths. The bottom tab bar keeps its icons. (Rohit, 31 Dec 2026)
 
 ## Text and colour
 - Poppins only: Regular, Medium, SemiBold. Never Bold.
