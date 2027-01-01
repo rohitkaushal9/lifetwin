@@ -9,7 +9,7 @@ Applied to every screen in the New section. New screens follow these.
 - Back, close and other top buttons: white 48 x 48, radius 16, soft shadow, ink icon. On Home 44 x 44, radius 16.
 - Small icon buttons (plus, minus, arrows, pause): radius 10 to 14. Voice: radius 22 large, 14 small.
 - Tab bars and the cooking slider: outer radius 18 to 22, inner part 13 to 16.
-- Exceptions that stay round: the onboarding back button inside its progress ring, slider handles, people initials, select circles and ticks.
+- Exceptions that stay round: slider handles, people initials, select circles and ticks.
 
 ## Icons
 - Line icons 1.5 thick; scan and large voice icon 2. White on orange, #D85A00 for actions, #1E2235 for navigation, #6E7489 for quiet ones.
@@ -26,6 +26,10 @@ Applied to every screen in the New section. New screens follow these.
 ## Layouts
 - Each module has its own card idea (Gowtham, 29 Dec: the same style repeats on too many screens).
 - Tall rounded cards belong to Meals only. Scan result: fit line and a plain list. Ask: chat bubbles.
+
+## Onboarding steps (1 Jan 2027)
+- The five question steps show a bar and "Step N of 5" in the top row, centred between back and Skip: bar 150 x 6, one solid piece, #F56300 on #FFE0C6, text Medium 13 grey. Back is the standard white 48 x 48 button. The old progress ring is gone.
+- Pickers and typing screens keep the step of their parent screen. No step count on Get started, Building your plan, Create account, Sign in or Family.
 
 ## Onboarding icons (approved 29 Dec 2026)
 - Onboarding choice tiles use the illustrated orange icon set in Figma section 1486:1205: orange gradient shapes on a peach tile (#FFEEDC to #FFD5AE, no white glow, no inner shadow) so all four corners show.
