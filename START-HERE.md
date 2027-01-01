@@ -36,6 +36,8 @@ Waiting for Rohit:
 3. Ask start version A, B, C or D, in review section `1575:1206`. Recommended: B.
 4. Empty pantry: keep the fridge icon, or use a banner card like the empty list? Recommended: keep the icon.
 
+5. Email code screens in review section `1625:1205` (from Anusha's comment): replace the link screens on the board? Recommended: yes, after the developers confirm they can send 6-digit codes.
+
 To confirm with Gowtham: Home score ranges (Low 0 to 24, Fair 25 to 49, Good 50 to 74, Great 75 to 100), how meal prep groups the days, leaving out the "Kroger prices off" screen, and "Send your list" counting only items still to get.
 
 Still to design:
@@ -155,7 +157,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/ui-rules.md`: the current look and icon rules, read before drawing
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 1115
+- `design/screenshots/`: last number used is 1116
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
