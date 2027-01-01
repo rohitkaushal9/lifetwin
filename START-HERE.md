@@ -38,7 +38,7 @@ Waiting for Rohit:
 
 Onboarding, from Anusha's comments (1 Jan): step count with progress line, name in "How do you eat, Alex?", ticks on selected cards, and one full-screen Check your email with six inputs and Continue (`1633:1206`, reset `1633:1312`).
 
-To confirm with the developers: they can send 6-digit email codes (the document only says "email confirm"). The old link screens `1629:1206` and `1631:1205` are kept in section `1633:1205` beside the board; delete only if Rohit says yes.
+To confirm with the developers: they can send 6-digit email codes (the document only says "email confirm"). The old link screens `1629:1206` and `1631:1205` are kept in section `1633:1205` beside the board; delete only if Rohit says yes. Same for the unused big-envelope copies in section `1639:1205`.
 
 To confirm with Gowtham: Home score ranges (Low 0 to 24, Fair 25 to 49, Good 50 to 74, Great 75 to 100), how meal prep groups the days, leaving out the "Kroger prices off" screen, and "Send your list" counting only items still to get.
 
@@ -159,7 +159,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/ui-rules.md`: the current look and icon rules, read before drawing
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 1123
+- `design/screenshots/`: last number used is 1124
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
