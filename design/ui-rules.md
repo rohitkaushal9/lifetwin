@@ -34,6 +34,7 @@ Applied to every screen in the New section. New screens follow these.
 ## Onboarding icons (approved 29 Dec 2026)
 - Onboarding choice tiles use the illustrated orange icon set in Figma section 1486:1205: orange gradient shapes on a peach tile (#FFEEDC to #FFD5AE, no white glow, no inner shadow) so all four corners show.
 - Selected tile: peach fill, 2 px orange outline, white icon tile. Selected allergy: red outline, white icon tile.
+- Every selected card also has a tick in the top right corner, never colour alone: #D85A00, or #B92C04 on allergies. 22 px on cards 165 wide (12 from the edges), 18 px on cards 108 wide (7 from the edges). Text-only tiles have the tick before the word. Clone `1432:1233`. (1 Jan 2027)
 - Clone from the set, never redraw. Back, close, chevron, calendar and eye stay 1.5 line icons.
 - Check every icon enlarged: nothing looks cut, no parts poking out, rounded ends, drawing centred in its tile, clipping off.
 - Illustrated on every onboarding choice, including Invited member and the Family roles. No stroke icons in choices.
