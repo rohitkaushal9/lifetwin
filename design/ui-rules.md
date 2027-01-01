@@ -28,7 +28,7 @@ Applied to every screen in the New section. New screens follow these.
 - Tall rounded cards belong to Meals only. Scan result: fit line and a plain list. Ask: chat bubbles.
 
 ## Onboarding steps (1 Jan 2027)
-- The five question steps show a bar and "Step N of 5" in the top row, centred between back and Skip: bar 150 x 6, one solid piece, #F56300 on #FFE0C6, text Medium 13 grey. Back is the standard white 48 x 48 button. The old progress ring is gone.
+- The five question steps show a 44 px ring closing around the LifeTwin logo (21 px), with "Step N of 5" beside it ("Step N" SemiBold 15 ink, "of 5" Regular grey), centred in the top row. Ring 3.5 thick, #FF8A00 to #F05A00 on #FFE0C6. It is the same ring and logo as on Building your plan. Back is the standard white 48 x 48 button. A plain bar with text below was replaced: too close to the reference (Rohit).
 - Pickers and typing screens keep the step of their parent screen. No step count on Get started, Building your plan, Create account, Sign in or Family.
 
 ## Onboarding icons (approved 29 Dec 2026)

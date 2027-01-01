@@ -131,7 +131,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 - No arrows or icons inside buttons. The label is centred.
 - No dashed or segmented bars, toasts, all-caps labels or "·" separators in new text.
 - Clone buttons from the approved screens. On orange: white, SemiBold orange label (button text is never Bold), no picture (`1322:1440`, `1291:431`). Raised 3D buttons and picture buttons were rejected.
-- **Don't put the orange gradient header on every screen** (Rohit, 29 Dec). Onboarding after About you uses a plain #FAFAFC page: standard white back button, a bar with "Step N of 5" in the centre (1 Jan 2027, replaced the ring), grey Regular Skip, ink title. Keep the old screen's structure and change only colours, font and style. Clone the top from `1423:1205`.
+- **Don't put the orange gradient header on every screen** (Rohit, 29 Dec). Onboarding after About you uses a plain #FAFAFC page: standard white back button, the LifeTwin ring around the logo with "Step N of 5" in the centre (1 Jan 2027), grey Regular Skip, ink title. Keep the old screen's structure and change only colours, font and style. Clone the top from `1423:1205`.
 - Where the orange gradient is used, it is always the same one: clone the fills of the Home header `1285:1245` (the Meal detail header is no longer orange). Peach `#FFF1E4` to `#FFE6D0`, arch cards white to `#FFEBD9`.
 - An icon and its label use the same colour. Active tab: filled icon and label `#D85A00`, label SemiBold. Other tabs: outline icon.
 - No unread count or orange dot on Notifications.
@@ -155,7 +155,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/ui-rules.md`: the current look and icon rules, read before drawing
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 1111
+- `design/screenshots/`: last number used is 1112
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
