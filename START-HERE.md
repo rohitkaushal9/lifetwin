@@ -36,9 +36,9 @@ Waiting for Rohit:
 3. Ask start version A, B, C or D, in review section `1575:1206`. Recommended: B.
 4. Empty pantry: keep the fridge icon, or use a banner card like the empty list? Recommended: keep the icon.
 
-Onboarding, from Anusha's comments (1 Jan): step count with progress line, name in "How do you eat, Alex?", ticks on selected cards, and one full-screen Check your email that confirms by link, as in the document (`1629:1206`, reset `1631:1205`).
+Onboarding, from Anusha's comments (1 Jan): step count with progress line, name in "How do you eat, Alex?", ticks on selected cards, and one full-screen Check your email with six inputs and Continue (`1633:1206`, reset `1633:1312`).
 
-In review (1 Jan): Rohit wants the code typed in the app, not a link. `1633:1206` (sign-up) and `1633:1312` (reset) in section `1633:1205`. Waiting for his yes to put them on the board, and a separate yes before deleting the link screens `1629:1206` and `1631:1205`. The developers must be able to send 6-digit codes. No "Verify later" (Rohit removed it).
+To confirm with the developers: they can send 6-digit email codes (the document only says "email confirm"). The old link screens `1629:1206` and `1631:1205` are kept in section `1633:1205` beside the board; delete only if Rohit says yes.
 
 To confirm with Gowtham: Home score ranges (Low 0 to 24, Fair 25 to 49, Good 50 to 74, Great 75 to 100), how meal prep groups the days, leaving out the "Kroger prices off" screen, and "Send your list" counting only items still to get.
 
