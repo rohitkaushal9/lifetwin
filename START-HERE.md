@@ -36,7 +36,9 @@ Waiting for Rohit:
 3. Ask start version A, B, C or D, in review section `1575:1206`. Recommended: B.
 4. Empty pantry: keep the fridge icon, or use a banner card like the empty list? Recommended: keep the icon.
 
-5. Email code screens in review section `1625:1205` (from Anusha's comment): replace the link screens on the board? Recommended: yes, after the developers confirm they can send 6-digit codes.
+Onboarding, from Anusha's comments (1 Jan): step count with progress line, name in "How do you eat, Alex?", ticks on selected cards, and full-screen 6-digit email codes for sign-up and password reset.
+
+To confirm with the developers: they can send 6-digit email codes (the document only has a link), and people can use the app before they verify their email.
 
 To confirm with Gowtham: Home score ranges (Low 0 to 24, Fair 25 to 49, Good 50 to 74, Great 75 to 100), how meal prep groups the days, leaving out the "Kroger prices off" screen, and "Send your list" counting only items still to get.
 
