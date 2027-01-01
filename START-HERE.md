@@ -1,4 +1,4 @@
-# LifeTwin: start here (26 Dec 2026)
+# LifeTwin: start here (updated 1 Jan 2027)
 
 This is the current handoff. It replaces `design/handoff-2026-12-25.md`, `SESSION_HANDOFF.md` and `PROGRESS.md`, which are kept only as history.
 
@@ -12,7 +12,7 @@ This is the current handoff. It replaces `design/handoff-2026-12-25.md`, `SESSIO
 4. Connect Figma in Claude (claude.ai, Settings, Connectors, Figma), using the account that can edit the LifeTwin file.
 5. Paste this as the first message:
 
-> Read START-HERE.md and brief/LifeTwin-brief-text.md, look at the approved screens in Figma, then continue from "Do this next".
+> Read START-HERE.md, design/ui-rules.md and brief/LifeTwin-brief-text.md, look at the approved screens in Figma, then continue from "Do this next".
 
 Claude's saved memory stays on the old laptop, so the rules Rohit has given are written out below.
 
@@ -24,6 +24,29 @@ Claude's saved memory stays on the old laptop, so the rules Rohit has given are 
 - The family in every screen is Alex (household admin), Jordan, Maya (tree nut allergy) and Ray (high blood pressure). Never put the client's name in Figma.
 
 ## Do this next
+
+**Status, 1 Jan 2027.** All new screens are on the board "New" `1333:1244`, one row per module: Onboarding, Home, Meals, Shop, Scan, Ask, Progress, Notifications, Profile. New screens link only to new screens (374 links checked on 31 Dec, none broken).
+
+- **Shop:** complete on 31 Dec, with Rohit's five fixes (item details, ticks and quantities work for every item, Pantry add by hand).
+- **Icons:** Scan, Ask, Progress, Notifications and Profile use the new orange icons (31 Dec). The Product, Fridge, Restaurant tab on the Scan camera is text only.
+
+Waiting for Rohit:
+1. Change the old coloured icons on Home (Devices, Progress, Reports, Activity, Sleep, Joyful Bites), some on Meals, and the green % badge on Savings? Recommended: yes.
+2. Button says "Ate it" before the tap and "Eaten" after? Recommended: yes.
+3. Ask start version A, B, C or D, in review section `1575:1206`. Recommended: B.
+4. Empty pantry: keep the fridge icon, or use a banner card like the empty list? Recommended: keep the icon.
+
+To confirm with Gowtham: Home score ranges (Low 0 to 24, Fair 25 to 49, Good 50 to 74, Great 75 to 100), how meal prep groups the days, leaving out the "Kroger prices off" screen, and "Send your list" counting only items still to get.
+
+Still to design:
+- Scan: "Add to list" on the product result, the Fridge camera and its "added to your pantry" result, the other scan modes.
+- Joyful Bites (old `1030:2526`, `1036:423`), Log meal, Lab report with its line in "Why this meal", Health connect, the rest of Progress.
+
+Do not rebuild: Full week, Your pick, Kroger prices unavailable. Rohit deleted them.
+
+## Background, 29 and 30 Dec
+
+Older notes, kept for the reasons behind decisions. Where they differ from the status above or from `design/ui-rules.md`, the newer one wins.
 
 **Gowtham's feedback, received 29 Dec:** (1) the big orange headers on About you, Meal detail, Swap and Replace should be "smaller and plain and simple"; (2) "We are using the same style in majority of the screens. Can we try different styles for few screens?" (circled: Fit for each of you, Better choices, Ask cards, all arch cards); (3) "create different flows like you have done previously" (read as the flow sections of the old board; not confirmed with Gowtham).
 
@@ -38,7 +61,7 @@ Plan agreed with Rohit, step by step:
 - Keep: Home's orange top, arches on Meals only, Switch person, Notifications, Shop, Savings.
 - Rule: orange is for buttons, selected items and at most one small card. Only Home has a big orange area.
 
-0. **Now: finish the full onboarding first**, in the Onboarding row of "New", group by group. Your body is built on a plain light page and waits for Rohit's approval: `1423:1205`, height picker `1423:1295`, typing weight `1423:1395`. Next: What matters most, Way you like to eat, Food allergies, Building your plan, Create account. About you (`1363:1245`, `1364:1307`, `1364:1386`) now has the same light top as Your body. The old-layout copies in section `1419:1205` have the same ring; Rohit still has to say which About you set is final. **Sections:** each onboarding step in \"New\" has its own section, named and laid out like the old board (screens at 80, 120, 40 apart, height 1044, 80 between sections): 01 Get started `1428:1238` (screen `1428:1205`, waiting for approval), 02 About you `1428:1239`, 03 Your body `1428:1240`. Make 04 onwards the same way; next one starts at x 3690, y 140.
+0. **Onboarding:** restyled on 29 Dec. Rohit approved the animated "Building your plan" and the illustrated orange icons, now on every onboarding choice. Details are in `design/prototype-flows.md`.
 1. **Home is finished:** Home, Notifications, Switch person and Profile are all approved.
 2. Switch person: the unused Family table was deleted by Rohit.
 3. **Meals:** all 34 screens are on the board, seven sections in flow order in the Meals row (Meals 1 to 7). Every old Meals screen has a new version except the lab report variant (removed, Rohit 30 Dec). Waiting for Rohit's review: Meals 1 additions, Meals 2 states, Meals 3, 4 and 5. My meals is the Meals screen for a past day. Prototype links done 30 Dec (flow "New: Meals"). New day cards are on the board (30 Dec). After approval: Joyful Bites. No full week screen: Rohit removed it 30 Dec, do not rebuild it.
@@ -68,8 +91,8 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 | Meals | `1316:1244`, Meal detail `1448:1206`, Swap dinner `1382:1534`, Pick a day `1325:1329`, Replace dinner `1411:1340` |
 | Shop (15 screens, complete 31 Dec) | List `1322:1357`, empty `1601:1461`; Add an item `1600:1412`, allergy check `1600:1667`; Item details (one sheet for every item) `1600:1928`; Send your list `1600:2187`, Instacart not connected `1600:2473`, adding `1600:2757`, ready `1600:2995`, couldn’t reach `1600:3243`, share `1600:3492`; no savings yet `1601:1502`; Pantry `1382:1758`, empty pantry `1601:1545` |
 | Savings | `1346:1244` |
-| Scan | Camera `1370:1263`, result `1370:1336` |
-| Ask | Start `1377:1387`, answer `1378:1263` |
+| Scan | Camera `1370:1263`, result `1467:1209` |
+| Ask | Start `1469:1206`, answer `1469:1251` |
 | Blood pressure | `1354:1244` |
 
 ### Pieces to clone for new screens
@@ -98,7 +121,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 **Look**
 - Poppins. Page #FAFAFC, ink #1E2235, grey #6E7489, orange text #D85A00.
 - Orange gradient #FF8A00, #FF6B00, #FF5500 with a #FFB000 glow at the top right.
-- Main button #F56300 to #DE4E00, 342 x 58, radius 24. Peach #FFF1E4 to #FFE6D0.
+- Main button #F56300 to #DE4E00, 342 x 58, radius 20. Peach #FFF1E4 to #FFE6D0.
 - White, peach and orange only. Red only for an allergy or danger.
 - **No Bold text anywhere; the heaviest weight is SemiBold** (Rohit, 29 Dec). Page title SemiBold 26 at x 86, y 63, often with one word in orange. Section headings SemiBold 18. Card titles SemiBold. Small text 13.
 - Frames are 390 wide with 24 margins. Standard height is 844; longer screens can scroll.
@@ -130,8 +153,9 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 ## Files
 
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
+- `design/ui-rules.md`: the current look and icon rules, read before drawing
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 1101
+- `design/screenshots/`: last number used is 1110
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
