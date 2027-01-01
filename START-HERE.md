@@ -36,9 +36,7 @@ Waiting for Rohit:
 3. Ask start version A, B, C or D, in review section `1575:1206`. Recommended: B.
 4. Empty pantry: keep the fridge icon, or use a banner card like the empty list? Recommended: keep the icon.
 
-5. Check your email, one screen with the code on a letter: review section `1627:1271`. Waiting for his OK, then replace the boxed version on the board.
-
-Onboarding, from Anusha's comments (1 Jan): step count with progress line, name in "How do you eat, Alex?", ticks on selected cards, and full-screen 6-digit email codes for sign-up and password reset.
+Onboarding, from Anusha's comments (1 Jan): step count with progress line, name in "How do you eat, Alex?", ticks on selected cards, and one full-screen Check your email with a 6-digit code on a letter (`1627:1272`, reset `1628:1221`).
 
 To confirm with the developers: they can send 6-digit email codes (the document only has a link), and people can use the app before they verify their email.
 
@@ -161,7 +159,7 @@ To confirm with Rohit: remove "420 kcal" from the meal screens (the document say
 - `brief/LifeTwin-brief-text.md`: the document, the only source for scope
 - `design/ui-rules.md`: the current look and icon rules, read before drawing
 - `design/prototype-flows.md`: log with one line per change
-- `design/screenshots/`: last number used is 1117
+- `design/screenshots/`: last number used is 1118
 - `design/photos/`: food and object photos. Use `cutouts/lab-report-clipboard-clean.png`, not the older clipboard file
 - `design/type-scale-v5.md`: font sizes
 
