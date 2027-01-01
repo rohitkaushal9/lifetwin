@@ -103,3 +103,4 @@ Applied to every screen in the New section. New screens follow these.
 - Empty shopping list is the one empty state with a photo banner card, as in the old design. (Rohit, 31 Dec 2026)
 - A row of category tiles fills the full 342 width when it does not scroll: no empty gap on the right. (Rohit, 31 Dec 2026)
 - Reviewer pictures (Anusha and others) are style references only. Features and words come from the document, never from the picture.
+- Never delete a screen without Rohit's yes to that deletion. A yes to "replace" is not enough: move the old screen aside and ask.
